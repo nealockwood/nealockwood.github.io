@@ -507,7 +507,7 @@
    "stat.TH"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "The argmax theorem is a useful result for deriving the limiting distribution of estimators in many models. The conclusion of the argmax theorem states that the argmax of a sequence of stochastic processes converges in distribution to the argmax of a limiting stochastic process. This paper states a generalization of the argmax theorem that allows the maximization to take place over a sequence of subsets of the domain. If the sequence of subsets converges to a limiting subset, then the conclusion of the argmax theorem continues to hold. We demonstrate the usefulness of this generalization in three example models: estimating a structural break, estimating a parameter on the boundary of the parameter space, and estimating a weakly identified parameter. The generalized argmax theorem simplifies the proofs for existing results and can be used to prove new results in these literatures.",
   "url": "https://arxiv.org/abs/2209.08793"
  },
  {
@@ -520,7 +520,7 @@
    "stat.ME"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "We develop inference on a treatment coefficient in a partially linear model whose nuisance functions are approximately linear in high-dimensional controls observed only through \\(K\\ge2\\) repeated, error-prone measurements. Averaging the measurements leaves a nonvanishing error that can shift the double machine learning (DML) moment by a bilinear form in the nuisance coefficients and the error covariance, a bias that better first stages cannot remove. Within-unit contrasts identify this covariance, including correlations across controls. CORE-DML recalibrates each cross-fitted score with the unit's own covariance contribution. The score averages residual products from distinct measurements and carries covariance-estimation uncertainty into the standard error. It is centered and Neyman orthogonal for affine nuisances. Under approximate sparsity and generic rate conditions on linear first stages, verified for a corrected Lasso, the estimator is uniformly asymptotically linear and its confidence intervals are uniformly valid. Simulations and repeated lottery valuations from the Caltech Cohort Study illustrate the method.",
   "url": "https://arxiv.org/abs/2408.14671"
  },
  {
@@ -533,7 +533,7 @@
    "stat.ME"
   ],
   "comments": "101 pages (main text stops at page 50). Compared to v2, we have added in particular Theorem 5",
-  "abstract": "",
+  "abstract": "We study linear regressions in a context where the outcome of interest and some of the covariates are observed in two different datasets that cannot be matched. Traditional approaches obtain point identification by relying, often implicitly, on exclusion restrictions. We show that without such restrictions, coefficients of interest can still be partially identified, with the sharp bounds taking a simple form. We obtain tighter bounds in the presence of variables observed in both datasets but not included in the regression of interest, without imposing additional restrictions on these variables. We develop computationally simple and asymptotically normal estimators of the bounds. Finally, we apply our methodology to estimate racial disparities in patent approval rates and to evaluate the effect of patience and risk-taking on educational performance.",
   "url": "https://arxiv.org/abs/2412.04816"
  },
  {
@@ -545,7 +545,7 @@
    "econ.EM"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Empirical researchers often use slope-homogeneity tests to assess whether slopes can be treated as common across units. A key difficulty is that heterogeneity may be concentrated in a small number of units, so that a failure to reject homogeneity may reflect limited power rather than true homogeneity. This issue is quantified by analyzing the power of standard slope-homogeneity tests under a sequence of doubly local alternatives---alternatives in which only small groups of units depart from the common slope and the magnitude of these deviations shrinks with sample size. Detectability is characterized as a function of panel dimensions, the size of the heterogeneous groups, and the rate at which deviations shrink. Conditions are also identified under which small-group heterogeneity is asymptotically undetectable by these tests yet sufficiently consequential to invalidate inference based on pooled slope estimates. The results thus clarify when homogeneity tests are informative and when a failure to reject may provide misleading reassurance about the validity of pooled inference. A Monte Carlo study supports the theoretical findings.",
   "url": "https://arxiv.org/abs/2510.22841"
  },
  {
@@ -559,7 +559,7 @@
    "stat.TH"
   ],
   "comments": "89 pages",
-  "abstract": "",
+  "abstract": "This paper studies robust estimation in the dynamic Tobit model under local-to-unity (LUR) asymptotics. We establish consistency of both Gaussian maximum likelihood (ML) and censored least absolute deviations (CLAD) estimators under LUR asymptotics, complementing their known consistency in the stationary region and hence providing robustness to persistence in the sense of consistency in both regimes. We derive their asymptotic distributions under correct specification and show that the estimators of the short-run parameters are asymptotically Gaussian, yielding standard normal t-statistics. These findings contrast with OLS: it is inconsistent in the stationary region and, although consistent under LUR, its t-statistics are not asymptotically standard normal. Consequently, inference and sequential lag selection based on ML and CLAD t-tests are valid, with consistent lag selection obtained using suitably diverging critical values. Gaussian quasi-ML remains consistent under LUR when the innovations are non-Gaussian, but its limiting distributions generally differ from those under correct specification. An application to U.S. Treasury bill rates illustrates the practical relevance of the results.",
   "url": "https://arxiv.org/abs/2512.12110"
  },
  {
@@ -573,7 +573,7 @@
    "stat.TH"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "In many economic analyses, parameters of interest are functionals of a joint distribution that is identified only up to its marginals. We develop a framework for identification, estimation, and inference in the resulting partially identified GMM model. We characterize the sharp identified set for the parameter of interest using optimal transport (OT) and construct a computationally efficient estimator based on entropic regularization. We also propose a statistic for testing hypotheses and constructing confidence regions. To derive its asymptotic distribution, we establish a central limit theorem for the entropic OT value under general smooth cost functions. We obtain valid critical values using the bootstrap for directionally differentiable functionals of Fang and Santos (2019). The resulting test controls size locally uniformly, including at the boundary of the identified set. Although regularization induces conservativeness, we show how to limit it through the choice of the regularization parameter. We show in Monte Carlo simulations that our estimator and confidence regions perform well in finite samples. Finally, we illustrate our methodology by estimating a model of self-reported happiness using data from the Understanding America Study (UAS), allowing for potentially nonrandom attrition.",
   "url": "https://arxiv.org/abs/2512.18084"
  },
  {
@@ -585,7 +585,7 @@
    "econ.EM"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Forecasting is a central goal of time-series analysis. This review examines three developments in AI-based forecasting: transformer architectures, pretrained foundation models for zero-shot forecasting, and diffusion-based generative forecasters. We connect these methods to the econometric tradition built around the vector autoregression (VAR) by examining how each models the conditional distribution of future observations given the past or predicts selected features of that distribution. The review is organized around three long-standing challenges: high dimensionality, nonstationarity, and nonlinearity. We argue that modern methods expand the classical forecasting template by allowing more flexible dynamics, drawing on larger training corpora, and representing richer predictive distributions. Yet the well-established tools for hypothesis testing and structural analysis in classical econometrics do not carry over directly to many modern forecasting models. We close by asking when these modelling choices yield reliable forecasting gains under dependence and structural change.",
   "url": "https://arxiv.org/abs/2607.14279"
  },
  {
@@ -599,7 +599,7 @@
    "stat.TH"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Asymptotic normality approximations often fail to hold for extremum estimators when the true value of the parameter is at or close to the boundary of a parameter space. I analyze and develop tests using a quasi-unconstrained estimator, which is asymptotically normal even when the true parameter vector is near or at the boundary. These results generalize previous work with this estimator by allowing interactions between when different parameters are close to the boundary and showing how the method can naturally be modified when a nuisance parameter is also high-dimensional. I show that variations of Wald, Likelihood Ratio, and Lagrange Multiplier tests can control size in a uniform sense, provided the initial constrained estimator is sufficiently accurate. I verify the high-level conditions in a correlated random coefficient model and a model with monotonic treatment effects.",
   "url": "https://arxiv.org/abs/2608.22002"
  },
  {
@@ -611,7 +611,7 @@
    "econ.EM"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Choosing the control group whose pre-treatment outcomes most closely track those of the treated group can lead a conventional difference-in-differences test to reject too often, even when every candidate satisfies parallel trends. We keep the selected comparison and construct tests and confidence intervals for the average treatment effect on the treated by replaying the ranking and any pre-trend screen. We estimate the covariance of the outcome means from the same sample and establish uniform asymptotic coverage conditional on each report whose probability stays bounded away from zero, including when candidates fit equally well in the population. In one simulation with five controls and no effect, the conventional 5 percent test rejects in 20.87 percent of reports passing the winner's pre-trend screen. Our test rejects in 5.06 percent of those reports. In a Buenos Aires policing reanalysis, the conventional interval indicates fewer car thefts. The adjusted interval includes zero.",
   "url": "https://arxiv.org/abs/2610.01464"
  },
  {
@@ -626,7 +626,7 @@
    "q-fin.ST"
   ],
   "comments": "25 pages, 3 figure, 6 tables",
-  "abstract": "",
+  "abstract": "We introduce a mean-reverting stochastic differential equation with a three-component stochastic term and show that it generates a hierarchy of steady-state (stationary) distributions. At the top level, the hierarchy is described by a modified-Beta distribution, while one- and two-parameter reductions produce compact-support, power-law-tailed, and exponential-type limiting families within a single stochastic framework. We then construct two generalized extensions of this hierarchy. In the first, the power transformation is applied directly at the level of the stochastic differential equation; in the second, the same transformation is applied only after the stationary modified-Beta hierarchy has been obtained. While these two procedures agree on important lower branches and limiting cases they generally differ at the top level. The generalized hierarchy is therefore not unique: nonlinear transformation and stationary-state reduction do not commute. For both routes, we derive the probability density and cumulative distribution functions, express their parameters in terms of the underlying stochastic dynamics, clarify the relations among their limiting cases, and compare the resulting families with the traditional Generalized Beta framework.",
   "url": "https://arxiv.org/abs/2610.10476"
  },
  {
@@ -639,7 +639,7 @@
    "econ.TH"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "This paper develops computational algorithms for testing discrete-choice random utility models (RUMs). The set of RUM-consistent choice probabilities forms a polytope, and existing computational methods rely on its vertex representation. We exploit alternative half-space (Block--Marschak inequalities) and network-flow representations to develop algorithms based on the alternating direction method of multipliers and column generation. We also develop a network-flow formulation for random utility models in the consumption-budget setting. Our algorithms are better suited to GPU implementation than existing vertex-based methods. We establish convergence guarantees and provide optimality certificates for all proposed algorithms. In numerical experiments, our algorithms achieve $100$--$600\\times$ speedups over existing methods.",
   "url": "https://arxiv.org/abs/2611.19177"
  },
  {
@@ -652,7 +652,7 @@
    "stat.ME"
   ],
   "comments": "91 pages, 6 figures, 8 tables",
-  "abstract": "",
+  "abstract": "Observational data often record long-term outcomes but do not identify long-term treatment effects when selection depends on unrecorded characteristics, while randomized experiments remove this selection but require years of follow-up. We ask what a short-term experiment should measure so that, combined with observational data, it identifies the average long-term treatment effect in the observational population. In our main setting, the observational data record a coarse post-treatment measurement of the unrecorded characteristics but not a detailed measurement that would remove confounding. In this setting, the experiment should (1) collect the same coarse measurement, (2) measure the characteristics in enough detail that conditioning on this detailed measurement and recorded covariates removes confounding and leaves the coarse measurement uninformative about selection and the treatment-specific long-term outcome mean, and (3) distinguish no more levels of the characteristics than the coarse measurement can separate. We characterize the treatment effect through linear inverse problems based on exclusion restrictions and completeness, and thereby show that combining such an experiment with the observational data identifies the effect. We propose an estimator that is based on the efficient influence function and removes the first-order effect of nuisance estimation errors. We give conditions under which this estimator is asymptotically normal and attains the semiparametric efficiency bound. When the exclusion restriction for the long-term outcome mean may not be plausible, we also characterize sharp bounds on the effect by an optimal transport problem. In simulations and a Job Corps illustration, the proposed Tikhonov-penalized series estimator has smaller absolute bias and coverage closer to the nominal level than competing estimators.",
   "url": "https://arxiv.org/abs/2611.30599"
  },
  {
@@ -666,7 +666,7 @@
    "q-fin.EC"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "This paper introduces a Natural Language Processing (NLP) approach to identify green patents from official supporting documents for the universe of about 37.8 million patent families granted in 2010-2022. We start by training a simple neural network on about 12.4 million patent applications previously classified as green in the literature. The model expands an initial dictionary of environmental technologies through vector representations of semantically related expressions. We find that text-verified green patents account for about 18.6\\% of all patents classified as green by conventional methods. We document substantial heterogeneity across patent offices and technological classes. We validate our approach against a gold standard protocol, according to which patent texts were labeled by five independent annotators, and compare it with conventional classifications and with a zero-shot language model. Seven in ten patents classified as green by conventional methods are not green when read by humans, and two-thirds of green inventions are missed. Our dictionary nearly doubles precision, flags far fewer non-green patents, and identifies about half a million green patents that conventional methods overlook, with fully transparent rules.",
   "url": "https://arxiv.org/abs/2507.02287"
  },
  {
@@ -680,7 +680,7 @@
    "q-fin.EC"
   ],
   "comments": "Accepted manuscript, The Solutions (KeAi/Elsevier), manuscript SOL-D-26-00015R1. Supplementary workbook (data and calculations): https://doi.org/10.5281/zenodo.24680727",
-  "abstract": "",
+  "abstract": "Societal goals need to move beyond gross domestic product (GDP) towards sustainable and inclusive wellbeing (SIW). Summarising SIW in one number is contested, because it combines many subjective and objective determinants that interact non-linearly and cannot always offset one another. This critical review asks what a composite indicator of SIW must do and which existing methods can do it. We propose seven conditions derived from needs theory and strong sustainability: formative measurement, distributional sensitivity, cross-border spillovers, limited substitutability, intertemporal equity, non-linear transformations, and respect for upper and lower limits. We define each condition formally and show at which stage of construction (measurement, normalisation, aggregation) it can be met. We then review methods from statistics, multicriteria decision analysis, data envelopment analysis, ecology, psychology, neuroscience and machine learning, and compare 17 of them on a fictitious ten-country dataset. Most conditions are met in measurement or normalisation; aggregation bears on three of them (limited substitutability, intertemporal equity and limits). No single method meets all seven. In the illustration, rankings are similar across most methods and differ mainly for countries with unbalanced profiles and for methods that derive weights from the data. We conclude that a headline SIW indicator needs a staged design, and we propose a diagnostic protocol for choosing the aggregation rule, to support the process that follows the UN High-Level Expert Group on Beyond GDP.",
   "url": "https://arxiv.org/abs/2607.08153"
  },
  {
@@ -693,7 +693,7 @@
    "q-fin.EC"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Why China Succeeds offers what no existing book does: a single, unified explanatory framework that traces China's rise from its ancient civilizational foundations to its twenty first century technological ascent. Rather than treating China's success as ideologically exceptional or historically accidental, it reveals the universal institutional logic (regulated social mobility, functional land and taxation systems, and formidable state capability) that has sustained Chinese governance across millennia and powered its modern economic miracle. The book directly challenges Western development orthodoxy by demonstrating that institutions can be built through growth, not before it. For policymakers, scholars, and development practitioners worldwide seeking transferable lessons from the world's most consequential development story, this book provides the most historically grounded, analytically rigorous, and forward-looking account available.",
   "url": "https://arxiv.org/abs/2609.05804"
  },
  {
@@ -705,7 +705,7 @@
    "econ.TH"
   ],
   "comments": "48 pages + 13 pages appendix",
-  "abstract": "",
+  "abstract": "This paper studies the axiomatic foundations of measures of assortative matching and applies these measures to real-world data. We show that an existing axiomatization of a measure called the aggregate likelihood ratio is not valid as stated. We then propose two modifications that recover the intended axiomatization. We further extend the axiomatization to weighted aggregate likelihood ratios. We also develop corresponding measures for many-to-many matching markets. Finally, using data from a Japanese marriage agency platform, we show how assortative matching evolves across stages of the partner-selection process.",
   "url": "https://arxiv.org/abs/2512.21465"
  },
  {
@@ -717,7 +717,7 @@
    "econ.TH"
   ],
   "comments": "46 pages, including the e-companion",
-  "abstract": "",
+  "abstract": "Service firms using generative AI choose between keeping higher-margin human teams or replacing them with pay-per-use AI. Teams commit fixed payroll, whereas AI fees flow to external providers. Since local wages and resident profits sustain demand, each firm's payroll helps fund others' sales. We show that this demand link creates a self-fulfilling trap: a big push in reverse. Even with flexible wages and local ownership, two stable outcomes can coexist: all firms keep teams, or all automate. Every firm earns more when all retain teams, yet none gains by rebuilding a team alone. When firms reorganize over time, expectations decide the outcome: from the same workforce, firms automate if they expect shrinking demand and rebuild if they expect growth. Whenever both outcomes coexist, keeping teams maximizes welfare, though rebuilding lost teams is costly. We characterize the optimal transition: depending on the state, the economy should rebuild at every opportunity, automate at every opportunity, or preserve its current workforce. Recovery can be optimal even when adding a team initially lowers surplus, because each rebuilt team enlarges the market for the next. Finally, a self-financing transfer from automated to team-retaining firms implements this optimal path without public funds and disappears once teams are restored.",
   "url": "https://arxiv.org/abs/2608.25602"
  },
  {
@@ -729,7 +729,7 @@
    "econ.TH"
   ],
   "comments": "60 pages, 5 figures. v2: revised exposition; new Figure 2 summarizing the reach of the results across endowment structures; new example (due to Jacob Coreno) in which external stability and paths to the exclusion core both fail beyond acyclic endowment structures; Python verification script for Examples 8 and 9 included as an ancillary file",
-  "abstract": "",
+  "abstract": "We study Balbuzanov and Kotowski's (2019) exclusion core for object allocation problems with complex endowments. We focus on mixed-ownership object allocation problems in which each object is either individually owned by one agent or publicly owned by all agents. Given a priority order over agents, an endowment structure, an initial allocation, and agents' preferences, we construct serial top trading cycles (STTC) graphs and define the associated STTC algorithm. The algorithm is the central tool for our analysis of exclusion-core-stable allocations. First, we show that, among domains defined by restrictions on endowment structures, the mixed-ownership domain is the largest on which the STTC algorithms characterize the exclusion core. Second, we provide a simple test for exclusion core stability: an allocation is exclusion core stable if and only if it is a fixed point of the STTC algorithm initialized at that allocation, independently of the priority order. Third, we show that the exclusion core is a von Neumann-Morgenstern (1944) stable set with respect to exclusion-domination. Finally, we study a dynamic exclusion-blocking process and show that, from any allocation, there exists a self-contained exclusion-blocking path to the exclusion core. Von Neumann-Morgenstern stability and the existence of such paths extend to the acyclic endowment structures of Balbuzanov and Kotowski, but beyond them both can fail simultaneously.",
   "url": "https://arxiv.org/abs/2610.04015"
  },
  {
@@ -741,7 +741,7 @@
    "econ.TH"
   ],
   "comments": "45 pages, 4 figures",
-  "abstract": "",
+  "abstract": "Finitely many potential candidates sequentially choose an electoral position on the interval [0,1] or stay out, observing all prior choices. Voters have a uniform distribution of ideal positions on the same interval and vote non-strategically for a nearest candidate; candidates at the same position divide its votes. Candidates with the largest vote share divide a unit payoff equally, losing entrants receive a negative payoff, and staying out yields zero. In the mid-1980s, Osborne and Kats conjectured that, for every number $n\\geq 2$ of players, the unique subgame-perfect Nash equilibrium (SPNE) outcome has only the first and last players entering at the median. We refute the conjecture by establishing the existence of a different SPNE outcome for 12 players. Starting from the first two entries proposed earlier by de Vries, we select an SPNE strategy profile after the first two locations 1/2 and 1/10 that gives the second player payoff at least 1/10.",
   "url": "https://arxiv.org/abs/2611.10591"
  },
  {
@@ -755,7 +755,7 @@
    "stat.CO"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "This paper proposes a new approach to estimating the distribution of a response variable conditioned on factors. We model the conditional quantile function as a mixture (weighted sum) of basis quantile functions, with weights depending on these factors. The estimation problem is formulated as a convex optimization problem. The objective function is equivalent to the continuous ranked probability score (CRPS). This approach can be viewed as conducting quantile regressions for all confidence levels simultaneously while inherently avoiding quantile crossing. We use spline functions of factors as a primary example for the weight function. We prove an approximation property of the model. %We study the approximation property of the model and the asymptotic property of the estimator. To address computational challenges, we propose a dimensionality reduction method using tensor decomposition and an alternating algorithm. Our approach offers flexibility, interpretability, tractability, and extendability. Numerical experiments demonstrate its effectiveness.",
   "url": "https://arxiv.org/abs/2301.13843"
  },
  {
@@ -770,7 +770,7 @@
    "stat.TH"
   ],
   "comments": "Revised version with refined asymptotic theory, a new adaptive fluctuation magnification procedure, strengthened consistency results, revised proofs, new simulation studies, and a new real data application",
-  "abstract": "",
+  "abstract": "Standard methods for determining the number of factors often overestimate the true number when data exhibit heavy-tailed randomness, misinterpreting noise-induced outliers as genuine factors. This paper addresses this challenge within the framework of Elliptical Factor Models (EFM), which accommodate both heavy tails and potential non-linear dependencies common in real-world data. We demonstrate, both theoretically and empirically, that heavy-tailed noise generates spurious eigenvalues that mimic true factor signals. To distinguish them, we propose a novel methodology based on a fluctuation magnification algorithm. We show that an eigenvalue generated by a real factor aggregates the contributions of many observations, so that the multipliers average out and its relative fluctuation vanishes asymptotically, whereas a spurious eigenvalue is driven by a single extreme observation and inherits the fluctuation of its multiplier. We develop a formal testing procedure based on this principle and apply it to the problem of accurately selecting the number of common factors in heavy-tailed EFMs. Simulation studies and real data analysis confirm the effectiveness of our approach, particularly in scenarios with pronounced heavy-tailedness.",
   "url": "https://arxiv.org/abs/2506.05116"
  },
  {
@@ -783,7 +783,7 @@
    "econ.EM"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Large language models (LLMs) are increasingly used to simulate human behavior, but common practices to use LLM-generated data are inefficient. Treating an LLM's output (\"model choice\") as a single data point underutilizes the information inherent to the probabilistic nature of LLMs. This paper introduces and formalizes \"model belief,\" a measure derived from an LLM's token-level probabilities that captures the model's belief distribution over choice alternatives in a single generation run. The authors prove that model belief is asymptotically equivalent to the mean of model choices (a non-trivial property) but forms a more statistically efficient estimator, with lower variance and a faster convergence rate. Analogous properties are shown to hold for smooth functions of model belief and model choice often used in downstream applications. The authors demonstrate the performance of model belief through a demand estimation study, where an LLM simulates consumer responses to different prices. In practical settings with limited numbers of runs, model belief explains and predicts ground-truth model choice better than model choice itself, and reduces the computation needed to reach sufficiently accurate estimates by roughly a factor of 20. The findings support using model belief as the default measure to extract more information from LLM-generated data. We provide an open-source tool that extracts model belief directly from LLM outputs, available at https://github.com/model-belief-lab/Model-Belief.",
   "url": "https://arxiv.org/abs/2512.23184"
  },
  {
@@ -798,7 +798,7 @@
    "stat.TH"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Tweedie's formula (Dyson, 1926; Robbins, 1956) expresses the posterior mean of a latent variable measured with Gaussian error as a function of the observed-data density. This article develops a theory of the existence, uniqueness, and computation of analogous identities for more general posterior expectations and measurement models. These identities, which I call Tweedie representations, share a common structure: conditional expectations under a given model can be expressed as a ratio of a linear map applied to the observed-data density to the density itself. I call this map the Tweedie operator and establish necessary and sufficient conditions for its existence and uniqueness. I develop a method to compute these representations by solving an eigenvalue problem determined by the underlying measurement model. I also provide a calculus for combining known Tweedie operators through algebraic operations and approximation arguments to derive more general formulas. I illustrate the statistical implications of the theory by deriving Tweedie representations for empirical Bayes models under precision-dependent Gaussian measurements and corrected estimating equations for nonlinear models under privacy noise. An exercise using Census data evaluates the correction and finds that it reduces estimation bias and mean squared error in most estimation units.",
   "url": "https://arxiv.org/abs/2604.14486"
  },
  {
@@ -813,7 +813,7 @@
    "stat.TH"
   ],
   "comments": "49 pages",
-  "abstract": "",
+  "abstract": "Measures of functional dependence that characterize both independence and perfect dependence have attracted growing interest. Despite their appealing theoretical properties, existing rank- and graph-based estimators can suffer from substantial bias under general dependence, limiting their usefulness for statistical inference. Moreover, a systematic and practically accessible framework for mitigating such bias while achieving semiparametric efficiency remains largely unavailable. In this paper, we develop a general framework for efficient estimation of measures of functional dependence through sample-splitting and cross-fitting. Our approach enables systematic bias reduction and semiparametrically efficient inference, and thus offers a flexible and theoretically grounded alternative to existing rank- and graph-based methods.",
   "url": "https://arxiv.org/abs/2610.25421"
  },
  {
@@ -828,7 +828,7 @@
    "q-fin.EC"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Artificial Intelligence (AI) is rapidly transforming organizations, raising a fundamental organizational and economic question: when will a human employee be replaced by AI? We present an analytical model for studying Human--AI Task Allocation (HAT) in hierarchical organizations. A central feature of the HAT model is that it formally encodes the economic asymmetry between human skill acquisition and AI capability scaling. The HAT model allows us to derive how risk-adjusted costs, skills, organizational depth, deployment scale, strategic adaptation, and risk jointly determine when, where, why, and under what structural conditions human--AI replacement occurs. A key result is the Human--AI Substitution Principle, which provides a precise condition --- grounded in the formal asymmetry assumption --- under which AI replaces human labor. Building on this result, we show that AI adoption can produce abrupt workforce transitions, hybrid human--AI organizations, including cases where risk heterogeneity sustains human and AI roles without requiring a minimum-human-fraction constraint, and flatter managerial hierarchies with wider spans of control. The HAT model identifies structural conditions under which middle-management roles exhibit elevated vulnerability to automation, and shows that the vulnerability of highly skilled workers depends on a skill threshold shaped by organizational depth, baseline costs, and risk differentials. More broadly, the paper connects automation economics, organizational design, AI governance, and workforce planning into a unified theory of AI-driven organizational transformation.",
   "url": "https://arxiv.org/abs/2607.20781"
  },
  {
@@ -841,7 +841,7 @@
    "econ.TH"
   ],
   "comments": "Accepted by SODA'27",
-  "abstract": "",
+  "abstract": "We consider the fair division problem of indivisible chores and resolve the long-standing open problem for the existence of EFX (envy-free up to any item) allocations with additive cost functions. We show that, even for tri-valued additive cost functions, for every $n\\geq 4$, there exists an instance with $n$ agents where no EFX allocation exists. Our counterexample only uses three types of chores and two types of agents. The numbers of types for chores and agents are both tight: an EFX allocation is known to exist for one type of agents (i.e., with identical cost functions) or two types of chores. We then consider bi-valued instances. We show that, for every $n\\geq 4$, there exists an instance with $n$ agents where every EFX allocation is not Pareto-optimal. This is also the first example showing the incompatibility of EFX and Pareto-optimality when the costs of items are positive: existing examples showing the incompatibility of EFX and Pareto-optimality exploit items with $0$ costs. Our result shows such an example exists even for bi-valued instances. The number of agents $n$ is also tight: for $n\\leq 3$, it is known that EFX is compatible with Pareto-optimality for bi-valued additive chores. Finally, for bi-valued additive chores, we also show that an EFX allocation is guaranteed to exist for $n=4$ via a constructive proof with an $O(m)$ time algorithm.",
   "url": "https://arxiv.org/abs/2606.08872"
  }
 ]
