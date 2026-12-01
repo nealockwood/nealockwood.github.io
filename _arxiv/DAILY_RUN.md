@@ -26,7 +26,7 @@ Master copies also in the project folder `/mnt/project-files/arxiv-report/` (raw
    grep -c '^arXiv:' RAW_PATH
    ```
    The two counts must match; if not, report the mismatch and do not publish.
-5. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json` (title + abstract; revisions have title only). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
+5. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json` (title + abstract; revisions have title only). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Revisions are eligible to be flagged like any other listing; the email gives only their title, so if a revision's title looks relevant, read its abstract at https://arxiv.org/abs/<id> (WebFetch) before scoring. Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
 6. Build (re-renders the last 5 days so every tab bar stays current), commit, push:
    ```
    python3 $R/_arxiv/arxiv_report.py build $R/arxiv

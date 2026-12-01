@@ -51,7 +51,9 @@ h2{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;c
 .a{color:var(--mute);font-size:.88rem;margin:3px 0}
 .m{font-size:12px;color:var(--mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px}.m a{color:var(--acc);text-decoration:none}
 .c{background:var(--chip);border:1px solid var(--line);padding:0 7px;border-radius:5px}
-.ab{margin:10px 0 0;font-size:.92rem;color:#c3c8d0}
+.ab{margin:10px 0 2px;max-width:68ch;padding-left:12px;border-left:2px solid var(--line);font-size:.86rem;line-height:1.55;color:#b4bac4;text-align:justify;hyphens:auto}
+details summary{cursor:pointer;font-size:12px;color:var(--acc);margin-top:6px;list-style:none}details summary::-webkit-details-marker{display:none}
+details summary::before{content:'\\25B8  '}details[open] summary::before{content:'\\25BE  '}
 """
 
 def card(it, flagged):
@@ -63,7 +65,8 @@ def card(it, flagged):
     out = [f'<div class="p{" f" if flagged else ""}"><a class="t" href="{it["url"]}">{html.escape(it["title"])}</a>',
            f'<div class="a">{html.escape(it["authors"])}</div><div class="m">{" ".join(meta)}</div>']
     if it['abstract']:
-        out.append(f'<p class="ab">{html.escape(it["abstract"])}</p>')
+        ab = f'<p class="ab">{html.escape(it["abstract"])}</p>'
+        out.append(ab if flagged else f'<details><summary>Abstract</summary>{ab}</details>')
     return ''.join(out) + '</div>'
 
 def page(day, items, days):
