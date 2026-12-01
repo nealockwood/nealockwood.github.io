@@ -26,20 +26,31 @@ Master copies also in the project folder `/mnt/project-files/arxiv-report/` (raw
    grep -c '^arXiv:' RAW_PATH
    ```
    The listing count must match the grep count; if not, report the mismatch and do not publish.
-   Revisions come without abstracts in the email. `parse` tries the arXiv API and, from the cloud container (arxiv.org is blocked there), leaves them title-only. Don't try other routes: the GitHub Action `.github/workflows/update-arxiv-abstracts.yml` runs on every push touching `arxiv/data/`, fills missing abstracts from the arXiv API, rebuilds, and commits "Fill arXiv revision abstracts" a minute or two after your push. Score revisions on title.
-5. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json` (title + abstract; revisions may be title-only). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Revisions are eligible to be flagged like any other listing. Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
-6. Build (re-renders the last 5 days so every tab bar stays current), commit, push:
+5. Push the parsed data so the GitHub Action can fill revision abstracts (the email has none, and arxiv.org is blocked from the cloud container; don't try other routes). Pages are built only for scored days, so nothing new appears on the site yet.
+   ```
+   git -C $R add arxiv/data/DATE.json
+   git -C $R commit -m "arXiv data DATE"
+   git -C $R -c push.negotiate=true push origin main
+   SHA=$(git -C $R rev-parse HEAD)
+   ```
+6. Wait for the Action (`.github/workflows/update-arxiv-abstracts.yml`, run name "Fill arXiv revision abstracts") on that commit, up to about 5 minutes. Run this as a background command and wait for it to finish (no foreground sleep):
+   ```
+   for i in $(seq 1 30); do s=$(gh api "repos/nealockwood/nealockwood.github.io/actions/runs?head_sha=$SHA" --jq '[.workflow_runs[] | select(.name=="Fill arXiv revision abstracts")][0] | "\(.status) \(.conclusion)"'); case "$s" in completed*) break;; esac; sleep 10; done; echo "$s"
+   ```
+   Then pull its commit: `git -C $R fetch --depth=5 origin main && git -C $R reset --hard origin/main` (safe: everything of yours is pushed). If the run didn't complete or failed, carry on; revisions stay title-only and get scored on title.
+7. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json`, revisions included (title + abstract). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Revisions are eligible to be flagged like any other listing. Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
+8. Build (re-renders the last 5 scored days so every tab bar stays current), commit, push:
    ```
    python3 $R/_arxiv/arxiv_report.py build $R/arxiv
    git -C $R add arxiv
    git -C $R commit -m "arXiv report DATE"
    git -C $R -c push.negotiate=true push origin main
    ```
-   If the push is rejected because main moved: `git -C $R fetch --depth=50 origin main && git -C $R rebase origin/main`, then push again.
-7. Copy back: `cp -r $R/arxiv/. /mnt/project-files/arxiv-report/site/arxiv/` (skip if the folder doesn't exist).
-8. Check the deploy (and that the abstract Action's run for your commit succeeded, `gh api 'repos/nealockwood/nealockwood.github.io/actions/runs?per_page=5'`): `gh api 'repos/nealockwood/nealockwood.github.io/actions/runs?per_page=3' --jq '.workflow_runs[] | "\(.name) \(.status) \(.conclusion) \(.head_sha[:7])"'` should show "pages build and deployment completed success" for your commit. (The cloud container's proxy blocks github.io, so curl to the page fails; a web fetch of the page works.)
-9. Report in one or two lines: listing count, number flagged, top flagged title(s), and the link.
+   If the push is rejected because main moved: `git -C $R fetch --depth=50 origin main && git -C $R rebase origin/main`, then push again. (This push re-triggers the Action; it finds nothing missing and commits nothing.)
+9. Copy back: `cp -r $R/arxiv/. /mnt/project-files/arxiv-report/site/arxiv/` (skip if the folder doesn't exist).
+10. Check the deploy: `gh api 'repos/nealockwood/nealockwood.github.io/actions/runs?per_page=5' --jq '.workflow_runs[] | "\(.name) \(.status) \(.conclusion) \(.head_sha[:7])"'` should show "pages build and deployment completed success" for your last commit. (The cloud container's proxy blocks github.io, so curl to the page fails.)
+11. Report in one or two lines: listing count, number flagged, top flagged title(s), and the link.
 
 ## Notes
-- Only the five newest dates get tabs; older dated pages stay in the repo but are no longer linked.
+- Only the five newest scored dates get tabs; older dated pages stay in the repo but are no longer linked.
 - To change the rubric or script, edit the project-folder copy and the `_arxiv/` copy together.

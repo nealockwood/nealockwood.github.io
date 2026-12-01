@@ -113,7 +113,7 @@ def page(day, items, days):
             body.append(f'<h2>{lab} ({len(xs)})</h2>' + ''.join(card(i, False) for i in xs))
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>arXiv econ {day}</title><style>{CSS}</style>
-<script>window.MathJax={{tex:{{inlineMath:[['$','$']]}}}}</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head>
+<script>window.MathJax={{tex:{{inlineMath:[['$','$'],['\\\\(','\\\\)']]}}}}</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head>
 <body><div class="wrap"><header><h1>arXiv econ, {nice(day)}</h1><p>{len(items)} listings: {n['new']} new, {n['cross']} cross-lists, {n['replaced']} revisions. {len(flagged)} flagged (score &ge; {THRESH}).</p>
 <label class="wctl">Abstract width <input id="abw" type="range" min="40" max="120" value="68"></label></header>
 <nav>{tabs}</nav>{''.join(body)}</div><script>(function(){{var r=document.getElementById('abw'),d=document.documentElement;function set(v,clear){{d.style.setProperty('--abw',v+'ch');if(clear)document.querySelectorAll('.ab').forEach(function(e){{e.style.width=''}})}}
@@ -121,7 +121,8 @@ try{{var v=localStorage.getItem('abw');if(v){{r.value=v;set(v)}}}}catch(e){{}}
 r.addEventListener('input',function(){{set(r.value,true);try{{localStorage.setItem('abw',r.value)}}catch(e){{}}}})}})();</script></body></html>"""
 
 def build(site):
-    days = sorted({os.path.basename(p)[:10] for p in glob.glob(f'{site}/data/????-??-??.json')}, reverse=True)[:NTABS]
+    # only days that have been scored get a page
+    days = sorted({os.path.basename(p)[:10] for p in glob.glob(f'{site}/data/????-??-??.scores.json')}, reverse=True)[:NTABS]
     for d in days:
         items = json.load(open(f'{site}/data/{d}.json'))
         sp = f'{site}/data/{d}.scores.json'
