@@ -1,0 +1,57 @@
+name: Fill arXiv revision abstracts
+
+# Revisions arrive in the arXiv email without abstracts, and the daily run's
+# cloud container can't reach arxiv.org. This fills them from the arXiv API
+# after each push that adds report data, then rebuilds the pages.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["arxiv/data/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arxiv-abstracts
+  cancel-in-progress: false
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Pages repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fill abstracts and rebuild
+        run: |
+          python _arxiv/arxiv_report.py fillapi arxiv
+          python _arxiv/arxiv_report.py build arxiv
+
+      - name: Commit update
+        run: |
+          if git diff --quiet -- arxiv; then
+            echo "No abstract changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add arxiv
+          git commit -m "Fill arXiv revision abstracts"
+          # Other bots push to main, so the base can move. Rebase and retry.
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt); rebasing onto origin/main."
+            git pull --rebase
+          done
+          echo "Could not push after 5 attempts."
+          exit 1

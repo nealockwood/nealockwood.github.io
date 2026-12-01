@@ -26,7 +26,7 @@ Master copies also in the project folder `/mnt/project-files/arxiv-report/` (raw
    grep -c '^arXiv:' RAW_PATH
    ```
    The listing count must match the grep count; if not, report the mismatch and do not publish.
-   Revisions come without abstracts in the email. `parse` tries the arXiv API for them and falls back to title-only if arXiv can't be reached (it can't from the cloud container: arxiv.org is blocked there, the API's robots.txt refuses WebFetch, and WebFetch won't return full abstract text). Don't try other routes; score those revisions on title.
+   Revisions come without abstracts in the email. `parse` tries the arXiv API and, from the cloud container (arxiv.org is blocked there), leaves them title-only. Don't try other routes: the GitHub Action `.github/workflows/update-arxiv-abstracts.yml` runs on every push touching `arxiv/data/`, fills missing abstracts from the arXiv API, rebuilds, and commits "Fill arXiv revision abstracts" a minute or two after your push. Score revisions on title.
 5. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json` (title + abstract; revisions may be title-only). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Revisions are eligible to be flagged like any other listing. Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
 6. Build (re-renders the last 5 days so every tab bar stays current), commit, push:
    ```
@@ -37,7 +37,7 @@ Master copies also in the project folder `/mnt/project-files/arxiv-report/` (raw
    ```
    If the push is rejected because main moved: `git -C $R fetch --depth=50 origin main && git -C $R rebase origin/main`, then push again.
 7. Copy back: `cp -r $R/arxiv/. /mnt/project-files/arxiv-report/site/arxiv/` (skip if the folder doesn't exist).
-8. Check the deploy: `gh api 'repos/nealockwood/nealockwood.github.io/actions/runs?per_page=3' --jq '.workflow_runs[] | "\(.name) \(.status) \(.conclusion) \(.head_sha[:7])"'` should show "pages build and deployment completed success" for your commit. (The cloud container's proxy blocks github.io, so curl to the page fails; a web fetch of the page works.)
+8. Check the deploy (and that the abstract Action's run for your commit succeeded, `gh api 'repos/nealockwood/nealockwood.github.io/actions/runs?per_page=5'`): `gh api 'repos/nealockwood/nealockwood.github.io/actions/runs?per_page=3' --jq '.workflow_runs[] | "\(.name) \(.status) \(.conclusion) \(.head_sha[:7])"'` should show "pages build and deployment completed success" for your commit. (The cloud container's proxy blocks github.io, so curl to the page fails; a web fetch of the page works.)
 9. Report in one or two lines: listing count, number flagged, top flagged title(s), and the link.
 
 ## Notes

@@ -1,6 +1,7 @@
 """Daily arXiv report.
   python3 arxiv_report.py parse RAW.txt SITE DATE   -> SITE/data/DATE.json (listings)
   python3 arxiv_report.py fill SITE DATE ABS.json   -> merge {"id": "abstract"} into SITE/data/DATE.json
+  python3 arxiv_report.py fillapi SITE               -> fill missing abstracts in SITE/data/*.json from the arXiv API (run by GitHub Action)
   python3 arxiv_report.py build SITE                 -> SITE/index.html + SITE/YYYY-MM-DD.html for last 5 days
 Scores live in SITE/data/DATE.scores.json: {"2611.38545": {"score": 7}}; flag if score >= THRESH.
 """
@@ -17,18 +18,22 @@ def detex(s):
 
 API = 'https://export.arxiv.org/api/query?max_results=200&id_list='
 
-def arxiv_abstracts(ids):
-    """Abstracts from the arXiv API; {} if it can't be reached."""
-    import urllib.request, xml.etree.ElementTree as ET
-    try:
-        xml = urllib.request.urlopen(API + ','.join(ids), timeout=30).read()
-    except Exception:
-        return {}
-    ns = {'a': 'http://www.w3.org/2005/Atom'}
-    out = {}
-    for e in ET.fromstring(xml).findall('a:entry', ns):
-        aid = re.sub(r'v\d+$', '', e.find('a:id', ns).text.rsplit('/abs/', 1)[-1])
-        out[aid] = e.find('a:summary', ns).text
+def arxiv_abstracts(ids, batch=50):
+    """Abstracts from the arXiv API, 3s between calls; missing on any failure."""
+    import urllib.request, time, xml.etree.ElementTree as ET
+    ns, out = {'a': 'http://www.w3.org/2005/Atom'}, {}
+    for k in range(0, len(ids), batch):
+        if k:
+            time.sleep(3)
+        try:
+            req = urllib.request.Request(API + ','.join(ids[k:k + batch]), headers={'User-Agent': 'arxiv-daily-report'})
+            root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+        except Exception as e:
+            print('arXiv API failed:', e)
+            break
+        for e in root.findall('a:entry', ns):
+            if e.find('a:summary', ns) is not None:
+                out[re.sub(r'v\d+$', '', e.find('a:id', ns).text.rsplit('/abs/', 1)[-1])] = e.find('a:summary', ns).text
     return out
 
 def fill(items, abs_):
@@ -74,7 +79,8 @@ h2{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;c
 .a{color:var(--mute);font-size:.88rem;margin:3px 0}
 .m{font-size:12px;color:var(--mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px}.m a{color:var(--acc);text-decoration:none}
 .c{background:var(--chip);border:1px solid var(--line);padding:0 7px;border-radius:5px}
-.ab{margin:10px 0 2px;max-width:68ch;padding-left:12px;border-left:2px solid var(--line);font-size:.86rem;line-height:1.55;color:#b4bac4;text-align:justify;hyphens:auto}
+.ab{margin:10px 0 2px;width:var(--abw,68ch);min-width:min(240px,100%);max-width:100%;resize:horizontal;overflow:auto;padding-left:12px;border-left:2px solid var(--line);font-size:.86rem;line-height:1.55;color:#b4bac4;text-align:justify;hyphens:auto}
+.wctl{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:var(--mute)}.wctl input{accent-color:var(--acc);width:180px}
 details summary{cursor:pointer;font-size:12px;color:var(--acc);margin-top:6px;list-style:none}details summary::-webkit-details-marker{display:none}
 details summary::before{content:'\\25B8  '}details[open] summary::before{content:'\\25BE  '}
 """
@@ -89,7 +95,7 @@ def card(it, flagged):
            f'<div class="a">{html.escape(it["authors"])}</div><div class="m">{" ".join(meta)}</div>']
     if it['abstract']:
         ab = f'<p class="ab">{html.escape(it["abstract"])}</p>'
-        out.append(ab if flagged else f'<details><summary>Abstract</summary>{ab}</details>')
+        out.append(f'<details{" open" if flagged else ""}><summary>Abstract</summary>{ab}</details>')
     return ''.join(out) + '</div>'
 
 def page(day, items, days):
@@ -106,8 +112,11 @@ def page(day, items, days):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>arXiv econ {day}</title><style>{CSS}</style>
 <script>window.MathJax={{tex:{{inlineMath:[['$','$']]}}}}</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head>
-<body><div class="wrap"><header><h1>arXiv econ, {nice(day)}</h1><p>{len(items)} listings: {n['new']} new, {n['cross']} cross-lists, {n['replaced']} revisions. {len(flagged)} flagged (score &ge; {THRESH}).</p></header>
-<nav>{tabs}</nav>{''.join(body)}</div></body></html>"""
+<body><div class="wrap"><header><h1>arXiv econ, {nice(day)}</h1><p>{len(items)} listings: {n['new']} new, {n['cross']} cross-lists, {n['replaced']} revisions. {len(flagged)} flagged (score &ge; {THRESH}).</p>
+<label class="wctl">Abstract width <input id="abw" type="range" min="40" max="120" value="68"></label></header>
+<nav>{tabs}</nav>{''.join(body)}</div><script>(function(){{var r=document.getElementById('abw'),d=document.documentElement;function set(v,clear){{d.style.setProperty('--abw',v+'ch');if(clear)document.querySelectorAll('.ab').forEach(function(e){{e.style.width=''}})}}
+try{{var v=localStorage.getItem('abw');if(v){{r.value=v;set(v)}}}}catch(e){{}}
+r.addEventListener('input',function(){{set(r.value,true);try{{localStorage.setItem('abw',r.value)}}catch(e){{}}}})}})();</script></body></html>"""
 
 def build(site):
     days = sorted({os.path.basename(p)[:10] for p in glob.glob(f'{site}/data/????-??-??.json')}, reverse=True)[:NTABS]
@@ -140,5 +149,14 @@ if __name__ == '__main__':
         miss = fill(items, json.load(open(absf)))
         json.dump(items, open(p, 'w'), indent=1, ensure_ascii=False)
         print(len(miss), 'still missing', miss)
+    elif cmd == 'fillapi':  # fill missing abstracts from the arXiv API for every saved day
+        site = sys.argv[2]
+        for p in sorted(glob.glob(f'{site}/data/????-??-??.json')):
+            items = json.load(open(p))
+            miss = [i['id'] for i in items if not i['abstract']]
+            if miss:
+                left = fill(items, arxiv_abstracts(miss))
+                json.dump(items, open(p, 'w'), indent=1, ensure_ascii=False)
+                print(p, len(miss) - len(left), 'filled,', len(left), 'still missing')
     elif cmd == 'build':
         print('built', build(sys.argv[2]))
