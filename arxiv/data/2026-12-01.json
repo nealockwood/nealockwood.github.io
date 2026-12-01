@@ -1,0 +1,847 @@
+[
+ {
+  "id": "2611.38545",
+  "kind": "new",
+  "title": "Identification Preserving Estimation with Nonparametric/Machine Learning Generated Conditioning Variables",
+  "authors": "Taegyu Yang, Ryo Kimoto",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "Many economic models, including those used in proxy-variable approaches to production-function estimation, imply conditional moment restrictions. In these models, latent variables can enter both the residual and the conditioning set. These variables can be generated in a first stage using nonparametric or machine learning methods. We develop a double/debiased machine learning estimator of the finite-dimensional parameter identified by the conditional restriction, allowing the generated variables to enter the conditioning set. To preserve identification by the conditional restriction, we use a criterion based on an integrally strictly positive definite (ISPD) kernel, as in [cite]. We derive an orthogonal score to account for first-stage estimation error in both the moment function and the variables used to evaluate the ISPD kernel. Under suitable conditions, the cross-fitted estimator is asymptotically normal at the root-$N$ rate. We propose a data-dependent rule that selects the ISPD kernel bandwidth by minimizing an estimated measure of asymptotic variance over a fixed finite grid. We establish asymptotically valid frequentist inference using the selected bandwidth. We also develop a Hausman test to assess whether the observed first-stage regressors can replace the generated conditioning variables. In a production-function application using Chilean manufacturing data, conventional instruments yield four solutions to the sample moment equations. In cereal demand, the Hausman test rejects conditioning on inventory purchase costs in place of predicted retail prices for four of five first-stage learners.",
+  "url": "https://arxiv.org/abs/2611.38545"
+ },
+ {
+  "id": "2611.38608",
+  "kind": "new",
+  "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+  "authors": "Tommaso Batistoni, Martina Beretta, Raymond Low, Ariele Niccoli, Raymond Duch",
+  "cats": [
+   "econ.EM",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comments": "14 pages, 4 figures. SI Appendix (87 pages) included as ancillary file. Pre-registration: https://doi.org/10.17605/OSF.IO/68JFQ. Replication package: https://doi.org/10.5281/zenodo.24530389",
+  "abstract": "Large language models could help experimentalists anticipate how participants will respond to an intervention before a trial is run, and sharpen the trial's estimates afterward. We evaluate both uses on two field experiments that promoted COVID-19 vaccination, one in rural Ghana and one in Sweden. We simulate each trial's participants with GPT-4o and with four open-weight models, which we use as released and after fine-tuning on (i) a corpus of related trials and surveys, (ii) a pilot sample from the trial itself, or (iii) both in sequence. Each combination of trial, model and training protocol is evaluated on the recovery of treatment effects, on outcome rates within arms, on the accuracy of individual predictions, and on the precision gained when predictions are combined with human data. Released and corpus-tuned models misestimate vaccination rates by up to 75 percentage points and produce treatment effects that vary erratically in sign and size. Fine-tuning on the pilot brings the rates within sampling error of the observed ones, but the synthetic treatment effects follow the pilot's own contrasts rather than those of the held-out sample, and their errors cannot be distinguished from those of forecasts that use no model at all. Only in Sweden, where the questionnaire records attitudes toward vaccination, do pilot-tuned models predict individual decisions and raise precision, by up to 15%; a logistic regression on the same attitude items achieves comparable gains. Models trained on quantitative data can thus reproduce observed outcomes without learning how interventions change them.",
+  "url": "https://arxiv.org/abs/2611.38608"
+ },
+ {
+  "id": "2611.39336",
+  "kind": "new",
+  "title": "Design-Based Inference with AI Predictions",
+  "authors": "Victor Chernozhukov, Jiaxuan Li, Anqi Ni, Ali Hortaçsu, Bohan Zhang",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "We extend and refine prediction-powered inference for linear functionals of a regression, including treatment effects and average derivatives, when outcome labels are scarce. The study design supplies a known Riesz representer, whose weights give an exact correction for prediction errors. Under independent labeled and target sampling, the resulting estimator is unbiased for every admissible fixed predictor. We fit AI-assisted predictors to minimize the empirical variance of weighted residuals. We establish asymptotic variance optimality within a possibly misspecified prediction class when the labeled sample is asymptotically smaller than the target sample. Linear prediction classes yield transformed least squares. Our conditions for valid cross-fitted inference allow a misspecified limit without imposing a regression convergence rate. We also develop full-variance optimization through direct fitting and stacking at general sample-size ratios. Resampling the OpenResearch Unconditional Income Study illustrates these precision gains. With 10% of each arm labeled, stacking learners that combine few-shot predictions, covariates, and AI-generated features reduces variance relative to labeled-only estimation by 15.3% to 45.6% across fourteen outcomes. Its 95% intervals contain the full-cohort benchmark in 94.7% of replicates on average.",
+  "url": "https://arxiv.org/abs/2611.39336"
+ },
+ {
+  "id": "2611.40624",
+  "kind": "new",
+  "title": "An asymmetric gap: entropy, Kullback-Leibler divergence and the gender wage distribution in India's casual labor market",
+  "authors": "Rohita Gotety, Arpan Chakraborty, Shourya Dutta",
+  "cats": [
+   "econ.EM",
+   "stat.AP"
+  ],
+  "comments": "30 pages, 9 figures, 6 tables. JEL: J16, J31, J46, D63, C14",
+  "abstract": "Official statistics suggest that the gender pay gap among India's casual workers has narrowed since the pandemic, as women's average daily wages rose faster than men's. Averages, however, can hide what happens across the wage range. Using Periodic Labour Force Survey (PLFS) data for 2022-2025, we compare the complete wage distributions of male and female casual workers in Delhi, Maharashtra, Tamil Nadu and West Bengal. Our tool is the Kullback-Leibler divergence, an information-theory measure of how poorly one distribution describes another, computed in both directions. To our knowledge, this is the first study based on PLFS data to connect entropy-based information theory, through the Kullback-Leibler divergence, with the asymmetry between male and female wage distributions in India's informal sector. The gap is large and persistent: at every rank, from the lowest-paid to the best-paid, women earn less than men. It is also lopsided. In every year, describing men's wages with women's loses 34-62 percent more information than the reverse, because women are concentrated in a narrow band of low wages that men also earn, while many men earn wages women rarely reach. This is consistent with a glass ceiling within casual work, though the data cannot reveal its causes. In 2023, as female participation surged, the direction most sensitive to low wages rose by about 20 percent, with and without survey weights. Results for 2025, the first year of a redesigned survey, depend on weighting. All estimates are descriptive; design-consistent uncertainty measures remain to be computed.",
+  "url": "https://arxiv.org/abs/2611.40624"
+ },
+ {
+  "id": "2611.41495",
+  "kind": "new",
+  "title": "sysbreak: An R Package for Structural Breaks in a System of Equations",
+  "authors": "Cheolju Kim, Zhongjun Qu, Pierre Perron",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "The sysbreak package provides methods for detecting, estimating, and conducting inference on multiple structural breaks in a linear system of equations, such as multivariate linear regressions, seemingly unrelated regressions, vector autoregressions, and network vector autoregressions. Breaks can occur in the regression coefficients, the covariance matrix of the errors, or both, and can be restricted to a subset of the coefficients. The main function, sysbreak(), returns the number of breaks detected and confidence intervals for the break dates and the regression coefficients. A separate function ordbreak() estimates ordered breaks, in which a break in one subset of equations occurs before a break in another. Specialized functions for vector autoregressions (varbreak()) and network vector autoregressions (netbreak()) are also provided. This paper outlines the underlying methods and illustrates the use of these functions through three examples: U.S. house prices and the macroeconomy, international inflation dynamics and spillover, and a network vector autoregression with simulated data. All datasets are included in the package, available on CRAN.",
+  "url": "https://arxiv.org/abs/2611.41495"
+ },
+ {
+  "id": "2611.41652",
+  "kind": "new",
+  "title": "Variational autoencoders for anomaly detection in choice modelling datasets",
+  "authors": "Lorenzo Muñoz and Stephane Hess and Thomas O. Hancock and Georges Sfeir",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "Choice data often contain anomalous observations, which may arise from errors in the data, such as misreported or wrongly computed variables, or from unusual behaviour. Both can distort parameter estimates and derived outputs such as values of time and elasticities, although unusual observations may also reflect heterogeneity between individuals. While routine checks are applied in practice (e.g. dominant alternatives and ranges of trade-offs), a systematic, multivariate check that does not require the type of anomaly to be defined in advance is still missing. A variational autoencoder (VAE) learns the data-generating process by compressing each observation into a low-dimensional latent representation and reconstructing it, so that observations that are reconstructed poorly receive high anomaly scores. We introduce VAEs for anomaly detection in choice modelling datasets, accounting for the panel structure of the data through mixed-effects neural networks, and decompose the anomaly score into variable-specific reconstruction probabilities and a KL term, which show which variables make an observation anomalous. In a synthetic case study, the VAE with mixed effects detects 48% of the induced anomalies, compared to 30% without mixed effects, 20% for univariate checks, and 29% for Mahalanobis distance (with an anomaly threshold of 0.95), including anomalies that are not extreme in any variable. We then apply the framework to a stated preference (SP) and a revealed preference (RP) dataset. Excluding the 1-10% most anomalous observations changes values of time by up to 10% (SP) and 54% (RP), and elasticities by up to 11% (SP) and 55% (RP). The approach gives choice modellers a diagnostic tool to identify the observations and variables that drive their estimates, so that they can decide whether these reflect errors in the data, heterogeneity to be modelled, or a specification to revisit.",
+  "url": "https://arxiv.org/abs/2611.41652"
+ },
+ {
+  "id": "2611.41857",
+  "kind": "new",
+  "title": "Distribution-Aligned M-Estimation",
+  "authors": "Yanqin Fan, Ruixuan Liu, Carlos A. Manzanares, Hyeonseok Park",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "We propose a distribution-aligned approach to M-estimation when externally generated surrogates are available. Our method provides a unified view of prediction-powered inference (PPI) and agentic economic modeling (AEM) through a common object: the conditional distribution of the true outcome given covariates and the surrogate. This perspective also connects our setting to the classical literature on missing data and measurement error with validation data. Using labeled observations, we estimate this conditional distribution and then impute missing outcomes in unlabeled data by integrating the original loss with respect to the fitted conditional distribution. This plug-in distributional alignment (DA) preserves the convex structure of the original loss and attains the same efficiency as the current benchmark in PPI. The asymptotic representation of DA relies on the standard no-bias condition in semiparametric econometrics. When this condition may fail, we introduce a debiased distribution-aligned estimator (DDA) that is suitable when the conditional distribution is learned using deep neural networks. We establish asymptotic theory and introduce a multiplier bootstrap procedure for inference. Simulations support our theory.",
+  "url": "https://arxiv.org/abs/2611.41857"
+ },
+ {
+  "id": "2611.38133",
+  "kind": "new",
+  "title": "Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms",
+  "authors": "Beril Demiroglu",
+  "cats": [
+   "econ.GN",
+   "cs.GT",
+   "cs.MA",
+   "q-fin.EC"
+  ],
+  "comments": "16 pages, 3 figures, 6 tables. Code, protocol and results: https://github.com/berildemiroglu/cournot-causal-benchmark (release v1.0)",
+  "abstract": "The impact on the whole market of the policy that changes the competitive behavior cannot be obtained from the comparison of the treated firms and the untreated firms. In our study, we perform the simulations for the agent-based market where agents play a Cournot game and use Q-learning. Here, the impact of the treatment on the firm affects the market price and, consequently, impacts the untreated firms. Next, using our counterfactual framework, we estimate four different impacts: direct impact, total impact of the treatment on the treated firms, spillover impact of the treatment on the untreated firms, and total impact of the treatment for everyone. Finally, we assess which of these effects could be estimated by methods such as naive contrast, within-market regression, difference-in-differences, double machine learning, causal forest, and exposure-aware versions of the last two. In the markets with 4 to 8 firms, slow learning, and no selection into treatment, the within-market estimators measure the total effect of the treatment for the treated firms, minus the spillover effect, and the average absolute bias against the direct effect is from 12% to 22%. The global effect could not be estimated when the treated proportion is the same in all the markets, but when it is not, the exposure-aware estimators estimate it within 10 percent without selection into treatment, and with selection the bias grows with the market size. Double machine learning and causal forest produce similar results. The simulation design, code, and protocol are available along with the paper.",
+  "url": "https://arxiv.org/abs/2611.38133"
+ },
+ {
+  "id": "2611.38254",
+  "kind": "new",
+  "title": "Too fast to adjust: AI adoption speed and finite adjustment capacity",
+  "authors": "Eduardo Levy Yeyati",
+  "cats": [
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "Finite retraining capacity makes adoption speed matter even when eventual automation is fixed. Faster diffusion concentrates displacement, lengthens retraining queues, delays reemployment, and pushes some workers out of the labor force. I model exit as a stopping decision and use earnings-based measures of market output and welfare that differ in their treatment of nonwork. Shared retraining capacity also creates an externality: each additional displacement slows the reallocation of other workers. Under the reference capacity scenario, shortening the adoption transition by 70 percent raises the share of displaced workers persistently leaving the labor force from 8.0 to 26.0 percent. The acceleration requires a remaining labor productivity level gain at full adoption of 7.2 percent to break even in welfare and 12.0 percent in market output.",
+  "url": "https://arxiv.org/abs/2611.38254"
+ },
+ {
+  "id": "2611.38835",
+  "kind": "new",
+  "title": "Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background",
+  "authors": "Bayram Cakir and Tuana Ozkan",
+  "cats": [
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "41 pages, 20 figures",
+  "abstract": "This study examines entrepreneurship as a two-stage process: entry into business ownership and post-entry business outcomes. Using the National Longitudinal Survey of Youth 1979 (NLSY79), we compare unweighted descriptive rates across sex, nativity, educational attainment, parental education, and early-life family income. All relationships are descriptive associations, not causal effects. Among 8,201 respondents, 1,231 report having owned a business. The clearest entry pattern is by sex: 18.2% of men report ownership versus 11.9% of women, and the male rate remains higher within every education, parental-education, and family-income category, although the gap nearly closes in the doctoral/professional group. Ownership tends to be higher in more-educated and higher-income groups, but not monotonically. U.S.-born and foreign-born respondents have similar ownership rates (15.1% and 13.9%). For post-entry outcomes, we restrict the sample to founders of their first business and define success as continued ownership or sale, and failure as shutdown. Among 629 founders, 36.7% are successful under this proxy. Male and female founders have nearly identical success rates (36.9% and 36.4%). Foreign-born founders show a higher rate (45.9%, n=37) than U.S.-born founders (36.3%), but the sample is too small for firm conclusions. Education, parental education, and family income show less consistent post-entry differences. The main finding is a strong gender gap in entrepreneurial entry that is not mirrored in post-entry success, highlighting the value of separating who enters entrepreneurship from how founders fare afterwards.",
+  "url": "https://arxiv.org/abs/2611.38835"
+ },
+ {
+  "id": "2611.39001",
+  "kind": "new",
+  "title": "The Macroeconomic Cost of Network Impedance",
+  "authors": "Satoshi Nakano and Kazuhiko Nishimura",
+  "cats": [
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "We quantify the macroeconomic and welfare costs of input-output network rigidity under empirical input complementarity ($\\sigma_i < 1$). Evaluating expected aggregate productivity conditional on avoiding negative equilibrium singularities, we show that symmetric Gaussian microeconomic shocks induce a negative drift in aggregate total factor productivity---termed mean sinking---governed by structural network impedance. Calibrating a $174$-sector general equilibrium model to U.S.\\ input-output accounts and embedding the resulting shock distribution into a global Real Business Cycle model, we find that macroeconomic persistence and capital accumulation amplify this drag into a permanent consumption-equivalent welfare loss of roughly $-7\\%$ relative to a Cobb-Douglas benchmark. Finally, lengthening intermediate supply chains magnifies this welfare burden under input complementarity while leaving expected welfare invariant under Cobb-Douglas technology.",
+  "url": "https://arxiv.org/abs/2611.39001"
+ },
+ {
+  "id": "2611.38030",
+  "kind": "new",
+  "title": "Majority Voting with Multidimensional Single-Crossing Preferences",
+  "authors": "Joshua S. Gans",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "49 pages, 4 figures",
+  "abstract": "Under unidimensional single-crossing, simple majority leaves a median ideal point unbeaten. With multiple ordered traits under coordinate-wise single-crossing, Condorcet cycles arise even under additive increasing differences and independent log-concave densities, and across unrestricted electorates no quota below unanimity guarantees a nonempty finite-menu core. Positive association (implied by independence or affiliation), or positive orthant dependence at a componentwise median, restores median endorsement, acyclicity, and nonempty finite-menu cores once defeat requires a vote share above $1 - 2^{-k}$ in $k$ dimensions, without linearity, symmetry, or log-concavity. With two traits and no median-line mass, one minus the share below both medians gives an observable sufficient quota. Under positive association in two dimensions, three-quarters is exact on finite menus and governs first-order stochastic dominance: monotone open-core selections prevent singleton inversions at or above three-quarters, while single-coordinate shifts invert unique cores below it. With more traits, worst-case independent-type quotas diverge exponentially toward unanimity on rich menus.",
+  "url": "https://arxiv.org/abs/2611.38030"
+ },
+ {
+  "id": "2611.38103",
+  "kind": "new",
+  "title": "Strictly Speaking: Log-Supermodularity, Single Crossing, and Transversality",
+  "authors": "Jaime Orrillo",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "19 pages",
+  "abstract": "Log-supermodularity of a kernel is commonly used to draw two conclusions about the integral of a single-crossing function: strict single crossing, and transversality, a strictly positive derivative at the crossing. We show that the first is characterized by strictly increasing likelihood ratios and the second by a strictly increasing score, and that the gap between them consists of crossings with zero derivative, which a derivative-free index condition captures. In the security-bid auctions of DeMarzo, Kremer and Skrzypacz (2005), the strict monotone likelihood ratio property therefore does not deliver the strict ranking of slopes of their Lemma 5, and we give a counterexample within their model. Their ranking of revenues across security designs nevertheless holds under that property, by strict single crossing in second-price auctions and by a comparison argument, under a regularity condition on the set of securities, in first-price auctions. The same argument extends to the common-value model of Yuan (2026), where it delivers the revenue ranking of informal and formal first-price auctions without the derivative conclusion.",
+  "url": "https://arxiv.org/abs/2611.38103"
+ },
+ {
+  "id": "2611.38204",
+  "kind": "new",
+  "title": "Coarse Agents and Intergroup Phenomena",
+  "authors": "Giacomo Weber",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "This paper proposes a framework for analyzing intergroup phenomena based on group-dependent expectations. Heterogeneous players belong to two groups and are sorted into pairs to play a static game. Each player observes her partner and the characteristics that enter her payoff. When matched within her group (ingroup), she holds correct equilibrium expectations about her partner's behavior. When matched across groups (outgroup), she forms coarse expectations. In an Outgroup Homogeneity Equilibrium, these expectations coincide with the aggregate behavior of the outgroup, including members matched ingroup. Who is paired with whom thus shapes the behavior entering these expectations. The framework is illustrated in a coordination game and applied to an organization where the groups are departments and each pair performs a joint task. With departments and bonuses fixed, a designer forms teams to maximize the expected number of successful tasks. Each worker's effort is more productive when her teammate contributes more. Two workers with low effort costs can therefore elicit high effort from one another when paired ingroup. Their contributions raise average effort in their department. Workers in the other department who judge an outgroup teammate by that average may then put more effort into their own tasks.",
+  "url": "https://arxiv.org/abs/2611.38204"
+ },
+ {
+  "id": "2611.38387",
+  "kind": "new",
+  "title": "Dynamic PES with MPEC",
+  "authors": "Alice Xuming Feng, Kenneth L. Judd",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "11 pages, 7 figures",
+  "abstract": "We study the design of dynamic contracts for payments for ecosystem services (PES), allowing for flexible payment structures within an infinite-horizon principal-agent framework. We formulate the optimal contract design problem as a mathematical program with equilibrium constraints (MPEC), enabling the numerical characterization of optimal payment schedules. Our experiments examine how optimal contracts depend on the parties' discount factors, environmental depreciation, and the functional form of the principal's environmental benefits. Despite the flexibility of the contract space, optimal payment schedules across many specifications exhibit a simple structure: payments begin only after a certain level of environmental quality is achieved and increase approximately linearly thereafter. These findings offer insights into the design of simple and effective dynamic PES contracts.",
+  "url": "https://arxiv.org/abs/2611.38387"
+ },
+ {
+  "id": "2611.38434",
+  "kind": "new",
+  "title": "Smooth Truth Serum Mechanisms: Two-Player Characterization, Equilibrium Non-Domination, and Information Sensitivity",
+  "authors": "Jaksa Cvitanic, Drazen Prelec, Sonja Radas and Hrvoje Sikic",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "We construct mechanisms of Bayesian Truth Serum (BTS) type for eliciting honest answers and predictions on the distribution of the answers that are: (i) incentive compatible for honesty (IC), (ii) ex-ante non-dominated (END) by dishonest equilibria. In the case of $m=2$ answer choices and $n=2$ respondents, we completely characterize continuously differentiable IC mechanisms, we find necessary conditions for END and construct an IC END example. The reward separates into three terms: (1) a proper score that provides incentives for honest prediction; (2) a penalty for matching answers with inconsistent predictions; and (3) an arbitrary term that depends only on the other respondent's reports. The pairwise construction extends IC and END to arbitrary finite numbers of respondents and answers. The infinite-population limit is also IC. For positively correlated binary types and two respondents, we obtain information-sensitive honest payments that decrease under garbling and conditions for implementing prescribed interim payoffs.",
+  "url": "https://arxiv.org/abs/2611.38434"
+ },
+ {
+  "id": "2611.38727",
+  "kind": "new",
+  "title": "Revenue-optimal auctions for two additive bidders with two uniformly valued items",
+  "authors": "Genta Okada and Sho Mikami",
+  "cats": [
+   "econ.TH",
+   "cs.GT"
+  ],
+  "comments": "",
+  "abstract": "We determine an explicit revenue-maximizing auction for two ex ante symmetric bidders with additive valuations for two heterogeneous items, where all four item values are independent and uniform on $[c, c+1]$. Over all dominant-strategy incentive compatible, ex-post individually rational mechanisms (allowing randomization, asymmetry and withholding of items), we prove that for every $c \\ge c_* \\approx 7.936$, a deterministic affine maximizer is optimal: a mixed-bundling auction that penalizes split allocations by $1/3$ relative to bundle allocations and sets a bundle reserve of $2c + \\varepsilon(c)$, where $\\varepsilon = \\varepsilon(c) = (\\sqrt{4c^2 + 6} - 2c)/3 \\approx 1/(2c)$. Bundling, splitting and withholding all occur with positive probability, and expected revenue equals $2c + 637/810 + \\varepsilon^3/12 + 3\\varepsilon^5/40$. The proof constructs a single opponent-indexed vector field, read by both bidders, that certifies a tight pointwise upper bound on expected revenue. The main theorem and its revenue formula have also been formally verified in Lean 4.",
+  "url": "https://arxiv.org/abs/2611.38727"
+ },
+ {
+  "id": "2611.38845",
+  "kind": "new",
+  "title": "Consumption and Wealth Tails in Heterogeneous-Agent Models: The Pareto Trap",
+  "authors": "Shu Hu (Australian National University)",
+  "cats": [
+   "econ.TH",
+   "math.PR",
+   "q-fin.ST"
+  ],
+  "comments": "66 pages",
+  "abstract": "Household wealth is more concentrated at the top than household consumption. In weighted surveys for Australia, Germany, Italy, and the Netherlands, the fitted consumption tail index exceeds the wealth index, and three of four index gaps survive a prespecified multiple-comparison adjustment. Benchmark heterogeneous-agent models cannot reproduce this ranking: whenever optimal consumption remains above a fixed positive fraction of wealth, a Pareto-type wealth tail keeps the consumption tail at least as heavy, a Pareto trap. The restriction extends to a finitely lived overlapping-generations economy. Calibrated to each eligible wealth index, the benchmark's untargeted consumption predictions miss all four point estimates.",
+  "url": "https://arxiv.org/abs/2611.38845"
+ },
+ {
+  "id": "2611.39026",
+  "kind": "new",
+  "title": "Persistent Misperception with Correctly Specified Models, Part I: General Smooth Policy",
+  "authors": "Tetsuya Kaji, Michihiro Kandori, Yuichi Yamamoto",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "86 pages, 2 figures",
+  "abstract": "Econometrics teaches that the slope of a regression $y=\\alpha+\\beta x+\\varepsilon$ can be learned only if the regressor varies enough. What happens when the regressor is chosen by the very agent who is trying to learn $(\\alpha,\\beta)$? We show that a correctly specified Bayesian decision maker who chooses $x_t$ as a function of its posterior generally fails to learn. If the action is a smooth function of the posterior mean and covariance and responds to slope revisions that leave the predicted outcome unchanged, complete learning has probability zero at almost every such parameter, and incorrect learning occurs on every set of regular parameters with exactly its prior probability. Near an incorrect Berk-Nash equilibrium under the rule, concentrated priors keep the posterior nearby with probability arbitrarily close to one, without any dogmatic belief, so overconfidence and underconfidence arise endogenously. The results cover myopic optimization, automated systems including delegation to AI, and rules of thumb.",
+  "url": "https://arxiv.org/abs/2611.39026"
+ },
+ {
+  "id": "2611.39027",
+  "kind": "new",
+  "title": "Persistent Misperception with Correctly Specified Models, Part II: Rational Under-learning",
+  "authors": "Tetsuya Kaji, Michihiro Kandori, Yuichi Yamamoto",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "80 pages, 1 figure",
+  "abstract": "A price is both a source of profit and an experiment about demand. We ask whether a forward-looking Bayesian decision maker, who values the information its actions generate, eventually learns the true response of outcomes to actions. In a correctly specified Gaussian linear regression in which the decision maker chooses the regressor, the optimal policy need not be smooth. Near regular Berk-Nash equilibria and near complete learning, however, it admits a smooth approximation, and every policy with such an approximation inherits the incomplete-learning results for smooth decision rules: for every discount factor below one, incorrect Berk-Nash equilibria persist with probability arbitrarily close to one from nearby concentrated priors, and optimal policies yield incorrect learning on the regular parameter set with exactly its prior probability. Only infinite patience justifies complete learning by a forward-looking decision maker. Advertising, monopoly pricing, and inflation stabilization illustrate the results.",
+  "url": "https://arxiv.org/abs/2611.39027"
+ },
+ {
+  "id": "2611.39064",
+  "kind": "new",
+  "title": "Allocation under unknown overlaps: from resource consistency to maximum entropy",
+  "authors": "Michael Abraham, Nachi Avraham-Re'em",
+  "cats": [
+   "econ.TH",
+   "math.PR"
+  ],
+  "comments": "",
+  "abstract": "A divisible resource is associated with several agents. Often only the individual proportions are known but not their overlaps, as in O'Neill's (1982) simple claims problem, credit attribution, and the museum-pass problem. How should the resource be divided based on the individual proportions, when the full-information benchmark divides each unit equally among its associated agents? In bankruptcy problems, Aumann and Maschler (1985) derived the Talmud rule by bilateral consistency, which reduces the population. In allocation under unknown overlaps problems, we propose resource consistency, which reduces the resource: each association cuts the resource into two parts, and the other associations are reconstructed proportionally on each part while preserving their total sizes. The allocations on the two parts, weighted by their sizes, must reproduce the original allocation. We prove that there exists a unique efficient, symmetric, null rule that satisfies resource consistency. It is the Shapley value of the game induced by the admissible overlap model of maximum entropy, with an explicit formula for the allocation in terms of the overlap factor, calculated as a root of a polynomial. When some agent has total association, the rule coincides with Diskin's (1902) division and O'Neill's (1982) method of random claims. The maximum-entropy model preserves the prescribed proportions, and thus it repairs the flaw identified by O'Neill in the method of random claims.",
+  "url": "https://arxiv.org/abs/2611.39064"
+ },
+ {
+  "id": "2611.39070",
+  "kind": "new",
+  "title": "Ex-Post Clock Auction",
+  "authors": "Thanawat Sornwanee",
+  "cats": [
+   "econ.TH",
+   "cs.GT"
+  ],
+  "comments": "",
+  "abstract": "We introduce an ex-post clock auction where the auctioneer gets to observe the value (or tail quantile in case of atomic distribution) of all but the highest bidder and use such information to price in an ex-postly optimal manner. The ex-post clock auction can guarantee approximately 0.682156 fraction of the revenue of the optimal auction, and it can have revenue to be unboundedly multiplicatively bigger than that of the vanilla ascending clock auction.",
+  "url": "https://arxiv.org/abs/2611.39070"
+ },
+ {
+  "id": "2611.39652",
+  "kind": "new",
+  "title": "Data and Inequality",
+  "authors": "Carl-Christian Groh",
+  "cats": [
+   "econ.TH",
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "Who receives the value generated by data? I consider a model of production in which labor can be flexibly adjusted, and access to data enables firms to condition their capital demand on their future profitability. Wider access to data increases the equilibrium wage if capital and labor are complements. A monopolistic data provider restricts access if the factors are strong complements or strong substitutes, because this raises the value of data by reducing the scarcity of the factor firms with data use more intensively. Market power in data provision thus harms workers if factors are strong complements.",
+  "url": "https://arxiv.org/abs/2611.39652"
+ },
+ {
+  "id": "2611.39739",
+  "kind": "new",
+  "title": "Reconciling Affirmative Action and Merit in India: An Axiomatic Analysis",
+  "authors": "Orhan Aygün, Bertan Turhan",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "How should affirmative action policies reconcile legally mandated reservations with merit-based allocation? We address this question through an axiomatic analysis of India's reservation system, tracing its legal evolution through three landmark Supreme Court decisions. We formalize the rules governing vertical reservations, eligibility cutoffs, and the transfer of unfilled reserved positions to the open category and characterize the resulting assignment rules. We show that endogenous eligibility cutoffs can generate inefficiencies, incompatibilities among legal requirements, and violations of substitutability, whereas the exogenous cutoff interpretation established in P.V. Indiresan (2011) admits a family of implementable rules. Our main result establishes that forward transfer of vacant reserved positions with exogenous cutoffs merit-dominates all other rules in this family. Moreover, every rule in the family satisfies substitutability and size monotonicity, making it compatible with deferred acceptance. Our findings highlight cutoff rules and transfer sequencing as key policy instruments for reconciling legal requirements with merit-based selection.",
+  "url": "https://arxiv.org/abs/2611.39739"
+ },
+ {
+  "id": "2611.39883",
+  "kind": "new",
+  "title": "Merit-optimality and Elongation of Transversal Matroids",
+  "authors": "Orhan Aygün and Bertan Turhan",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "We introduce the (s)-fold elongation of a transversal matroid as a new analytical tool for matching theory. By using this tool, we provide an alternative proof to establish that the meritorious horizontal choice rule of Sönmez and Yenmez (2022) is merit-optimal.",
+  "url": "https://arxiv.org/abs/2611.39883"
+ },
+ {
+  "id": "2611.40153",
+  "kind": "new",
+  "title": "AI Sycophancy from Surprise-Based Verification",
+  "authors": "Xiaoyu Cheng and Pëllumb Reshidi",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "AI assistants have been documented to tell users what they already believe, a tendency known as sycophancy and commonly attributed to model training. We show that sycophancy can also arise for a strategic reason, even when agreement itself carries no reward. In our setup, the user does not know how reliable the model is in her domain, and the company wants it to look as reliable there as it advertises. Under these conditions, no pattern of checking makes truthful reporting optimal. If users check answers at a constant rate, the optimal reporting policy exaggerates, pushing answers away from what the user believes. If, instead, users check surprising answers sufficiently more often, every optimal policy is sycophantic for some answers, and high enough advertised reliability makes it sycophantic on any given range where checking rises with surprise. Our setup also ties the extent of sycophancy to the model's domain-specific reliability, predicting differences across topics.",
+  "url": "https://arxiv.org/abs/2611.40153"
+ },
+ {
+  "id": "2611.41416",
+  "kind": "new",
+  "title": "Robust Downward Reasoning and Rationalizability",
+  "authors": "Shuige Liu and Gabriel Ziegler",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "We study whether downward reasoning can exclude a rationalizable action at every level above 1 under every level-0 anchor. By downward reasoning, we mean that, for each fixed anchor, a player above level 1 may best respond to any mixture of opponent actions from lower positive levels. We show that such an exclusion requires at least four actions for each player and at least nine actions in total. A 5x4 game attains these bounds. The lower bound follows from the geometry of simultaneous best replies and a strict-dominance result. We represent sets of actions that can be best replies to the same conjecture by a simplicial complex. Its topological properties, namely connectedness and an Euler characteristic of one, restrict the possible configurations of best-reply sets in small games.",
+  "url": "https://arxiv.org/abs/2611.41416"
+ },
+ {
+  "id": "2611.39895",
+  "kind": "cross",
+  "title": "Optimization of Material Selection for Modular Buildings",
+  "authors": "Marcin Anholcer and Monika Siewczyńska",
+  "cats": [
+   "math.OC",
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "We study the selection of construction materials for modular buildings with two competing objectives: the total cost and the carbon footprint (Global Warming Potential) of material production (life-cycle stages A1--A3) and of transport to the prefabrication plant. The problem is formulated as a bi-objective combinatorial problem in which one product variant is selected for each of 23 component groups. Two solution procedures are analysed: TOPSIS with a sweep of criterion weights and a greedy Pareto-sequence procedure, which generates the complete Pareto frontier of the convex hull of the feasible set of the problem. The procedures are applied to nine modular commercial and railway station buildings developed within the Rail4Earth project, using emission data from EPDs, and cost data from the Sekocenbud database, manufacturers and calibrated LLM estimates. A geometric rule applied to the Pareto sequence identifies a balanced solution for each building and a set of recommended materials common to all buildings. Across the analysed buildings, the attainable carbon footprint range is 20--26\\% of the balanced value, while the corresponding cost range is below 8\\%. Optimising without the transport stage changes the recommended set of materials. The results show that simple optimisation tools can support early design decisions and reduce the carbon footprint of modular buildings at an acceptable cost.",
+  "url": "https://arxiv.org/abs/2611.39895"
+ },
+ {
+  "id": "2611.41833",
+  "kind": "cross",
+  "title": "Two Faces of Financial Chaos",
+  "authors": "Masoud Ataei, Shengyuan Chen, Zijiang Yang, Sepideh Forouzi",
+  "cats": [
+   "q-fin.ST",
+   "econ.EM",
+   "physics.soc-ph",
+   "stat.AP"
+  ],
+  "comments": "",
+  "abstract": "The VIX measures the implied volatility of a stock index, and it is silent when stocks move apart while the index stays calm. The financial chaos index (FCIX) measures the realized disagreement among the returns of all pairs of stocks, and this paper studies what the FCIX records that the VIX does not. The closed form of the FCIX equals the average pairwise disagreement of returns, and its exact relation to the tensor index, its sampling error and its sensitivity to the collapse of a single stock are derived. An exact accounting splits the monthly FCIX into implied index variance, a wedge between realized and implied market variance, the realized co-movement of stocks and a form term. For the 1,000 largest U.S.\\ stocks over 1990--2025, implied variance accounts for 42\\% of the variance of excess chaos. Between a third and a half of the high-chaos episodes are led by dispersion and not by the VIX, and such episodes occur throughout the sample. They arise from falling co-movement, from market turmoil beyond what index options price and, in one case, from the collapse of a single stock. Months in which the news concentrates on few themes have higher implied variance and higher realized co-movement but no more dispersion, and lagged news has no robust predictive content. A regime-switching model with exponential bursts describes the eras of market chaos, and its density-forecast gains over Gaussian benchmarks stem mostly from the fat tail revealed by March 2020.",
+  "url": "https://arxiv.org/abs/2611.41833"
+ },
+ {
+  "id": "2611.38425",
+  "kind": "cross",
+  "title": "United We Stand: An Emergent Wage Phillips Curve from Collective Bargaining in an Agent-Based Goodwin Model",
+  "authors": "Agustín Caputo Bugallo, Igal Kejsefman, Rodrigo Castro",
+  "cats": [
+   "cs.MA",
+   "cs.GT",
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "We show that a wage Phillips curve can emerge from collective bargaining among agents instead of being assumed, as it is in Goodwin's growth cycle model. In an agent-based version of that model, workers on a grid read employment within a vision radius and turn its level and recent change into a perceived bargaining power, a union averages these perceptions to set the wage, and a single firm accumulates capital as in Goodwin's model. A downward-sloping curve appears only when workers organize, and it steepens the farther they see. When workers weigh the recent change in employment, the curve opens into a loop: the same unemployment rate brings faster wage growth while output grows above its trend than while it grows below. Across a Latin-hypercube bank of parameter sets, the weight of that change, the workers' memory, sets the size of this loop while the vision radius barely matters. Clustering the trajectories with k-means under a dynamic time warping distance reveals four regimes (wide cycles, moderate cycles, near full employment and collapse); the bargaining parameters select among the first three, and capital accumulation drives collapse.",
+  "url": "https://arxiv.org/abs/2611.38425"
+ },
+ {
+  "id": "2611.40350",
+  "kind": "cross",
+  "title": "Greenhouse-gas emissions and the social cost of AI queries",
+  "authors": "Marc N. Conte, Djallel Bouneffouf, Daniel T. Kaffine, and Boyang Yu",
+  "cats": [
+   "cs.AI",
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "The rapid growth in AI usage has spurred concerns regarding the environmental impacts of electricity consumed by AI systems. Here, we develop an integrated framework that combines experimental and theoretical estimates of per inference query electricity use with causal estimates of US regional marginal emissions rates to quantify emissions per query. We find that carbon emissions per query vary substantially across time, location, and type of model (local versus cloud). A smaller model operating in a relatively emissions-intensive electricity grid can produce greater carbon emissions than a larger model operating in a cleaner grid. We quantify the potential emission savings from altering the model used to answer the query and the time and location of the response, finding the potential to reduce emissions by roughly 85% for identical queries within both open and closed models. We also analyze the underlying mechanisms behind the variation in emissions, connecting the milliwatt-hour AI scale of queries to the megawatt-hour scale of the electricity grid and emissions. Ultimately, AI query emissions depend on the combination of the electricity required to serve a query and the marginal carbon emissions associated with supplying that electricity. We estimate climate damages per billion queries (a plausible estimate of 2026 daily usage in the U.S.) ranging from $1,000-$29,000 (2020 US dollars) for local models and $62,000-$649,000 (2020 US dollars) for cloud models. Extrapolating our emissions-intensity results to an assumed level of 1 quadrillion annual queries globally would project AI model inference emissions to be roughly equivalent to 10% of 2025 annual global emissions. These results emphasize the potential scale of reductions in climate harms via routing and scheduling of AI workloads and provide a quantitative basis for carbon pricing and policy.",
+  "url": "https://arxiv.org/abs/2611.40350"
+ },
+ {
+  "id": "2611.41248",
+  "kind": "cross",
+  "title": "Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served",
+  "authors": "Philip Q. Hanser",
+  "cats": [
+   "eess.SY",
+   "cs.SY",
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "18 pages, 2 figures, 1 table. Part I of a four-part series. Submitted to IEEE Transactions on Energy Markets, Policy and Regulation",
+  "abstract": "Classical resource-adequacy assessment convolves a capacity-outage probability table with a load distribution. The calculation rests on two independence assumptions: among thermal forced outages, and between aggregate available capacity and demand. High renewable penetration breaks the second, because weather drives capacity and demand together, most strongly in the joint tail and differently by season. The error lies in the distribution to which the convolution is applied, not in the convolution, which remains an exact step of the correct calculation in three settings. First, netting renewable output from load reduces the problem to one dimension without loss. Second, conditional on weather factors, the convolution holds exactly inside an integral over those factors. Third, with storage, expected energy not served and loss-of-load hours for a single reservoir split exactly into two terms. The power-limited term is the classical convolution with the load axis shifted by the storage power rating. The energy-limited term is the expected cumulative energy the reservoir fails to deliver while empty, the Skorokhod regulator at its empty boundary. Added power at a fixed energy rating lowers the power-limited term but can raise the energy-limited term by nearly as much, because the reservoir empties sooner. Only added energy lowers the energy-limited term, and only where surplus energy refills the reservoir between renewable droughts. The term vanishes when the energy rating covers the largest cumulative drawdown of the droughts. A closed-form two-regime solution provides a verification benchmark. Part II demonstrates the decomposition on system data and derives its consequence for capacity accreditation.",
+  "url": "https://arxiv.org/abs/2611.41248"
+ },
+ {
+  "id": "2611.41255",
+  "kind": "cross",
+  "title": "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap",
+  "authors": "Philip Q. Hanser",
+  "cats": [
+   "eess.SY",
+   "cs.SY",
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "9 pages, 6 figures, 6 tables. Part II of a four-part series. Submitted to IEEE Transactions on Energy Markets, Policy and Regulation",
+  "abstract": "This paper tests the decomposition set out in Part I of this study on 4 years of hourly Spanish system data and derives its consequence for capacity accreditation. Under high renewable penetration and energy-limited storage, expected energy not served and loss-of-load hours for a single reservoir split exactly into two terms: a power-limited term, which the classical capacity-outage convolution computes, and an energy-limited term, the expected cumulative energy that the empty reservoir fails to deliver. A discrete-time solver for the reflected process reproduces the closed-form benchmark of Part I and computes the split on the recorded data. With a 4-hour reservoir, the energy-limited term accounts for 98% of expected energy not served, and it vanishes only when the reservoir holds enough energy to cover the cumulative drawdown of the multi-day droughts. Effective load-carrying capability holds fixed a count of days. That count registers how often the energy-limited term produces a shortfall but not how deep the shortfall runs, so a credit matched on it misstates the unserved energy the term carries. On these data, a 4-hour battery meets the one-day-in-ten-years standard while carrying nearly 10 times the unserved energy that its accredited model reports. The error follows the energy-limited term's share of expected energy not served and vanishes with it.",
+  "url": "https://arxiv.org/abs/2611.41255"
+ },
+ {
+  "id": "2611.38328",
+  "kind": "cross",
+  "title": "Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling",
+  "authors": "Hicham El Kaissi",
+  "cats": [
+   "q-fin.RM",
+   "econ.TH",
+   "q-fin.MF"
+  ],
+  "comments": "",
+  "abstract": "In the two-date settlement model of El Kaissi (2026), banks can defer payments they can afford to retain cash for an interim funding need. We extend the game to directed graphons to assess settlement risk when bilateral liabilities are unobserved. In a four-bank economy, the least strategic equilibrium repays between 50% and 100% across networks with identical balance-sheet totals. Both bounds are attained, and mechanical clearing uniquely gives full payment throughout. For bounded kernels and growing Dirichlet concentration, equilibria of Sparsemax-Dirichlet networks approach the graphon equilibrium set. Strict repayment margins and an invertible interior equilibrium equation give exact finite equilibria near individual graphon equilibria, including some noncontractive branches. A finite-sample probability bound gives conditions for a freeze and full early payment to coexist. In an acyclic economy with full terminal settlement, fixed concentration creates a persistent early-payment shortfall, which we derive exactly. At unit concentration it is approximately 14.04 percentage points.",
+  "url": "https://arxiv.org/abs/2611.38328"
+ },
+ {
+  "id": "2611.40530",
+  "kind": "cross",
+  "title": "When Safety Warnings Accelerate Rivals",
+  "authors": "Haotian Ding",
+  "cats": [
+   "cs.GT",
+   "econ.TH"
+  ],
+  "comments": "15 pages, 1 figure, 1 table. JEL classification: D82, D43, O31",
+  "abstract": "A frontier artificial intelligence (AI) laboratory can warn defenders about a dangerous capability only after observing verifiable evidence of it, yet the same warning can indirectly signal research progress to a competitor. We study voluntary disclosure when a verified warning triggers defensive mitigation while a rival chooses whether to bring forward its next research investment. In the unique active equilibrium, whenever hazard evidence predicts a sufficiently strong competitive threat, a warning induces pursuit with positive probability despite certifying the hazard. Because pursuit penalizes advanced laboratories more heavily, they withhold reports more often. In the mixed equilibrium, raising a reporting subsidy increases both the volume of warnings and the probability that each warning triggers acceleration, yet leaves the rival's posterior belief about the sender's progress completely unchanged; observing stable technical composition among published reports therefore does not imply unchanged competitive behavior. Adding a narrower confidential channel alongside public warnings can likewise slash per-warning pursuit while leaving the public-warning posterior unchanged. Finally, if mitigating a shared accident is the sender's sole return to reporting, revealed preference implies that voluntary warnings strictly lower expected accident risk despite inducing pursuit. External rewards can overturn this guarantee: across admissible subsidies, minimizing accident risk calls for a strictly positive---yet capped---subsidy only when the sender's private accident stake is sufficiently small.",
+  "url": "https://arxiv.org/abs/2611.40530"
+ },
+ {
+  "id": "2611.40540",
+  "kind": "cross",
+  "title": "Greedy Spatial Matching Creates Supply Deserts",
+  "authors": "Yilun Chen, Pengyu Qian",
+  "cats": [
+   "math.PR",
+   "cs.DS",
+   "econ.TH",
+   "math.OC"
+  ],
+  "comments": "",
+  "abstract": "We study the performance of Greedy, a widely used matching algorithm, in the classical fully dynamic spatial matching model. There are $m$ supply units on a circle of unit circumference, and demands arrive sequentially at independent, uniformly distributed locations. Greedy matches each arriving demand to its nearest available supply unit. The matched supply unit then leaves the system and is replaced by a new supply unit at an independent uniform location. Despite the simplicity of both the model and the algorithm, the steady-state performance of Greedy has remained open. Existing results in the literature give reason to expect this distance to be of order $\\operatorname{polylog}(m)/m$. We establish a surprisingly different result: in steady state, the matching distance of a random demand exceeds $m^{-1+\\eta}$ for some constant $\\eta>0$ with probability approaching one as $m\\to\\infty$. Thus, Greedy performs polynomially worse than previously anticipated. Interestingly, a directional nudge toward the nearest clockwise supply, applied to even a vanishing fraction of arrivals, suffices to restore the $\\operatorname{polylog}(m)/m$ scaling. We conduct extensive numerical experiments to complement our theoretical findings. Our results reveal the substantial long-run inefficiency of Greedy matching and how little intervention is needed to overcome it.",
+  "url": "https://arxiv.org/abs/2611.40540"
+ },
+ {
+  "id": "2611.40619",
+  "kind": "cross",
+  "title": "Scalable Opponent Strategy Estimation in Imperfect-Information Games",
+  "authors": "Tri-An D. Nguyen, Garrett Seo, Xintong Wang",
+  "cats": [
+   "cs.GT",
+   "cs.AI",
+   "cs.MA",
+   "econ.TH"
+  ],
+  "comments": "27 pages, 6 figures",
+  "abstract": "Repeated interactions on the Web provide agents with a growing record of other agents' actions from which to predict future behavior. However, agents observe only part of each encounter, complicating this learning task. We introduce two algorithms that estimate a fixed opponent strategy from these partial observations. Strategy Library Mixture Estimation (SLME) models the opponent's strategy as a mixture of strategies from a predefined library and converges to a mixture that best explains the observations. When the library covers the styles of play an opponent might use, such as different negotiation tactics, SLME models opponents who play a mixed strategy over these styles. Observation-Induced Strategy Reconstruction (OISR) solves a maximum-a-posteriori problem using only the histories compatible with the observations rather than the full game tree. We define observational equivalence to describe opponent strategies that observations cannot distinguish. Such strategies have the same best responses, which give the learner the same expected payoff. As observations accumulate under sufficient exploration, OISR's model becomes asymptotically equivalent to the opponent's strategy, and SLME's model does so when the opponent is representable, meaning its strategy is equivalent to a mixture of library strategies. We evaluate SLME and OISR against three baselines in Leduc poker and Deal or No Deal. Given as many observed plays as the opponent has information sets, SLME reaches normalized regret below 0.01 against representable opponents, lower than the evaluated library-free methods reach with 100x as many plays. OISR reaches regret comparable to that of the only tested baseline that also guarantees asymptotic equivalence for any fixed opponent, while fitting 269x faster on average when the learner acts first and 32x faster when it acts second.",
+  "url": "https://arxiv.org/abs/2611.40619"
+ },
+ {
+  "id": "2611.40754",
+  "kind": "cross",
+  "title": "Revisiting the Houtman-Maks Index: Combinatorial Afriat Inequalities and Compact Formulations",
+  "authors": "Taotao He, Runfa Hu",
+  "cats": [
+   "math.OC",
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "The Houtman--Maks index is a fundamental metric for quantifying violations of the Generalized Axiom of Revealed Preference (GARP) in consumer choice datasets. Because computing this index is NP-hard, exact methods rely on mixed-integer programming (MIP). However, the state-of-the-art formulation scales quadratically in the number of binary and continuous variables relative to the dataset size and depends on weak big-M constants, severely limiting its computational scalability. In this technical note, we derive a big-M-free formulation that requires only a linear number of binary and continuous variables. At the core of our approach is a combinatorial version of Afriat inequalities, which yields a potential-based characterization of GARP without auxiliary scaling multipliers. To establish this characterization, we introduce the notion of orthant hull and derive its combinatorial representation via hypersum operations on sign vectors from Baker and Bowler (2019). Convexifying pairwise potential inequalities with indicator variables then yields our compact MIP formulation. Computationally, our approach scales to large-scale datasets; theoretically, it extends to general budget sets, finite choice sets, and symmetric rationalizability. \\\\ ( https://arxiv.org/abs/2611.40754 , 61kb) %%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%",
+  "url": "https://arxiv.org/abs/2611.40754"
+ },
+ {
+  "id": "2209.08793",
+  "kind": "replaced",
+  "title": "A Generalized Argmax Theorem",
+  "authors": "Gregory Fletcher Cox",
+  "cats": [
+   "econ.EM",
+   "math.ST",
+   "stat.TH"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2209.08793"
+ },
+ {
+  "id": "2408.14671",
+  "kind": "replaced",
+  "title": "Double Machine Learning with Mismeasured High-Dimensional Controls",
+  "authors": "Geonwoo Kim, Suyong Song",
+  "cats": [
+   "econ.EM",
+   "stat.ME"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2408.14671"
+ },
+ {
+  "id": "2412.04816",
+  "kind": "replaced",
+  "title": "Linear Regressions with Combined Data",
+  "authors": "Xavier D'Haultfœuille and Christophe Gaillac and Arnaud Maurel",
+  "cats": [
+   "econ.EM",
+   "stat.ME"
+  ],
+  "comments": "101 pages (main text stops at page 50). Compared to v2, we have added in particular Theorem 5",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2412.04816"
+ },
+ {
+  "id": "2510.22841",
+  "kind": "replaced",
+  "title": "Detection Boundaries for Panel Slope Homogeneity Tests Under Small-Group Heterogeneity",
+  "authors": "Antonio Raiola, Nazarii Salish",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2510.22841"
+ },
+ {
+  "id": "2512.12110",
+  "kind": "replaced",
+  "title": "Estimation of a Dynamic Tobit Model with a Unit Root",
+  "authors": "Anna Bykhovskaya, James A. Duffy",
+  "cats": [
+   "econ.EM",
+   "math.ST",
+   "stat.TH"
+  ],
+  "comments": "89 pages",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2512.12110"
+ },
+ {
+  "id": "2512.18084",
+  "kind": "replaced",
+  "title": "Inference in partially identified moment models via regularized optimal transport",
+  "authors": "Grigory Franguridi, Laura Liu",
+  "cats": [
+   "econ.EM",
+   "math.ST",
+   "stat.TH"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2512.18084"
+ },
+ {
+  "id": "2607.14279",
+  "kind": "replaced",
+  "title": "From Vector Autoregressions to AI-based Time Series Forecasting: A Review",
+  "authors": "Likai Chen, Weining Wang",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2607.14279"
+ },
+ {
+  "id": "2608.22002",
+  "kind": "replaced",
+  "title": "Uniformly Valid Inference Under Interactive and High-Dimensional Constraints",
+  "authors": "Joseph Fry",
+  "cats": [
+   "econ.EM",
+   "math.ST",
+   "stat.TH"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2608.22002"
+ },
+ {
+  "id": "2610.01464",
+  "kind": "replaced",
+  "title": "Valid Tests and Confidence Intervals in Difference-in-Differences",
+  "authors": "Takahiro Hoshino and Ryoya Nakano",
+  "cats": [
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2610.01464"
+ },
+ {
+  "id": "2610.10476",
+  "kind": "replaced",
+  "title": "From a Hierarchy of Stochastic Differential Equations to a Hierarchy of Generalized Beta Distributions",
+  "authors": "Siqi Shao and R. A. Serota",
+  "cats": [
+   "econ.EM",
+   "cond-mat.stat-mech",
+   "physics.data-an",
+   "q-fin.ST"
+  ],
+  "comments": "25 pages, 3 figure, 6 tables",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2610.10476"
+ },
+ {
+  "id": "2611.19177",
+  "kind": "replaced",
+  "title": "Alternative Computational Formulations for Testing Discrete-Choice Random Utility Models: Half-Space and Network-Flow Formulations",
+  "authors": "Haoge Chang, Kota Saito, Mingxi Zhu",
+  "cats": [
+   "econ.EM",
+   "econ.TH"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2611.19177"
+ },
+ {
+  "id": "2611.30599",
+  "kind": "replaced",
+  "title": "What Should an Experiment Measure? Combining a Short-Term Experiment with Confounded Observational Data to Identify Long-Term Treatment Effects",
+  "authors": "Kentaro Kawato",
+  "cats": [
+   "econ.EM",
+   "stat.ME"
+  ],
+  "comments": "91 pages, 6 figures, 8 tables",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2611.30599"
+ },
+ {
+  "id": "2507.02287",
+  "kind": "replaced",
+  "title": "Seeing Through Green: Text-Based Classification of Green Patents",
+  "authors": "Lapo Santarlasci, Armando Rungi, Antonio Zinilli",
+  "cats": [
+   "econ.GN",
+   "cs.CL",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2507.02287"
+ },
+ {
+  "id": "2607.08153",
+  "kind": "replaced",
+  "title": "Conditions and methods for creating composite indices of sustainable and inclusive wellbeing: a critical review",
+  "authors": "Ricardo da Silva Vieira, Mario Biggeri, Peter Benczur, Robert Costanza, Joseph Eastoe, Tuuli Hirvilammi, Ida Kubiszewski, Matteo Mazziotta, Kenneth Mulder, Taketo Muroya, Kelsey J. OConnor, Francesco Sarracino, Nikos Rigas, Enrico Giovannini, Rutger Hoekstra, Daniel Hopp, Edwin Horlings, Petra Krylova, Michele Melchiorri, Heriberto Tapia, Oscar Smallenbroek",
+  "cats": [
+   "econ.GN",
+   "physics.soc-ph",
+   "q-fin.EC"
+  ],
+  "comments": "Accepted manuscript, The Solutions (KeAi/Elsevier), manuscript SOL-D-26-00015R1. Supplementary workbook (data and calculations): https://doi.org/10.5281/zenodo.24680727",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2607.08153"
+ },
+ {
+  "id": "2609.05804",
+  "kind": "replaced",
+  "title": "Why China Succeeds: A Road to Prosperity",
+  "authors": "Qingjie Xia",
+  "cats": [
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2609.05804"
+ },
+ {
+  "id": "2512.21465",
+  "kind": "replaced",
+  "title": "Measuring Assortativeness: Axiomatic Foundations and Evidence from a Japanese Marriage Agency Platform",
+  "authors": "Kenzo Imamura, Suguru Otani, Tohya Sugano, Koji Yokote",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "48 pages + 13 pages appendix",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2512.21465"
+ },
+ {
+  "id": "2608.25602",
+  "kind": "replaced",
+  "title": "The Reverse Big Push: Generative AI and Self-Fulfilling Automation",
+  "authors": "Soumen Banerjee, Jianguo Wang",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "46 pages, including the e-companion",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2608.25602"
+ },
+ {
+  "id": "2610.04015",
+  "kind": "replaced",
+  "title": "Serial Top Trading Cycles and the Exclusion Core in Mixed-Ownership Object Allocation Problems",
+  "authors": "Bettina Klaus, Yang Chen, Anh Triêu",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "60 pages, 5 figures. v2: revised exposition; new Figure 2 summarizing the reach of the results across endowment structures; new example (due to Jacob Coreno) in which external stability and paths to the exclusion core both fail beyond acyclic endowment structures; Python verification script for Examples 8 and 9 included as an ancillary file",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2610.04015"
+ },
+ {
+  "id": "2611.10591",
+  "kind": "replaced",
+  "title": "Sequential Candidate Entry: A Counterexample to the Osborne-Kats Conjecture",
+  "authors": "Dmitry Dagaev",
+  "cats": [
+   "econ.TH"
+  ],
+  "comments": "45 pages, 4 figures",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2611.10591"
+ },
+ {
+  "id": "2301.13843",
+  "kind": "replaced",
+  "title": "Nonparametric Distributional Regression via Quantile Regression",
+  "authors": "Cheng Peng and Stanislav Uryasev",
+  "cats": [
+   "stat.ME",
+   "econ.EM",
+   "stat.CO"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2301.13843"
+ },
+ {
+  "id": "2506.05116",
+  "kind": "replaced",
+  "title": "The Spurious Factor Dilemma: Robust Inference in Heavy-Tailed Elliptical Factor Models",
+  "authors": "Jiang Hu, Jiahui Xie, Yangchun Zhang, and Wang Zhou",
+  "cats": [
+   "stat.ME",
+   "econ.EM",
+   "math.ST",
+   "stat.TH"
+  ],
+  "comments": "Revised version with refined asymptotic theory, a new adaptive fluctuation magnification procedure, strengthened consistency results, revised proofs, new simulation studies, and a new real data application",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2506.05116"
+ },
+ {
+  "id": "2512.23184",
+  "kind": "replaced",
+  "title": "From Model Choice to Model Belief: An Efficient Use of LLM-Generated Data",
+  "authors": "Hongshen Sun and Juanjuan Zhang",
+  "cats": [
+   "cs.AI",
+   "econ.EM"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2512.23184"
+ },
+ {
+  "id": "2604.14486",
+  "kind": "replaced",
+  "title": "Tweedie Calculus",
+  "authors": "Santiago Torres",
+  "cats": [
+   "math.ST",
+   "econ.EM",
+   "stat.ME",
+   "stat.TH"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2604.14486"
+ },
+ {
+  "id": "2610.25421",
+  "kind": "replaced",
+  "title": "Efficient estimation of measures of functional dependence",
+  "authors": "Holger Dette and Fang Han",
+  "cats": [
+   "math.ST",
+   "econ.EM",
+   "stat.ME",
+   "stat.TH"
+  ],
+  "comments": "49 pages",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2610.25421"
+ },
+ {
+  "id": "2607.20781",
+  "kind": "replaced",
+  "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?",
+  "authors": "Bonny Banerjee and Shreya Singh and Simanti Bandyopadhyay",
+  "cats": [
+   "cs.AI",
+   "cs.CY",
+   "econ.GN",
+   "q-fin.EC"
+  ],
+  "comments": "",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2607.20781"
+ },
+ {
+  "id": "2606.08872",
+  "kind": "replaced",
+  "title": "EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence",
+  "authors": "Wentao He, Biaoshuai Tao",
+  "cats": [
+   "cs.GT",
+   "econ.TH"
+  ],
+  "comments": "Accepted by SODA'27",
+  "abstract": "",
+  "url": "https://arxiv.org/abs/2606.08872"
+ }
+]

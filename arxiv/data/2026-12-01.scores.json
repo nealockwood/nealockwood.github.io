@@ -1,0 +1,11 @@
+{
+ "2611.39026": {"score": 8, "reason": "Already on your learning/equilibrium list (misc/eqbm.md); this is the arXiv posting. Bayesian agent choosing its own regressor fails to learn the slope, Berk-Nash persistence."},
+ "2611.39027": {"score": 8, "reason": "Companion to Part I: forward-looking learner still under-learns for any discount factor below one, with an inflation-stabilization application."},
+ "2611.41495": {"score": 6, "reason": "Multiple structural breaks in VARs with inference on break dates; relevant to policy-rule regime changes and the inflation dynamics example."},
+ "2611.39336": {"score": 6, "reason": "Riesz-representer correction for average derivatives and treatment effects, close to the Riesz/average-derivative items in your x2ML notes."},
+ "2611.38545": {"score": 6, "reason": "DML for conditional moment restrictions with generated regressors, in the spirit of the DML-for-GMM item in your x2ML notes."},
+ "2607.14279": {"score": 6, "reason": "Revised review of VARs versus AI time-series forecasting; ML in macro forecasting theme."},
+ "2611.41857": {"score": 5}, "2611.38133": {"score": 5}, "2611.38845": {"score": 5}, "2611.39001": {"score": 5},
+ "2611.38254": {"score": 5}, "2408.14671": {"score": 5}, "2608.25602": {"score": 5},
+ "2611.38425": {"score": 4}, "2611.40153": {"score": 4}, "2506.05116": {"score": 4}, "2611.30599": {"score": 4}, "2610.01464": {"score": 4}
+}
