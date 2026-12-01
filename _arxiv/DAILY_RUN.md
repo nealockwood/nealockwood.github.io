@@ -25,8 +25,9 @@ Master copies also in the project folder `/mnt/project-files/arxiv-report/` (raw
    python3 $R/_arxiv/arxiv_report.py parse RAW_PATH $R/arxiv DATE
    grep -c '^arXiv:' RAW_PATH
    ```
-   The two counts must match; if not, report the mismatch and do not publish.
-5. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json` (title + abstract; revisions have title only). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Revisions are eligible to be flagged like any other listing; the email gives only their title, so if a revision's title looks relevant, read its abstract at https://arxiv.org/abs/<id> (WebFetch) before scoring. Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
+   The listing count must match the grep count; if not, report the mismatch and do not publish.
+   Revisions come without abstracts in the email. `parse` tries the arXiv API for them and falls back to title-only if arXiv can't be reached (it can't from the cloud container: arxiv.org is blocked there, the API's robots.txt refuses WebFetch, and WebFetch won't return full abstract text). Don't try other routes; score those revisions on title.
+5. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json` (title + abstract; revisions may be title-only). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Revisions are eligible to be flagged like any other listing. Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
 6. Build (re-renders the last 5 days so every tab bar stays current), commit, push:
    ```
    python3 $R/_arxiv/arxiv_report.py build $R/arxiv

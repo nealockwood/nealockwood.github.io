@@ -1,5 +1,6 @@
 """Daily arXiv report.
   python3 arxiv_report.py parse RAW.txt SITE DATE   -> SITE/data/DATE.json (listings)
+  python3 arxiv_report.py fill SITE DATE ABS.json   -> merge {"id": "abstract"} into SITE/data/DATE.json
   python3 arxiv_report.py build SITE                 -> SITE/index.html + SITE/YYYY-MM-DD.html for last 5 days
 Scores live in SITE/data/DATE.scores.json: {"2611.38545": {"score": 7}}; flag if score >= THRESH.
 """
@@ -13,6 +14,28 @@ def detex(s):
     s = re.sub(r'\\(?:textit|textbf|emph)\{([^}]*)\}', r'\1', re.sub(r'\\cite\w*\{[^}]*\}', '[cite]', s))
     s = s.replace('\\oe', '\u0153').replace('\\ss', '\u00df').replace('\\o ', '\u00f8')
     return __import__('unicodedata').normalize('NFC', s.replace('{', '').replace('}', '') if '$' not in s else s)
+
+API = 'https://export.arxiv.org/api/query?max_results=200&id_list='
+
+def arxiv_abstracts(ids):
+    """Abstracts from the arXiv API; {} if it can't be reached."""
+    import urllib.request, xml.etree.ElementTree as ET
+    try:
+        xml = urllib.request.urlopen(API + ','.join(ids), timeout=30).read()
+    except Exception:
+        return {}
+    ns = {'a': 'http://www.w3.org/2005/Atom'}
+    out = {}
+    for e in ET.fromstring(xml).findall('a:entry', ns):
+        aid = re.sub(r'v\d+$', '', e.find('a:id', ns).text.rsplit('/abs/', 1)[-1])
+        out[aid] = e.find('a:summary', ns).text
+    return out
+
+def fill(items, abs_):
+    for i in items:
+        if not i['abstract'] and abs_.get(i['id']):
+            i['abstract'] = detex(' '.join(abs_[i['id']].split()))
+    return [i['id'] for i in items if not i['abstract']]
 
 def parse(raw):
     body = raw.split('%%%---')[0]
@@ -106,7 +129,16 @@ if __name__ == '__main__':
         raw, site, day = sys.argv[2:5]
         os.makedirs(f'{site}/data', exist_ok=True)
         items = parse(open(raw).read())
+        miss = [i['id'] for i in items if not i['abstract']]
+        miss = fill(items, arxiv_abstracts(miss)) if miss else []
         json.dump(items, open(f'{site}/data/{day}.json', 'w'), indent=1, ensure_ascii=False)
-        print(len(items), 'listings')
+        print(len(items), 'listings;', len(miss), 'missing abstracts' + (': ' + API + ','.join(miss) if miss else ''))
+    elif cmd == 'fill':
+        site, day, absf = sys.argv[2:5]
+        p = f'{site}/data/{day}.json'
+        items = json.load(open(p))
+        miss = fill(items, json.load(open(absf)))
+        json.dump(items, open(p, 'w'), indent=1, ensure_ascii=False)
+        print(len(miss), 'still missing', miss)
     elif cmd == 'build':
         print('built', build(sys.argv[2]))
