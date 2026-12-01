@@ -78,7 +78,7 @@ h2{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;c
 .t{font-size:1.02rem;font-weight:600;color:var(--ink);text-decoration:none}.t:hover{color:var(--acc)}
 .a{color:var(--mute);font-size:.88rem;margin:3px 0}
 .m{font-size:12px;color:var(--mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px}.m a{color:var(--acc);text-decoration:none}
-.c{background:var(--chip);border:1px solid var(--line);padding:0 7px;border-radius:5px}
+.s{color:var(--acc);font-weight:600;border:1px solid #2c3a55;padding:0 7px;border-radius:5px}.c{background:var(--chip);border:1px solid var(--line);padding:0 7px;border-radius:5px}
 .ab{margin:10px 0 2px;width:var(--abw,68ch);min-width:min(240px,100%);max-width:100%;resize:horizontal;overflow:auto;padding-left:12px;border-left:2px solid var(--line);font-size:.86rem;line-height:1.55;color:#b4bac4;text-align:justify;hyphens:auto}
 .wctl{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:var(--mute)}.wctl input{accent-color:var(--acc);width:180px}
 details summary{cursor:pointer;font-size:12px;color:var(--acc);margin-top:6px;list-style:none}details summary::-webkit-details-marker{display:none}
@@ -91,6 +91,8 @@ def card(it, flagged):
     if it['kind'] != 'new':
         meta.insert(0, f"<span>{'revised' if it['kind']=='replaced' else 'cross-list'}</span>")
     meta.insert(0, f'<a href="{it["url"]}">{it["id"]}</a>')
+    if flagged:
+        meta.append(f'<span class="s">{sc}/10</span>')
     out = [f'<div class="p{" f" if flagged else ""}"><a class="t" href="{it["url"]}">{html.escape(it["title"])}</a>',
            f'<div class="a">{html.escape(it["authors"])}</div><div class="m">{" ".join(meta)}</div>']
     if it['abstract']:
