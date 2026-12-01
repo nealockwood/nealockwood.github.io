@@ -36,7 +36,7 @@ Master copies also in the project folder `/mnt/project-files/arxiv-report/` (raw
    ```
    If the push is rejected because main moved: `git -C $R fetch --depth=50 origin main && git -C $R rebase origin/main`, then push again.
 7. Copy back: `cp -r $R/arxiv/. /mnt/project-files/arxiv-report/site/arxiv/` (skip if the folder doesn't exist).
-8. Check the live page: about a minute after the push, fetch https://nealockwood.github.io/arxiv/DATE.html and confirm it returns 200.
+8. Check the deploy: `gh api 'repos/nealockwood/nealockwood.github.io/actions/runs?per_page=3' --jq '.workflow_runs[] | "\(.name) \(.status) \(.conclusion) \(.head_sha[:7])"'` should show "pages build and deployment completed success" for your commit. (The cloud container's proxy blocks github.io, so curl to the page fails; a web fetch of the page works.)
 9. Report in one or two lines: listing count, number flagged, top flagged title(s), and the link.
 
 ## Notes
