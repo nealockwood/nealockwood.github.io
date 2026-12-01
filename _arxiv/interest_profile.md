@@ -41,4 +41,4 @@ Sources: pbousquet.com (research list, Dec 2026) and github.com/paulbousquet/pap
 - Finance/OR/physics papers cross-listed to econ, LLM-as-participant experiments, crypto
 
 ## Threshold
-Flag if score >= 6. Give a one-line reason tied to a specific item above (his paper or reading-list theme). Replacements carry no abstract: judge on title and flag only on a clear match.
+Flag if score >= 6. Scores only; no written reasons on the page. Replacements carry no abstract: judge on title and flag only on a clear match.

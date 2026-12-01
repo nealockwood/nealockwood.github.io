@@ -1,7 +1,7 @@
 """Daily arXiv report.
   python3 arxiv_report.py parse RAW.txt SITE DATE   -> SITE/data/DATE.json (listings)
   python3 arxiv_report.py build SITE                 -> SITE/index.html + SITE/YYYY-MM-DD.html for last 5 days
-Scores live in SITE/data/DATE.scores.json: {"2611.38545": {"score": 7, "reason": "..."}}; flag if score >= THRESH.
+Scores live in SITE/data/DATE.scores.json: {"2611.38545": {"score": 7}}; flag if score >= THRESH.
 """
 import sys, re, json, glob, os, html, datetime
 
@@ -37,23 +37,18 @@ def parse(raw):
     return items
 
 CSS = """
-:root{--bg:#fbfaf7;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e6e3dc;--acc:#8a2c1f;--flag:#fff6e5;--flagline:#e9b44c;--chip:#f0eee8}
-@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1c1c1f;--ink:#ececee;--mute:#9a9aa1;--line:#2c2c31;--acc:#f08a6c;--flag:#2a2416;--flagline:#b8862b;--chip:#26262a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,'Iowan Old Style',serif}
-.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
-header h1{font-size:1.6rem;margin:0 0 4px}header p{margin:0;color:var(--mute);font:14px system-ui,sans-serif}
-nav{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 26px;font:14px system-ui,sans-serif}
-nav a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);background:var(--card)}
-nav a.on{background:var(--acc);border-color:var(--acc);color:#fff}
-h2{font:600 13px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:34px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
-.p{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}
-.p.f{background:var(--flag);border-left:4px solid var(--flagline)}
-.t{font-size:1.05rem;font-weight:600;text-decoration:none;color:var(--ink)}.t:hover{color:var(--acc)}
-.a{color:var(--mute);font-size:.92rem;margin:2px 0}
-.m{font:12px system-ui,sans-serif;color:var(--mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px}
-.c{background:var(--chip);padding:1px 7px;border-radius:4px}.s{font-weight:700;color:var(--acc)}
-.r{font:14px system-ui,sans-serif;margin:6px 0 2px}
-details summary{cursor:pointer;font:13px system-ui,sans-serif;color:var(--acc);margin-top:6px}details p{margin:6px 0 0;font-size:.95rem}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#111;font:16px/1.5 Georgia,'Times New Roman',serif}
+.wrap{max-width:820px;margin:0 auto;padding:24px 16px 64px}
+header h1{font-size:1.5rem;margin:0 0 4px}header p{margin:0;color:#555;font-size:14px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin:16px 0 24px;font-size:14px;border-bottom:1px solid #ccc}
+nav a{padding:6px 12px;text-decoration:none;color:#333;border:1px solid transparent;border-bottom:none;margin-bottom:-1px}
+nav a.on{border-color:#ccc;background:#fff;color:#111;font-weight:600}
+h2{font-size:1.1rem;margin:32px 0 8px;border-bottom:1px solid #ccc;padding-bottom:4px}
+.p{padding:12px 0;border-bottom:1px solid #e5e5e5}
+.t{font-size:1.05rem;font-weight:600;color:#111;text-decoration:none}.t:hover{text-decoration:underline}
+.a{color:#444;font-size:.92rem;margin:2px 0}
+.m{font-size:13px;color:#666;display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}.m a{color:#666}
+.ab{margin:6px 0 0;font-size:.95rem}
 """
 
 def card(it, flagged):
@@ -62,14 +57,10 @@ def card(it, flagged):
     if it['kind'] != 'new':
         meta.insert(0, f"<span>{'revised' if it['kind']=='replaced' else 'cross-list'}</span>")
     meta.insert(0, f'<a href="{it["url"]}">{it["id"]}</a>')
-    if flagged:
-        meta.append(f'<span class="s">{sc}/10</span>')
-    out = [f'<div class="p{" f" if flagged else ""}"><a class="t" href="{it["url"]}">{html.escape(it["title"])}</a>',
+    out = [f'<div class="p"><a class="t" href="{it["url"]}">{html.escape(it["title"])}</a>',
            f'<div class="a">{html.escape(it["authors"])}</div><div class="m">{" ".join(meta)}</div>']
-    if flagged and it.get('reason'):
-        out.append(f'<div class="r">{html.escape(it["reason"])}</div>')
     if it['abstract']:
-        out.append(f'<details><summary>Abstract</summary><p>{html.escape(it["abstract"])}</p></details>')
+        out.append(f'<p class="ab">{html.escape(it["abstract"])}</p>')
     return ''.join(out) + '</div>'
 
 def page(day, items, days):
