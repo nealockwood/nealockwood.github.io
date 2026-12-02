@@ -42,6 +42,3 @@ Sources: pbousquet.com (research list, Dec 2026) and github.com/paulbousquet/pap
 
 ## Threshold
 Flag if score >= 6. Scores only; no written reasons on the page. Revisions can be flagged like any other listing.
-
-## Calibration (Paul's corrections)
-- 2026-12-02: "Asymmetries in International Financial Spillovers" (nonlinear factor VAR, asymmetric effects of financial shocks) should be 6, not 8. Nonlinear/asymmetric shock effects outside monetary policy are a 6; Tier A needs monetary policy itself.
