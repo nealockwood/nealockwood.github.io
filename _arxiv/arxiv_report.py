@@ -18,22 +18,35 @@ def detex(s):
 
 API = 'https://export.arxiv.org/api/query?max_results=200&id_list='
 
-def arxiv_abstracts(ids, batch=50):
-    """Abstracts from the arXiv API, 3s between calls; missing on any failure."""
-    import urllib.request, time, xml.etree.ElementTree as ET
+def _get(url, data=None):
+    import urllib.request
+    req = urllib.request.Request(url, data=data, headers={'User-Agent': 'arxiv-daily-report (github.com/nealockwood)', 'Content-Type': 'application/json'})
+    return urllib.request.urlopen(req, timeout=30).read()
+
+def arxiv_abstracts(ids, batch=50, tries=3):
+    """Abstracts from the arXiv API (3s between calls, retries), then Semantic Scholar for anything left."""
+    import time, xml.etree.ElementTree as ET
     ns, out = {'a': 'http://www.w3.org/2005/Atom'}, {}
     for k in range(0, len(ids), batch):
-        if k:
-            time.sleep(3)
-        try:
-            req = urllib.request.Request(API + ','.join(ids[k:k + batch]), headers={'User-Agent': 'arxiv-daily-report'})
-            root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
-        except Exception as e:
-            print('arXiv API failed:', e)
-            break
-        for e in root.findall('a:entry', ns):
+        for t in range(tries):
+            time.sleep(3 if t == 0 else 20 * t)
+            try:
+                root = ET.fromstring(_get(API + ','.join(ids[k:k + batch])))
+                break
+            except Exception as e:
+                print('arXiv API failed:', e)
+                root = None
+        for e in (root.findall('a:entry', ns) if root is not None else []):
             if e.find('a:summary', ns) is not None:
                 out[re.sub(r'v\d+$', '', e.find('a:id', ns).text.rsplit('/abs/', 1)[-1])] = e.find('a:summary', ns).text
+    left = [i for i in ids if i not in out]
+    if left:
+        try:
+            res = json.loads(_get('https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract',
+                                  json.dumps({'ids': ['arXiv:' + i for i in left]}).encode()))
+            out.update({i: r['abstract'] for i, r in zip(left, res) if r and r.get('abstract')})
+        except Exception as e:
+            print('Semantic Scholar failed:', e)
     return out
 
 def fill(items, abs_):
