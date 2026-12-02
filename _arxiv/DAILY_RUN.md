@@ -37,7 +37,7 @@ Master copies also in the project folder `/mnt/project-files/arxiv-report/` (raw
    ```
    for i in $(seq 1 30); do s=$(gh api "repos/nealockwood/nealockwood.github.io/actions/runs?head_sha=$SHA" --jq '[.workflow_runs[] | select(.name=="Fill arXiv revision abstracts")][0] | "\(.status) \(.conclusion)"'); case "$s" in completed*) break;; esac; sleep 10; done; echo "$s"
    ```
-   Then pull its commit: `git -C $R fetch --depth=5 origin main && git -C $R reset --hard origin/main` (safe: everything of yours is pushed). If the run didn't complete or failed, carry on; revisions stay title-only and get scored on title.
+   Then pull its commit: `git -C $R fetch --depth=5 origin main && git -C $R reset --hard origin/main` (safe: everything of yours is pushed). If the run didn't complete or failed, carry on; revisions stay title-only and get scored on title. (The Action tries the arXiv API, then Semantic Scholar, then OpenAlex; on 2026-12-02 arXiv refused GitHub's servers and the fallbacks filled all 25.) If it filled abstracts after you scored, rescore the revisions and rebuild.
 7. Score. Read `$R/_arxiv/interest_profile.md`, then every listing in `$R/arxiv/data/DATE.json`, revisions included (title + abstract). Write `$R/arxiv/data/DATE.scores.json` as `{"<arxiv id>": {"score": <0-10>}}`, scores only, no reasons or descriptions (the page shows abstracts, nothing written by Claude). Revisions are eligible to be flagged like any other listing. Omit listings below 4. Be strict: 6 means Paul would plausibly open it.
 8. Build (re-renders the last 5 scored days so every tab bar stays current), commit, push:
    ```
