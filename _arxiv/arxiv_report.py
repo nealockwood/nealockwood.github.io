@@ -40,13 +40,29 @@ def arxiv_abstracts(ids, batch=50, tries=3):
             if e.find('a:summary', ns) is not None:
                 out[re.sub(r'v\d+$', '', e.find('a:id', ns).text.rsplit('/abs/', 1)[-1])] = e.find('a:summary', ns).text
     left = [i for i in ids if i not in out]
-    if left:
+    for t in range(3):  # Semantic Scholar's shared pool often answers 429
+        if not left:
+            break
         try:
+            time.sleep(15 * t)
             res = json.loads(_get('https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract',
                                   json.dumps({'ids': ['arXiv:' + i for i in left]}).encode()))
             out.update({i: r['abstract'] for i, r in zip(left, res) if r and r.get('abstract')})
+            break
         except Exception as e:
             print('Semantic Scholar failed:', e)
+    left = [i for i in ids if i not in out]
+    for k in range(0, len(left), 40):  # OpenAlex, via arXiv DOIs; abstract stored as an inverted index
+        try:
+            q = '|'.join('10.48550/arxiv.' + i for i in left[k:k + 40])
+            res = json.loads(_get(f'https://api.openalex.org/works?per-page=50&select=doi,abstract_inverted_index&filter=doi:{q}'))
+            for w in res['results']:
+                inv = w.get('abstract_inverted_index')
+                if inv:
+                    pos = sorted((p, word) for word, ps in inv.items() for p in ps)
+                    out[w['doi'].lower().rsplit('arxiv.', 1)[-1]] = ' '.join(word for _, word in pos)
+        except Exception as e:
+            print('OpenAlex failed:', e)
     return out
 
 def fill(items, abs_):
