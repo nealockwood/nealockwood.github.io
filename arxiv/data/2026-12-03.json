@@ -307,7 +307,7 @@
    "econ.EM"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Interactions among buyers make it challenging to evaluate the impact of buyer-side treatments in a single market, even with data from a randomized trial. In many auction and matching markets, however, a centralized mechanism allocates goods and imposes useful structure on these interactions. For a class of \"cutoff\" mechanisms, we introduce a continuum-market model of counterfactuals, where buyers interact only through the cutoffs. Under unconfoundedness, we propose an estimator for the Global Treatment Effect that runs a weighted and perturbed version of the mechanism on data from a single market. The estimator is asymptotically normal and semi-parametrically efficient. We characterize optimal spillover-aware treatment rules and propose a policy learning approach with $1/\\sqrt{n}$ regret. For counterfactuals defined in the observed finite market, inference is conservative and the regret rate is unchanged. Empirically, spillovers diminish the effect of information on inequality in the Chilean school system.",
   "url": "https://arxiv.org/abs/2504.07217"
  },
  {
@@ -320,7 +320,7 @@
    "stat.AP"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "We examine semiparametric solutions to contamination bias for nonbinary treatments. Deepening the discussion by [cite], we detail how spline functions approximate conditional expectation and propensity score functions under weak functional-form assumptions. Reanalyzing 15 regressions across 11 studies from top Economics journals, we compare standard linear regressions against parametric and semiparametric versions of three contamination-robust estimators. We document large discrepancies between parametric and semiparametric point-estimates and find that adopting flexible semiparametric solutions may not increase statistical uncertainty. We recommend that researchers verify their conclusions' robustness to the use of semiparametric tools that address contamination bias.",
   "url": "https://arxiv.org/abs/2609.20473"
  },
  {
@@ -333,7 +333,7 @@
    "stat.ME"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Proxy SVARs often rely on a single credible proxy, leaving proxy exogeneity untestable. Narrative arguments used to justify proxy validity imply a stronger form of exogeneity. We formalize the strong exogeneity assumption and propose a corresponding test based on internal synthetic proxies. The approach uses the external proxy to locate the target-shock direction in the reduced-form innovations and synthesize the candidate shock into an additional internal synthetic proxies, which allows to test the joint exogeneity of the original and internal synthetic proxy. We derive the large-sample theory for the ISP test and show that the identification strength is governed by a direct measure of the target shock's non-Gaussianity. We study weak identification under asymptotic Gaussianity and develop an identification-robust version of the test. Monte Carlo experiments demonstrate the favorable power of the test when the proxy has a low signal-to-noise ratio. Applications to monetary policy and oil supply news shocks find no evidence against the exogeneity of the benchmark proxies.",
   "url": "https://arxiv.org/abs/2610.36093"
  },
  {
@@ -345,7 +345,7 @@
    "econ.EM"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Brazil has been facing major problems with delinquency, household debt, high interest rates, consumption, and access to credit, while online sports betting has emerged in public debate as a possible contributing factor, culminating with the federal government banned betting nationwide On September 25, 2026. We compare the number and total value of instant payments Pix over the following 37 days with forecasts based on pre-ban data, finding that both outcomes were below forecast in all three models. Under the two quadratic-trend models, the number of transactions was 3.75-4.12% below forecast and total transaction value was about 3.68% below forecast, while the linear-trend model gave larger gaps of 8.37% and 10.83%, respectively. These gaps offer indirect evidence on the scale of Pix flows potentially linked to betting.",
   "url": "https://arxiv.org/abs/2611.08859"
  },
  {
@@ -358,7 +358,7 @@
    "q-fin.EC"
   ],
   "comments": "106 pages, 8 figures, 5 tables, Acknowledgment, plus Online Appendix",
-  "abstract": "",
+  "abstract": "This paper examines how labor market outcomes changed across occupations as AI capabilities advanced from chatbots to reasoning models and AI agents. We construct an occupational AI exposure score for each capability stage and relate its change to the Current Population Survey through June 2026. In aggregate, occupations whose exposure rose more did not lose employment or see higher unemployment over three years. However, the number of workers under 30 in these occupations fell by about 8 percent per standard deviation of the exposure change, and the decline is concentrated among young workers without a college degree and in office and customer service occupations rather than in technical occupations. Their unemployment did not rise, consistent with less entry rather than more layoffs. College graduates aged 30 to 49 gained full-time positions in the same occupations, so the workforce in exposed occupations became older and more educated. The same comparisons for 2017 to 2022 show no such patterns.",
   "url": "https://arxiv.org/abs/2507.08244"
  },
  {
@@ -371,7 +371,7 @@
    "q-fin.EC"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Generative artificial intelligence (AI) can perform tasks central to academic assessment and learning, such as writing essays, solving problem sets, and explaining concepts, instantly and at near-zero marginal cost. Using survey data from a selective U.S. college, we present five descriptive findings on how students use AI. First, adoption is rapid and widespread: it reached over 80 percent within two years of ChatGPT's release. Second, adoption varies across fields of study and demographic groups, with the largest differences across fields. Third, among AI users, usage is high both for augmentation, in which AI works with the student, and for automation, in which AI does the work for the student. Fourth, students report lower intended use under more restrictive policies, but information gaps about AI rules and resources may limit the effectiveness of these policies. Fifth, most students believe that AI improves their learning, and these beliefs are positively correlated with adoption across student groups. These findings suggest scope for clearer institutional guidance that distinguishes augmentation from automation.",
   "url": "https://arxiv.org/abs/2508.00717"
  },
  {
@@ -384,7 +384,7 @@
    "q-fin.EC"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "Researchers increasingly use generative AI, particularly large language models (LLMs), to automate tasks across the research pipeline. We frame LLM-assisted literature reviews as a measurement problem, linking task-level measurement error to distortion in substantive estimands. As a test case, we benchmark three implementations of GPT-4.1 against human labels and use each to characterize the literature on rainfall as an instrumental variable, drawing on a candidate corpus of 4,191 economics papers. All three implementations perform well on binary classification, but performance deteriorates as tasks demand greater contextual interpretation. Yet only 62\\% of papers identified as using rainfall instruments by any implementation are identified by all three. Despite disagreement over individual papers and instrumenting relationships, broader conclusions about the literature persist across implementations and recent frontier models. Inference is thus most sensitive to the choice of measurement system at precisely the level of detail where LLMs should have a comparative advantage over human reviewers. We conclude that standard model performance metrics do not, by themselves, establish the credibility of downstream inference and that validation should match the resolution of the claim.",
   "url": "https://arxiv.org/abs/2609.27686"
  },
  {
@@ -397,7 +397,7 @@
    "q-fin.EC"
   ],
   "comments": "48 pages, 5 figures, 12 tables (appendix included). Code: https://github.com/skimeur/normalized-uncertainty",
-  "abstract": "",
+  "abstract": "Central banks can be credible about their target, not about why inflation is off it: optimal tolerance of an overshoot and a target drift are observationally equivalent, even to the bank. This doubt predicts what euro-area forecasters showed after the pandemic: uncertainty flat below 2% and linear above. Its size cannot be measured apart from the distance effect, so we remove it whole. The distance-free remainder moves with global uncertainty, not ECB decisions, lowers growth and raises French loan rates. Both are costly; no central bank can reduce the first without giving up the optimum, nor the second at all.",
   "url": "https://arxiv.org/abs/2609.31512"
  },
  {
@@ -410,7 +410,7 @@
    "cs.GT"
   ],
   "comments": "",
-  "abstract": "",
+  "abstract": "I consider the problem of classifying individual behavior in a simple setting of outcome performativity where the behavior the algorithm seeks to classify is itself dependent on the algorithm. I show in this context that the most accurate classifier is either a threshold or a negative threshold rule. A threshold rule offers the \"good\" classification to those individuals more likely to have engaged in a desirable behavior, while a negative threshold rule offers the \"good\" outcome to those less likely to have engaged in the desirable behavior. While seemingly pathological, I show that a negative threshold rule can maximize classification accuracy when behavior is endogenous. I provide an example of such a classifier and extend the analysis to more general algorithm objectives. A key takeaway is that when behavior is endogenous to classification, optimal classification can negatively correlate with signal information. This may yield negative downstream effects on groups in terms of the aggregate behavior induced by an algorithm.",
   "url": "https://arxiv.org/abs/2504.06127"
  },
  {
@@ -422,7 +422,7 @@
    "econ.TH"
   ],
   "comments": "34 pages, 1 figure",
-  "abstract": "",
+  "abstract": "We develop an axiomatic model of robust Bayesian persuasion where the sender cannot fully control the information available to the receiver. After selecting an information structure, the sender expects that more informative structures might be implemented. We model this by allowing the sender to assess each information structure under worst-case information leakage, represented by a set of more informative structures. The model encompasses a wide range of examples of information leakage, which we also explore.",
   "url": "https://arxiv.org/abs/2608.14017"
  },
  {
@@ -434,7 +434,7 @@
    "econ.TH"
   ],
   "comments": "74 pages",
-  "abstract": "",
+  "abstract": "This paper studies how the dynamic mechanism design problem changes when contracting, information-production technology, and disclosure are jointly optimized in the presence of hidden actions. Our framework allows information acquisition, learning, disclosure, and private choices to interact through dynamic incentives. We accommodate correlated private information, interdependent preferences, and potentially infinite-dimensional allocations. We introduce joint perfect Bayesian equilibrium, establish the Dynamic Revelation Principle, and recursively characterize incentive compatibility. Under private values with informational interdependence, we characterize joint incentives through choice obedience, reporting-envelope first-order conditions, and global integral monotonicity. We derive an exact dynamic information-rent identity, dynamic revenue equivalence, and dynamic virtual surplus. Comparing first-best, two second-best, and third-best contracts distinguishes information rents, hidden-action implementation costs, and direct information-production expenditures, revealing nonadditive interactions of either sign and branched outcomes. Periodwise disclosure optimality need not imply joint optimality. Our results reveal how and why established results change and under what conditions they remain valid. Applications concern auctions and financial contracting.",
   "url": "https://arxiv.org/abs/2611.05692"
  },
  {
@@ -446,7 +446,7 @@
    "econ.TH"
   ],
   "comments": "64 pages",
-  "abstract": "",
+  "abstract": "We study when simple indices can solve complicated ordered search problems. We introduce a pairwise regret comparison method that explains Pandora's rule through the value of keeping later inspections optional. For bundle search, gross substitutes is necessary for a uniformly optimal index rule. Our rule ranks options by the gap between their reservation price and the value needed to improve the available bundle. Uniform optimality of this rule requires selection payoffs to equal the sum of selected values less a fixed bundle cost. Under this payoff, gross substitutes also guarantees optimality of our rule. Search priorities can reverse without changes in beliefs about unopened options. We extend the rule to a model combining bundle selection with overlapping inspection benefits or increasing net inspection costs. Finally, we derive static bundle demand from optimal search. Under deterministic cost growth, prices can change inspection order and hence the effective product quality entering demand.",
   "url": "https://arxiv.org/abs/2612.02097"
  },
  {
@@ -460,7 +460,7 @@
    "q-fin.EC"
   ],
   "comments": "This replacement is the intended v2 of arXiv:2606.05631. We inadvertently uploaded this revision as arXiv:2611.20589v2, which explains the overlap. We are now submitting it under the original arXiv identifier",
-  "abstract": "",
+  "abstract": "Do ESG characteristics provide financial resilience beyond conventional risk, and is that inference stable to the financial state and ESG score being measured? We study a point-in-time panel of nonfinancial S&P 500 constituents from January 2019 through November 2025. Once ex ante return, volatility, and liquidity exposures are modeled explicitly, the broad downside-resilience pattern attenuates and none of the three primary marginal ESG $\\times$ Down tests survives Holm adjustment under either conventional or wild-cluster-bootstrap inference. A post-primary exact decomposition then shows that the negative Return+RVOL coefficient is almost entirely allocated to observations that also breach the CHL trading-cost tail, while the mutually exclusive Return+RVOL-only component is essentially zero. Finally, a paired standardized comparison on an identical sample shows that MSCI's downstream Industry Adjusted Score and upstream Weighted Average Key Issue Score imply materially different fitted associations in adverse market states: at a 5% market decline, the difference is about one probability percentage point per score standard deviation. Sector-time, leave- one-month-out, and observed-change timing diagnostics preserve most of this contrast, although the result remains exploratory and inference is sensitive to multiplicity and market-state support. The evidence therefore favors a narrower interpretation of ESG resilience: the apparent association weakens once conventional risk is modeled, while the remaining relation depends on both the adverse state and the MSCI score field used to represent ESG.",
   "url": "https://arxiv.org/abs/2606.05631"
  },
  {
@@ -475,7 +475,7 @@
    "econ.TH"
   ],
   "comments": "Published at EC 2026",
-  "abstract": "",
+  "abstract": "AI agents increasingly make high-stakes decisions in multi-agent environments where outcomes depend on coordination (e.g., hiring, pricing, and trading). We distinguish primary algorithmic monoculture---baseline action similarity---from strategic algorithmic monoculture, whereby agents adjust similarity in response to incentives. We design a simple experiment that cleanly separates these forces and deploy it on human and large-language-model (LLM) subjects. LLMs exhibit high levels of baseline similarity (primary monoculture) and, like humans, they regulate it in response to coordination incentives (strategic monoculture). While LLMs coordinate extremely well on the same action, they lag behind humans in sustaining heterogeneity when divergence is rewarded.",
   "url": "https://arxiv.org/abs/2604.09502"
  },
  {
@@ -489,7 +489,7 @@
    "econ.TH"
   ],
   "comments": "6 pages, 1 figures",
-  "abstract": "",
+  "abstract": "We discuss zero-sum games with open-ended innovation, whereby each player may introduce new strategies. The innovation process is modelled as a draw of new strategies from a distribution. It is argued that, when the cost of innovation is vanishingly small, this setting can lead to an everlasting innovation arm-race. In particular, the introduction of new technologies of the more advanced player makes it more profitable for the backward player to innovate in its turn, whereas innovation of the backward player discourages the more advanced one to innovate.",
   "url": "https://arxiv.org/abs/2607.25677"
  }
 ]
