@@ -196,6 +196,24 @@ def score_items(items, scores):
             item['score'] = val if type(val) is int and 0 <= val <= 10 else None
             item['flag'] = item['score'] is not None and item['score'] >= 6
         return 'legacy'
+    if scores.get('rubric') == 'ten-point-v1':
+        if set(scores) != {'rubric', 'papers'} or not isinstance(scores['papers'], dict):
+            raise ValueError('expected ten-point-v1 with a papers object')
+        papers = scores['papers']
+        expected = {item['id'] for item in items}
+        if expected != papers.keys():
+            raise ValueError('ten-point scores must cover every arXiv ID exactly once')
+        for item in items:
+            row = papers[item['id']]
+            if not isinstance(row, dict) or set(row) != {'score'}:
+                raise ValueError('each ten-point row must contain score only')
+            val = row['score']
+            if type(val) is not int or not 0 <= val <= 10:
+                raise ValueError('score must be an integer 0–10')
+            if not item['abstract'] and val > 3:
+                raise ValueError('title-only score must not exceed 3')
+            item.update(score=val, flag=val >= 6)
+        return 'ten-point-v1'
     if set(scores) != {'rubric', 'papers'} or scores['rubric'] != 'v1' or not isinstance(scores['papers'], dict):
         raise ValueError('expected v1 rubric with a papers object')
     papers = scores['papers']
@@ -225,110 +243,63 @@ def score_items(items, scores):
 
 
 CSS = """
-:root{color-scheme:light dark;--bg:#f7f5ef;--surface:#fffcf6;--ink:#22231f;--muted:#555a50;--line:#d8d5c9;--accent:#135e52;--wash:#e5efe7;--focus:#085b95;--radius:14px}
-@media(prefers-color-scheme:dark){:root{--bg:#171c1a;--surface:#202724;--ink:#f2f3ed;--muted:#bdc6bc;--line:#3d4b43;--accent:#a4dfce;--wash:#263e35;--focus:#9cd2fa}}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:var(--accent);text-underline-offset:.18em}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-.wrap{max-width:915px;margin:auto;padding:clamp(18px,4vw,52px) clamp(14px,4vw,28px) 56px}
-.hero{position:relative;padding:clamp(20px,5vw,40px);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--radius);background:var(--surface)}
-.kicker,.mini,.kind{font:650 .72rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.075em;text-transform:uppercase}
-.kicker{color:var(--accent);margin:0 0 10px}
-h1{font:normal clamp(2.2rem,6vw,3.65rem)/1.02 Georgia,serif;letter-spacing:-.045em;margin:0 0 10px}
-.summary,.rule,.authors,.empty,.missing{color:var(--muted);margin:.3rem 0 0}
-.summary{font-size:1rem}.rule,.empty,.missing{font-size:.84rem}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 28px;align-items:center}
-.tabs .mini{color:var(--muted);margin-right:4px}
-.tabs a{padding:7px 11px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);white-space:nowrap;background:var(--surface);font-size:.83rem}
-.tabs a[aria-current=page]{color:var(--accent);border-color:var(--accent);background:var(--wash);font-weight:700}
-h2{font-size:1.18rem;margin:26px 0 11px;display:flex;align-items:baseline;gap:9px}
-.count{color:var(--muted);font:500 .78rem ui-monospace,SFMono-Regular,Consolas,monospace}
-.cards{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 15px;min-width:0}
-.card.hot{border-inline-start:4px solid var(--accent);padding-inline-start:12px}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-h3{font-size:1.03rem;line-height:1.33;margin:0;font-weight:680;overflow-wrap:anywhere}
-.title{color:var(--ink);text-decoration:none;display:inline}
-.title:hover{text-decoration:underline}
-.score{flex:none;padding:1px 7px;border-radius:6px;color:var(--accent);background:var(--wash);font:650 .78rem/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums}
-.authors{font-size:.84rem;overflow-wrap:anywhere}
-.meta{display:flex;gap:5px 10px;align-items:center;flex-wrap:wrap;color:var(--muted);margin-top:5px;font-size:.76rem}
-.meta a{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
-.kind{letter-spacing:.025em;color:var(--accent)}
-.tag{border:1px solid var(--line);border-radius:999px;padding:0 7px}
-.why{margin:8px 0 0;color:var(--ink);font-size:.86rem;max-width:80ch}
-.why b{color:var(--accent);font-size:.77rem;margin-right:3px}
-details{margin-top:6px}summary{color:var(--accent);cursor:pointer;width:fit-content;font-size:.82rem}
-.abstract{font-size:.86rem;color:var(--muted);max-width:78ch;margin:7px 0 3px;border-inline-start:2px solid var(--line);padding-inline-start:11px;overflow-wrap:anywhere}
-footer{color:var(--muted);font-size:.78rem;border-top:1px solid var(--line);margin-top:34px;padding-top:12px}
-@media(max-width:430px){.top{gap:6px}.tabs .mini{flex-basis:100%}.card{padding:11px 12px}}
-@media print{.wrap{padding:0}.card{break-inside:avoid}}
+:root{color-scheme:dark;--bg:#0b0d10;--card:#13161b;--ink:#e6e8eb;--mute:#8a919c;--line:#22262d;--acc:#7aa2f7;--chip:#1b1f26}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,-apple-system,system-ui,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:32px 18px 72px}
+header h1{font-size:1.5rem;font-weight:600;letter-spacing:-.01em;margin:0 0 4px}header p{margin:0;color:var(--mute);font-size:13px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0 28px;font-size:13px}
+nav a{padding:6px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--mute);background:var(--card)}
+nav a:hover{color:var(--ink);border-color:#3a404a}nav a.on{color:var(--ink);border-color:var(--acc);box-shadow:inset 0 -2px 0 var(--acc)}
+h2{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin:36px 0 12px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:10px 0}
+.p.f{border-color:#2c3a55;box-shadow:inset 3px 0 0 var(--acc)}
+.t{font-size:1.02rem;font-weight:600;color:var(--ink);text-decoration:none}.t:hover{color:var(--acc)}
+.a{color:var(--mute);font-size:.88rem;margin:3px 0}
+.m{font-size:12px;color:var(--mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px}.m a{color:var(--acc);text-decoration:none}
+.s{color:var(--acc);font-weight:600;border:1px solid #2c3a55;padding:0 7px;border-radius:5px}.c{background:var(--chip);border:1px solid var(--line);padding:0 7px;border-radius:5px}
+.ab{margin:10px 0 2px;width:var(--abw,68ch);min-width:min(240px,100%);max-width:100%;resize:horizontal;overflow:auto;padding-left:12px;border-left:2px solid var(--line);font-size:.86rem;line-height:1.55;color:#b4bac4;text-align:justify;hyphens:auto}
+.wctl{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:var(--mute)}.wctl input{accent-color:var(--acc);width:180px}
+details summary{cursor:pointer;font-size:12px;color:var(--acc);margin-top:6px;list-style:none}details summary::-webkit-details-marker{display:none}
+details summary::before{content:'\\25B8  '}details[open] summary::before{content:'\\25BE  '}
 """
 
-
-def esc(value):
-    return html.escape(str(value), quote=True)
-
-
-def card(item, rubric):
-    aid, url = esc(item['id']), esc(item['url'])
-    score = item['score']
-    max_score = 100 if rubric == 'v1' else 10
-    badge = f'<span class="score" aria-label="Score {score} out of {max_score}">{score}/{max_score}</span>' if score is not None else ''
-    authors = f'<p class="authors">{esc(item["authors"])}</p>' if item['authors'] else ''
-    meta = [f'<span class="kind">{esc(KIND_LABEL[item["kind"]])}</span>',
-            f'<a href="{url}">{aid}</a>']
-    if item['cats']:
-        meta.append(f'<span>{esc(" · ".join(item["cats"]))}</span>')
-    if item.get('tag'):
-        meta.append(f'<span class="tag">{esc(item["tag"])}</span>')
-    why = (f'<p class="why"><b>Why flagged</b> {esc(item["why"])}</p>'
-           if item['flag'] and item.get('why') else '')
-    ab = (f'<details><summary>Abstract</summary><p class="abstract">{esc(item["abstract"])}</p></details>'
-          if item['abstract'] else '<p class="missing">Abstract unavailable</p>')
-    cls = 'card hot' if item['flag'] else 'card'
-    return (f'<li class="{cls}"><article><div class="top"><h3><a class="title" href="{url}">'
-            f'{esc(item["title"])}</a></h3>{badge}</div>{authors}'
-            f'<div class="meta">{"".join(meta)}</div>{why}{ab}</article></li>')
-
+def card(it, flagged):
+    sc = it.get('score')
+    if sc is not None and sc > 10:
+        sc = f'{sc / 10:g}'
+    meta = [f'<span class="c">{html.escape(c)}</span>' for c in it['cats']]
+    if it['kind'] != 'new':
+        meta.insert(0, f"<span>{'revised' if it['kind']=='replaced' else 'cross-list'}</span>")
+    meta.insert(0, f'<a href="{it["url"]}">{it["id"]}</a>')
+    if flagged:
+        meta.append(f'<span class="s">{sc}/10</span>')
+    out = [f'<div class="p{" f" if flagged else ""}"><a class="t" href="{it["url"]}">{html.escape(it["title"])}</a>',
+           f'<div class="a">{html.escape(it["authors"])}</div><div class="m">{" ".join(meta)}</div>']
+    if it['abstract']:
+        ab = f'<p class="ab">{html.escape(it["abstract"])}</p>'
+        out.append(f'<details{" open" if flagged else ""}><summary>Abstract</summary>{ab}</details>')
+    return ''.join(out) + '</div>'
 
 def page(day, items, days, rubric):
-    def pretty(d, full=False):
-        date = valid_day(d)
-        return f'{date.strftime("%a %b")} {date.day}' + (f', {date.year}' if full else '')
-    current = lambda d: ' aria-current="page"' if d == day else ''
-    tabs = ''.join(f'<a{current(d)} href="{d}.html">{pretty(d)}</a>' for d in days)
-    # Sort by score globally within both lists; ties retain the source order.
-    rank = lambda it: it['score'] if it['score'] is not None else -1
-    ranked = sorted(items, key=rank, reverse=True)
-    flags = [i for i in ranked if i['flag']]
-    rest = [i for i in ranked if not i['flag']]
-    if rubric == 'v1':
-        rule = 'Interest rubric v1 · 70/100 minimum, with research-fit and usefulness checks.'
-    else:
-        rule = 'Archive · Previous rubric, 6/10 minimum. Not every listing was scored.'
-    counts = {k: sum(i['kind'] == k for i in items) for k in KIND_LABEL}
-    labels = f'{counts["new"]} new · {counts["cross"]} cross-lists · {counts["replaced"]} revisions'
-    def section(title, rows, empty):
-        contents = ('<ol class="cards">' + ''.join(card(i, rubric) for i in rows) + '</ol>'
-                    if rows else f'<p class="empty">{empty}</p>')
-        return f'<section><h2>{title}<span class="count">{len(rows)}</span></h2>{contents}</section>'
-    return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>arXiv Reading Desk · {day}</title><style>{CSS}</style></head>
-<body><div class="wrap">
-<header class="hero"><p class="kicker">arXiv / Economics</p><h1>Reading Desk</h1>
-<p class="summary"><time datetime="{day}">{pretty(day, full=True)}</time> · {len(items)} listings · {len(flags)} flagged</p>
-<p class="rule">{labels}</p><p class="rule">{rule}</p></header>
-<nav class="tabs" aria-label="Recent reports"><span class="mini">Reports</span>{tabs}</nav>
-<main>{section("Flagged for reading", flags, "No listings cleared the threshold.")}
-{section("Other listings", rest, "All listings cleared the threshold.")}</main>
-<footer>Paper links and abstracts from arXiv. Scores are for reading triage, not a judgment of paper quality.</footer>
-</div></body></html>
-'''
-
+    cutoff = 7 if rubric == 'v1' else 6
+    flagged = sorted([i for i in items if i['flag']], key=lambda i: -i['score'])
+    rest = [i for i in items if i not in flagged]
+    nice = lambda d: datetime.date.fromisoformat(d).strftime('%a %b %-d')
+    tabs = ''.join(f'<a class="{"on" if d == day else ""}" href="{d}.html">{nice(d)}</a>' for d in days)
+    n = {k: sum(i['kind'] == k for i in items) for k in ('new', 'cross', 'replaced')}
+    body = [f'<h2>Flagged ({len(flagged)})</h2>' + (''.join(card(i, True) for i in flagged) or '<p>Nothing cleared the bar today.</p>')]
+    for k, lab in (('new', 'New'), ('cross', 'Cross-lists'), ('replaced', 'Revisions')):
+        xs = [i for i in rest if i['kind'] == k]
+        if xs:
+            body.append(f'<h2>{lab} ({len(xs)})</h2>' + ''.join(card(i, False) for i in xs))
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv econ {day}</title><style>{CSS}</style>
+<script>window.MathJax={{tex:{{inlineMath:[['$','$'],['\\\\(','\\\\)']]}}}}</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script></head>
+<body><div class="wrap"><header><h1>arXiv econ, {nice(day)}</h1><p>{len(items)} listings: {n['new']} new, {n['cross']} cross-lists, {n['replaced']} revisions. {len(flagged)} flagged (score &ge; {cutoff}).</p>
+<label class="wctl">Abstract width <input id="abw" type="range" min="40" max="120" value="68"></label></header>
+<nav>{tabs}</nav>{''.join(body)}</div><script>(function(){{var r=document.getElementById('abw'),d=document.documentElement;function set(v,clear){{d.style.setProperty('--abw',v+'ch');if(clear)document.querySelectorAll('.ab').forEach(function(e){{e.style.width=''}})}}
+try{{var v=localStorage.getItem('abw');if(v){{r.value=v;set(v)}}}}catch(e){{}}
+r.addEventListener('input',function(){{set(r.value,true);try{{localStorage.setItem('abw',r.value)}}catch(e){{}}}})}})();</script></body></html>"""
 
 def atomic_write(path, contents):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -359,7 +330,7 @@ def build(site):
     # Do not touch the current report until the whole visible archive validates.
     for day, contents in pages.items():
         atomic_write(site / f'{day}.html', contents)
-    atomic_write(site / 'index.html', pages[days[0]])
+    atomic_write(site / 'index.html', pages[days[0]].replace(f'href="{days[0]}.html"', 'href="index.html"', 1))
     return days
 
 

@@ -1,271 +1,119 @@
 {
-  "rubric": "v1",
+  "rubric": "ten-point-v1",
   "papers": {
     "2612.02894": {
-      "fit": 30,
-      "use": 10,
-      "evidence": 20,
-      "why": "Shows when auxiliary AI forecasts improve treatment-effect estimates in Amazon experiments; not about belief updating.",
-      "tag": "measurement"
+      "score": 4
     },
     "2612.03305": {
-      "fit": 30,
-      "use": 15,
-      "evidence": 20,
-      "why": "Alternative rainfall proxies shift first stages and coefficients; suggests an instrument-choice sensitivity check for shock proxies.",
-      "tag": "identification"
+      "score": 4
     },
     "2612.03805": {
-      "fit": 30,
-      "use": 15,
-      "evidence": 20,
-      "why": "Links factor strength to lagged shock transmission and estimates output networks without observed links.",
-      "tag": "macro-dynamics"
+      "score": 5
     },
     "2612.04003": {
-      "fit": 30,
-      "use": 10,
-      "evidence": 20,
-      "why": "Identifies direct and spillover effects in staggered DiD and develops network-HAC inference; not a time-series shock design.",
-      "tag": "econometrics"
+      "score": 5
     },
     "2612.02510": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Uses institutional event studies to assess a model of elites unbundling property and political rights.",
-      "tag": "political-economy"
+      "score": 1
     },
     "2612.02530": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Uses trade and tariff data to predict battery-material corridor rerouting.",
-      "tag": "trade"
+      "score": 1
     },
     "2612.03200": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 20,
-      "why": "Models seller responses to Buy Box exposure and demand disclosure; the mechanism is platform pricing, not macro forecasts.",
-      "tag": "industrial-organization"
+      "score": 2
     },
     "2612.04239": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Estimates covariates of district wheat and soybean price volatility with an EGARCH and panel-regression design.",
-      "tag": "agriculture"
+      "score": 1
     },
     "2612.03040": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 20,
-      "why": "Characterizes when an information monopolist should post one price rather than screen buyers through partial disclosure.",
-      "tag": "information-theory"
+      "score": 2
     },
     "2612.03045": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Characterizes efficiency and equal treatment for strategy-proof random assignment of indivisible objects.",
-      "tag": "mechanism-design"
+      "score": 0
     },
     "2612.03455": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 15,
-      "why": "Derives policy conditions for transitions between social-attention equilibria in a model of extractive algorithms.",
-      "tag": "political-economy"
+      "score": 1
     },
     "2612.03460": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Derives how nonspecific platform suspensions change users’ choice of geoblocking workarounds.",
-      "tag": "industrial-organization"
+      "score": 0
     },
     "2612.03607": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Derives common-price and equal-budget conditions for school assignment lotteries.",
-      "tag": "school-choice"
+      "score": 0
     },
     "2612.03633": {
-      "fit": 45,
-      "use": 15,
-      "evidence": 15,
-      "why": "In a model of heterogeneous attention, coordination can change belief agreement without changing relative responses to news.",
-      "tag": "belief-formation"
+      "score": 5
     },
     "2612.03717": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Models willpower as a changing stock and derives implications for commitment, saving, and exercise.",
-      "tag": "behavioral-economics"
+      "score": 1
     },
     "2612.03973": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Proposes a bounded circular Gini that handles nonpositive incomes and illustrates it in household surveys.",
-      "tag": "inequality"
+      "score": 0
     },
     "2612.04080": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 15,
-      "why": "Uses observed choices to bound preference distributions and design screening robust to those bounds.",
-      "tag": "mechanism-design"
+      "score": 2
     },
     "2612.02713": {
-      "fit": 15,
-      "use": 0,
-      "evidence": 20,
-      "why": "Derives convergence and inference for regularized SGD in transformer quantile prediction, not economic belief formation.",
-      "tag": "machine-learning"
+      "score": 4
     },
     "2612.04031": {
-      "fit": 30,
-      "use": 10,
-      "evidence": 20,
-      "why": "Shows why changing futures contracts can alter the forecast benchmark; the evidence uses commodity rather than policy-rate futures.",
-      "tag": "futures-measurement"
+      "score": 4
     },
     "2612.03133": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Finds Goodreads participants select shorter books as annual reading-challenge deadlines near.",
-      "tag": "behavioral-economics"
+      "score": 0
     },
     "2612.03978": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Measures how AI-assisted Wikipedia translations change target-language information and bilingual novelty.",
-      "tag": "ai-adoption"
+      "score": 1
     },
     "2612.02800": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Bounds fair draft lengths on graphs and compares round-robin and snake orders when fairness is relaxed.",
-      "tag": "mechanism-design"
+      "score": 0
     },
     "2612.04276": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Gives axiomatic characterizations of sequential vote aggregation rules, including instant runoff.",
-      "tag": "social-choice"
+      "score": 0
     },
     "2504.07217": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 20,
-      "why": "Derives a spillover-aware treatment-effect estimator for cutoff allocation mechanisms and tests it in Chilean schools.",
-      "tag": "econometrics"
+      "score": 4
     },
     "2609.20473": {
-      "fit": 30,
-      "use": 10,
-      "evidence": 20,
-      "why": "Tests spline-based alternatives to contaminated coefficients with nonbinary treatments; no dynamic or policy-shock estimand is examined.",
-      "tag": "econometrics"
+      "score": 6
     },
     "2610.36093": {
-      "fit": 55,
-      "use": 25,
-      "evidence": 20,
-      "why": "Proposes an identification-robust proxy SVAR exogeneity test and applies it to monetary policy instruments.",
-      "tag": "shock-identification"
+      "score": 9
     },
     "2611.08859": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Compares Brazilian Pix payments after a sports-betting ban with counterfactuals fitted to pre-ban trends.",
-      "tag": "payments"
+      "score": 1
     },
     "2507.08244": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 20,
-      "why": "Links changing AI exposure to occupational employment shifts in CPS data, with declines concentrated among young workers.",
-      "tag": "labor"
+      "score": 4
     },
     "2508.00717": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Describes adoption, uses, and perceived effects of AI from a selective US college’s student survey.",
-      "tag": "education"
+      "score": 0
     },
     "2609.27686": {
-      "fit": 45,
-      "use": 15,
-      "evidence": 20,
-      "why": "Benchmarks LLM labels against human labels and shows how classification errors propagate to downstream empirical claims.",
-      "tag": "narrative-measurement"
+      "score": 6
     },
     "2609.31512": {
-      "fit": 45,
-      "use": 15,
-      "evidence": 20,
-      "why": "Shows tolerated inflation overshoots and target drift can be observationally equivalent; compares implications with euro-area forecasts.",
-      "tag": "policy-beliefs"
+      "score": 7
     },
     "2504.06127": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 20,
-      "why": "Shows a reversed classifier threshold can be optimal when the classification changes the underlying behavior.",
-      "tag": "decision-theory"
+      "score": 2
     },
     "2608.14017": {
-      "fit": 30,
-      "use": 10,
-      "evidence": 15,
-      "why": "Models persuasion when senders cannot prevent recipients from obtaining more informative signals; useful for thinking about disclosure limits.",
-      "tag": "information-theory"
+      "score": 3
     },
     "2611.05692": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 20,
-      "why": "Characterizes joint learning, disclosure, and hidden-action incentives in dynamic contracts, with auction and finance applications.",
-      "tag": "mechanism-design"
+      "score": 2
     },
     "2612.02097": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 20,
-      "why": "Derives when reservation-price indices solve bundle search and shows why inspection priorities can reverse.",
-      "tag": "search-theory"
+      "score": 1
     },
     "2606.05631": {
-      "fit": 15,
-      "use": 5,
-      "evidence": 20,
-      "why": "Finds equity ESG downside-resilience estimates attenuate after modeling ex ante risk and adjusting for multiple tests.",
-      "tag": "asset-pricing"
+      "score": 2
     },
     "2604.09502": {
-      "fit": 30,
-      "use": 5,
-      "evidence": 20,
-      "why": "Uses coordination games to separate baseline and incentive-driven similarity in human and LLM choices; not a forecast experiment.",
-      "tag": "belief-formation"
+      "score": 3
     },
     "2607.25677": {
-      "fit": 0,
-      "use": 0,
-      "evidence": 15,
-      "why": "Models continuing strategic innovation in zero-sum games when the cost of trying new strategies is small.",
-      "tag": "game-theory"
+      "score": 0
     }
   }
 }
