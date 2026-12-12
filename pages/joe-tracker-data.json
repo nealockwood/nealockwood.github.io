@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:25:29.425905+00:00",
+  "generatedAt": "2026-12-12T05:49:47.106853+00:00",
   "startWeek": 31,
   "maxWeek": 54,
   "source": "AEA JOE native XLS result sets",
@@ -34,9 +34,9 @@
     {
       "id": "all",
       "title": "All postings",
-      "observations": 20170,
-      "latestYearTotal": 916,
-      "latestWeek": 49,
+      "observations": 20198,
+      "latestYearTotal": 944,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -1695,8 +1695,8 @@
         },
         {
           "year": 2026,
-          "total": 916,
-          "latestWeek": 49,
+          "total": 944,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -1811,6 +1811,12 @@
               "count": 39.0,
               "cumulative": 916.0,
               "rolling4": 154.0
+            },
+            {
+              "week": 50,
+              "count": 28.0,
+              "cumulative": 944.0,
+              "rolling4": 139.0
             }
           ]
         }
@@ -1820,9 +1826,9 @@
     {
       "id": "us_tenure",
       "title": "US tenure track",
-      "observations": 6985,
-      "latestYearTotal": 345,
-      "latestWeek": 49,
+      "observations": 6990,
+      "latestYearTotal": 350,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -3457,8 +3463,8 @@
         },
         {
           "year": 2026,
-          "total": 345,
-          "latestWeek": 49,
+          "total": 350,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -3573,6 +3579,12 @@
               "count": 7.0,
               "cumulative": 345.0,
               "rolling4": 31.0
+            },
+            {
+              "week": 50,
+              "count": 5.0,
+              "cumulative": 350.0,
+              "rolling4": 27.0
             }
           ]
         }
@@ -3582,9 +3594,9 @@
     {
       "id": "finance",
       "title": "Finance",
-      "observations": 2654,
-      "latestYearTotal": 159,
-      "latestWeek": 49,
+      "observations": 2661,
+      "latestYearTotal": 166,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -5117,8 +5129,8 @@
         },
         {
           "year": 2026,
-          "total": 159,
-          "latestWeek": 49,
+          "total": 166,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -5233,6 +5245,12 @@
               "count": 12.0,
               "cumulative": 159.0,
               "rolling4": 35.0
+            },
+            {
+              "week": 50,
+              "count": 7.0,
+              "cumulative": 166.0,
+              "rolling4": 30.0
             }
           ]
         }
@@ -5242,9 +5260,9 @@
     {
       "id": "jel_e",
       "title": "JEL E",
-      "observations": 2847,
-      "latestYearTotal": 145,
-      "latestWeek": 49,
+      "observations": 2852,
+      "latestYearTotal": 150,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -6765,8 +6783,8 @@
         },
         {
           "year": 2026,
-          "total": 145,
-          "latestWeek": 49,
+          "total": 150,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -6875,6 +6893,12 @@
               "count": 4.0,
               "cumulative": 145.0,
               "rolling4": 16.0
+            },
+            {
+              "week": 50,
+              "count": 5.0,
+              "cumulative": 150.0,
+              "rolling4": 18.0
             }
           ]
         }
@@ -6884,9 +6908,9 @@
     {
       "id": "jel_c",
       "title": "JEL C",
-      "observations": 2745,
-      "latestYearTotal": 112,
-      "latestWeek": 49,
+      "observations": 2748,
+      "latestYearTotal": 115,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -8479,8 +8503,8 @@
         },
         {
           "year": 2026,
-          "total": 112,
-          "latestWeek": 49,
+          "total": 115,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -8595,6 +8619,12 @@
               "count": 5.0,
               "cumulative": 112.0,
               "rolling4": 22.0
+            },
+            {
+              "week": 50,
+              "count": 3.0,
+              "cumulative": 115.0,
+              "rolling4": 20.0
             }
           ]
         }
@@ -9628,9 +9658,9 @@
     {
       "id": "us",
       "title": "United States",
-      "observations": 13647,
-      "latestYearTotal": 617,
-      "latestWeek": 49,
+      "observations": 13664,
+      "latestYearTotal": 634,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -11289,8 +11319,8 @@
         },
         {
           "year": 2026,
-          "total": 617,
-          "latestWeek": 49,
+          "total": 634,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -11405,6 +11435,12 @@
               "count": 23.0,
               "cumulative": 617.0,
               "rolling4": 91.0
+            },
+            {
+              "week": 50,
+              "count": 17.0,
+              "cumulative": 634.0,
+              "rolling4": 77.0
             }
           ]
         }
@@ -11414,9 +11450,9 @@
     {
       "id": "non_us",
       "title": "Non-US",
-      "observations": 6523,
-      "latestYearTotal": 299,
-      "latestWeek": 49,
+      "observations": 6534,
+      "latestYearTotal": 310,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -13045,8 +13081,8 @@
         },
         {
           "year": 2026,
-          "total": 299,
-          "latestWeek": 49,
+          "total": 310,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -13161,6 +13197,12 @@
               "count": 16.0,
               "cumulative": 299.0,
               "rolling4": 63.0
+            },
+            {
+              "week": 50,
+              "count": 11.0,
+              "cumulative": 310.0,
+              "rolling4": 62.0
             }
           ]
         }
@@ -13170,9 +13212,9 @@
     {
       "id": "tenure",
       "title": "Tenure track",
-      "observations": 11720,
-      "latestYearTotal": 579,
-      "latestWeek": 49,
+      "observations": 11735,
+      "latestYearTotal": 594,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -14825,8 +14867,8 @@
         },
         {
           "year": 2026,
-          "total": 579,
-          "latestWeek": 49,
+          "total": 594,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -14941,6 +14983,12 @@
               "count": 19.0,
               "cumulative": 579.0,
               "rolling4": 76.0
+            },
+            {
+              "week": 50,
+              "count": 15.0,
+              "cumulative": 594.0,
+              "rolling4": 74.0
             }
           ]
         }
@@ -14950,9 +14998,9 @@
     {
       "id": "non_tenure",
       "title": "Non-tenure academic",
-      "observations": 4104,
-      "latestYearTotal": 173,
-      "latestWeek": 49,
+      "observations": 4113,
+      "latestYearTotal": 182,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -16557,8 +16605,8 @@
         },
         {
           "year": 2026,
-          "total": 173,
-          "latestWeek": 49,
+          "total": 182,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -16673,6 +16721,12 @@
               "count": 11.0,
               "cumulative": 173.0,
               "rolling4": 40.0
+            },
+            {
+              "week": 50,
+              "count": 9.0,
+              "cumulative": 182.0,
+              "rolling4": 38.0
             }
           ]
         }
@@ -16682,9 +16736,9 @@
     {
       "id": "industry",
       "title": "Industry",
-      "observations": 4346,
-      "latestYearTotal": 164,
-      "latestWeek": 49,
+      "observations": 4350,
+      "latestYearTotal": 168,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -18331,8 +18385,8 @@
         },
         {
           "year": 2026,
-          "total": 164,
-          "latestWeek": 49,
+          "total": 168,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -18441,6 +18495,12 @@
               "count": 9.0,
               "cumulative": 164.0,
               "rolling4": 38.0
+            },
+            {
+              "week": 50,
+              "count": 4.0,
+              "cumulative": 168.0,
+              "rolling4": 27.0
             }
           ]
         }
@@ -18450,9 +18510,9 @@
     {
       "id": "custom",
       "title": "Custom",
-      "observations": 10398,
-      "latestYearTotal": 458,
-      "latestWeek": 49,
+      "observations": 10408,
+      "latestYearTotal": 468,
+      "latestWeek": 50,
       "years": [
         {
           "year": 2015,
@@ -20099,8 +20159,8 @@
         },
         {
           "year": 2026,
-          "total": 458,
-          "latestWeek": 49,
+          "total": 468,
+          "latestWeek": 50,
           "rows": [
             {
               "week": 31,
@@ -20215,6 +20275,12 @@
               "count": 11.0,
               "cumulative": 458.0,
               "rolling4": 56.0
+            },
+            {
+              "week": 50,
+              "count": 10.0,
+              "cumulative": 468.0,
+              "rolling4": 49.0
             }
           ]
         }
