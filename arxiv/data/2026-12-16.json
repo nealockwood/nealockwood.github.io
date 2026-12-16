@@ -360,7 +360,7 @@
    "cs.AI",
    "stat.ML"
   ],
-  "abstract": "",
+  "abstract": "Large language models (LLMs) are increasingly used to predict human behavior. We propose a measure for evaluating how much knowledge a pretrained LLM brings to such a prediction: its equivalent sample size, defined as the amount of task-specific data needed to match the predictive accuracy of the LLM. We estimate this measure by comparing the prediction error of a fixed LLM in a given domain to that of flexible machine learning models trained on increasing samples of domain-specific data. We further provide a statistical inference procedure by developing a new asymptotic theory for cross-validated prediction error. Finally, we apply this method to the Panel Study of Income Dynamics. We find that LLMs encode considerable predictive information for some economic variables but much less for others, suggesting that their value as substitutes for domain-specific data differs markedly across settings.",
   "url": "https://arxiv.org/abs/2601.12343"
  },
  {
@@ -385,7 +385,7 @@
    "econ.EM",
    "stat.ME"
   ],
-  "abstract": "",
+  "abstract": "This paper provides an information-theoretic characterization of unconfoundedness within a general class of models allowing for endogenous selection. We impose a conditional mutual information (CMI) restriction requiring that the information about treatment contained in a potential outcome, conditional on covariates, does not exceed that contained in its latent heterogeneity. Under the maintained model conditions, this restriction is equivalent to a multiplicative factorization of treatment probabilities into separate functions of latent heterogeneity and covariates. Although the CMI restriction permits endogenous selection, sufficiently rich variation in treatment probabilities across covariate values makes it equivalent to unconfoundedness for the corresponding potential outcome. For binary treatments, any nonconstant propensity score suffices; for multiple treatments, a full-rank condition on the second-moment matrix of the propensity-score vector is sufficient. State-specific restrictions bound residual selection and imply exogeneity for individual treatment states under boundary-support conditions. Extensions cover continuous treatments and instrument exogeneity.",
   "url": "https://arxiv.org/abs/2611.03550"
  },
  {
@@ -409,7 +409,7 @@
    "econ.GN",
    "q-fin.EC"
   ],
-  "abstract": "",
+  "abstract": "Machine learning models are increasingly used to not only inform, but make decisions. Sometimes platforms add value by pooling data across contexts to improve models' decision making---but when the optimal decision differs by context, pooling may not increase accuracy. We argue that a platform storing starkly distinct models across contexts nevertheless captures a model comparison externality. Together, these models reflect how decision makers respond differently to the same data in the current equilibrium. Policymakers can use this differentiation to prioritize interventions; firms can learn how they are already differentiated from competitors to focus future investments. Our evidence comes from an AI hiring platform used by large employers of low-skill workers. The platform uses a standardized psychometric assessment to create firm-specific models estimating each application's retention likelihood at that firm. Each firm's model is highly predictive for itself but no better than chance at other firms. We use these models to create a firm-application matrix: each firm scores each application, not only the ones it receives. An application's improved retention likelihood if submitted to a different firm is highly heterogeneous based on traits. Further, these gains are due to two distinct mechanisms. Finally, firms value traits differently even in this low skill market: they disagree about whether important traits improve or worsen retention at the margin. These insights are only possible when a platform can access both the full application pool and each firm-specific model. We explain the value of these insights to firms, policymakers, and platforms.",
   "url": "https://arxiv.org/abs/2611.01226"
  },
  {
@@ -420,7 +420,7 @@
   "cats": [
    "econ.TH"
   ],
-  "abstract": "",
+  "abstract": "We study separate convexity for preferences and correspondences, and show that this weakening of the usual convexity postulate is strong enough to recover standard equivalences among continuity assumptions. For complete and transitive preferences, we establish equivalence theorems linking separate continuity, mixture continuity, Archimedean-type postulates, solvability and graph continuity, successively on product mixture sets and on Euclidean spaces. The results highlight the role of weaker axiomatic assumptions by yielding representations for multilinear cardinal utility, continuous separately quasiconcave ordinal utility in $n$-person decision problems, and a scalar Anscombe--Aumann setting. For non-ordered preferences, formulated as correspondences, we characterize the open graph property under separate convexity and weak section-continuity, generalizing results of Schmeidler, Shafer, and Bergstrom-Parks-Rader. Examples identify the boundaries of our results.",
   "url": "https://arxiv.org/abs/2310.00531"
  },
  {
@@ -431,7 +431,7 @@
   "cats": [
    "econ.TH"
   ],
-  "abstract": "",
+  "abstract": "I prove that it is irrational for agents with even slightly private preferences to condition their strategy on private information that is payoff-irrelevant to them, contrary to powerful techniques for analyzing communication and repeated games. In repeated games with public+private monitoring, this means all pure equilibria are perfect public equilibria, and non-trivial belief free equilibria do not exist. In a wide class of communication games (up to allowing receiver commitment), this means persuasion is impossible with state-independent preferences. Nevertheless, these analytic techniques may be made compatible with private preferences through perturbation approaches: considering either payoff-relevance of the private information or correlation between parties' information. An example of the latter occurs by introducing `atonement' to repeated games equilibria.",
   "url": "https://arxiv.org/abs/2602.23098"
  },
  {
@@ -442,7 +442,7 @@
   "cats": [
    "econ.TH"
   ],
-  "abstract": "",
+  "abstract": "Pairwise agreements, from tax treaties to correspondent banking, can contradict one another: routing through a third party can beat dealing directly. Coherence depends on triples, not links, so graph models miss it. We introduce the coherence gap, a higher-order spectral gap of three-party checks, and show that decentralized agreement-making fails to produce it: members of checks repairing global inconsistencies capture about $3/n$ of their value among $n$ symmetric countries. Our solution is a package of these checks that enters into force only if every participant ratifies. Higher-order structure decides who must join: a coalition can repair only inconsistencies running through its own links, and a country whose agreements leave its partners disconnected is indispensable; in equilibrium bargaining, such countries split the whole surplus. Using trade-agreement data on 80 economies, we show that the EU cannot repair the network alone, while Ukraine and Costa Rica can block its repair.",
   "url": "https://arxiv.org/abs/2611.36900"
  },
  {
@@ -453,7 +453,7 @@
   "cats": [
    "econ.TH"
   ],
-  "abstract": "",
+  "abstract": "In a robust monopoly pricing problem, how much more surplus can the monopolist extract by contracting with an agent who knows demand and cares about consumer surplus? We show that she can extract almost as much as if the agent revealed demand for free and paid the monopolist his full valuation of the resulting consumer surplus, for every demand curve and in every equilibrium. This payoff approaches the entire gains from trade as the agent's weight on consumer surplus approaches that on monetary transfers. Interestingly, the monopolist may refuse to learn demand before contracting, even if learning is free.",
   "url": "https://arxiv.org/abs/2612.22446"
  },
  {
@@ -468,7 +468,7 @@
    "econ.EM",
    "stat.ML"
   ],
-  "abstract": "",
+  "abstract": "AI-assisted interviews promise to reduce respondent burden in surveys by allowing respondents to describe experiences naturally while an AI system noisily maps those accounts into structured survey variables. That mapping is a measurement process that is fallible, versioned, adaptive, and potentially behaves differently across subgroups. This paper proposes Adaptive Matrix Validation (AMV), a design in which each respondent completes an AI-assisted interview, which is then mapped into tabular data by the AI. Respondents are also asked a small, randomized set of structured questions, which are used for statistical adjustment. The estimator first calibrates the mapped values using validation answers from other respondents, then corrects the remaining error with the validation answers observed for the target respondent. The paper develops estimators for item means, subgroup estimates, and regression coefficients when outcomes, predictors, or both are mapped from interviews. It also gives planning formulas the number of validation questions required and the sample size. A design-calibration simulation, an American Time Use Survey emulation, and a CHAMPS verbal-autopsy narrative study show when sparse validation can improve precision and when it cannot",
   "url": "https://arxiv.org/abs/2606.24244"
  },
  {
