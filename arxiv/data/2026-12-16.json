@@ -373,7 +373,7 @@
    "cs.LG",
    "stat.AP"
   ],
-  "abstract": "",
+  "abstract": "Solar electricity is a strategic component of energy portfolios to meet growing demand and reduce carbon emissions. To accelerate household photovoltaic installations, government agencies and municipalities offer upfront incentives such as rebates and tax credits. Designing effective incentive policies with limited budgets requires principled data-driven approaches that capture the drivers of solar adoption and the effects of incentives. We develop a dynamic structural model of residential solar diffusion by modeling the decisions of forward-looking households who consider the economic trade-offs of installing now or later. This choice depends on their return on investment and neighbors' influence. Our model segments households by home value and urbanization level, incorporates unobserved heterogeneity, and captures the spatio-temporal dynamics of installations. We fit the model to detailed household-level data in Austin, Texas, and use Bayesian estimation to overcome the computational burden. In out-of-sample tests, our model predicts installations more accurately than contemporary models. The framework can also be adapted to other durable technologies. We consider counterfactual scenarios with embedded dynamic equilibrium of solar diffusion to inform rebate policy design. A rebate program of limited duration is more effective to incent adoption and reduce carbon emissions than a prolonged and costly program. This counterintuitive result stems from households' forward-looking behavior, neighbors' influence, and the consequent acceleration of adoptions before the rebate ends. We also explore policies that reduce rebates in multiple steps or differentiate them by segment. A two-step reduction is superior to multiple small reductions, and geographic differentiation can improve performance, whereas differentiation by home value yields little improvement over a uniform rebate.",
   "url": "https://arxiv.org/abs/2608.23796"
  },
  {
@@ -397,7 +397,7 @@
    "econ.GN",
    "q-fin.EC"
   ],
-  "abstract": "",
+  "abstract": "Regulators and browser providers are increasingly restricting user tracking, hindering advertisers' ability to target ads to specific user segments. It seems straightforward to conclude that this process diminishes ad prices, negatively affecting the revenue of publishers (websites that sell ad space to finance their content). Yet, prior studies offer vastly different estimates as to the magnitude of the association between publisher ad revenue and the availability of user tracking data. We elucidate this complex relationship by empirically analyzing 260 million ad impressions from a large spectrum of 10,637 publishers, devoting particular focus to two crucial yet underexplored components of the equation: publisher characteristics (e.g., ad slot features, publisher size) and the categories of user data available. Two studies in different regulatory contexts find that the absence (vs. presence) of user tracking elicits decreases in ad impression prices and, thus, publisher revenues (on average, 18% in Study 1 and 23%-47% in Study 2). Niche (vs. thematically-broad) publishers, premium publishers, and smaller publishers are more resilient to these effects, perhaps reflecting their heightened ability to leverage contextual targeting. Moreover, in the absence (vs. presence) of tracking, larger and more obtrusive ad formats command higher prices. Notably, whereas the availability of a user ID (which enables advertisers to measure users' responses to ads) offers substantial value to publishers, more intrusive data categories, such as users' browsing history, contribute only minimally. These findings suggest opportunities to develop tailored user tracking approaches that prioritize user privacy while minimizing negative effects on publisher revenue.",
   "url": "https://arxiv.org/abs/2303.10906"
  },
  {
@@ -482,7 +482,7 @@
    "econ.TH",
    "q-fin.MF"
   ],
-  "abstract": "",
+  "abstract": "Banks can delay otherwise feasible interbank payments to preserve cash for funding needs before deferred principal falls due. Under scale-family liquidity shocks, optimal retention yields a piecewise-affine clearing rule. When missed receipts raise desired reserves, interior outgoing payments fall by more than the incoming shortfall. Full early settlement and a system-wide freeze can coexist even when Eisenberg--Noe uniquely clears in full. We derive exact coexistence conditions, show that rewiring can multiply partial freezes at fixed bank-level claim and obligation totals, and separate deliberate withholding from network-induced capacity loss. Upstream injections and claim-specific prefunding can end freezes with less upfront cash than direct injections into affected banks. The framework accommodates margin calls, refinancing gaps and dated deposit bills. In a matched-bank example, differences in insured deposit composition and retention costs produce asymmetric delays in a unique equilibrium with full final repayment.",
   "url": "https://arxiv.org/abs/2611.21262"
  }
 ]
