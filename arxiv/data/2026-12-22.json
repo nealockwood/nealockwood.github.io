@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "2612.31512",
+    "kind": "new",
+    "title": "Testing for Omitted Heterogeneity",
+    "authors": "Eric Qian",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "Structural estimation often requires treating some parameters as homogeneous across units. Incorrectly imposing homogeneity, however, can lead to parameter estimates that lack a clear interpretation. As a diagnostic, we develop a test for moment condition models that directs power toward detecting unit-level heterogeneity. The test does not specify the distribution of the underlying shocks, requiring only the expected Hessian of the moment conditions beyond standard GMM output. The test is asymptotically admissible among tests that control size under the moment conditions alone. For the special case of scalar heterogeneity, the test is asymptotically uniformly most powerful. Through simulations, we show that the test controls size, while likelihood-based tests can severely over-reject under misspecification. Applied to income dynamics, we find evidence of heterogeneity in the persistence of income shocks that remains within education groups.",
+    "url": "https://arxiv.org/abs/2612.31512"
+  },
+  {
+    "id": "2612.31714",
+    "kind": "new",
+    "title": "Mind the Understanding Gap: Use Theory when Asking Agentic LLMs to Extrapolate",
+    "authors": "Jeff Dominitz and Charles F. Manski",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "Researchers increasingly ask large language models (LLMs) to predict complex phenomena. They query LLMs even though they do not understand how the programs work. Modern agentic LLMs demonstrate expanding capabilities and report chain of thought reasoning but remain susceptible to error in the absence of human input calling attention to relevant theory. This is particularly concerning when users ask LLMs to extrapolate beyond the context of the data used to train the programs. Extrapolation is an identification problem rather than an issue of statistical imprecision. This paper presents a case study showing the danger of querying a modern agentic LLM to extrapolate without theory. We then find that this LLM has remarkable ability to extrapolate when it is provided with relevant theory. Our conclusions are more optimistic than those we reached in Dominitz and Manski (2026), where we asked whether AI research is on a path to develop machines that outperform humans. Considering the LLMs used in research as of 2025, we then concluded that we see no indication that the current dominant architecture of ML-based AI systems will yield these advances. We now conjecture that newly developed agentic LLMs, with the benefit of relevant theory and sufficient computing resources, will likely be able to outperform historical human practices in addressing missing data and other extrapolation problems, if they are trained to do so.",
+    "url": "https://arxiv.org/abs/2612.31714"
+  },
+  {
+    "id": "2612.31775",
+    "kind": "new",
+    "title": "Tipping Fractions for Regression Conclusions",
+    "authors": "Lucas D. Konrad and Nikolas Kuschnig",
+    "cats": [
+      "econ.EM",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "abstract": "How much selective loss would it take to overturn a regression conclusion? We develop inference for the population tipping fraction --- the smallest population share whose selective loss overturns that conclusion with the reference adjustments held fixed. Ranking observations by their signed support for the conclusion gives the exact sample deletion count, and interpolation estimates the population share. We construct confidence intervals by testing the remaining support at candidate loss shares, jointly accounting for the fitted reference adjustments and any coefficient floor estimated from the data. In Mindspark, excluding 31 of 535 assessed students cuts the estimated math gain by at least half. The 95% interval for the halving share, [3.36--8.60%], lies entirely below the 13.6% loss benchmark --- adverse loss of that size would halve the population math gain.",
+    "url": "https://arxiv.org/abs/2612.31775"
+  },
+  {
+    "id": "2612.31776",
+    "kind": "new",
+    "title": "Intelligent Index for Social and Economic Discontent",
+    "authors": "Muhammad Aldy Hassan and Hokky Situngkir",
+    "cats": [
+      "econ.EM",
+      "cs.CE"
+    ],
+    "abstract": "Aggregate economic indicators can improve while social pressure builds unnoticed. This paper develops Grievance, a weekly province-level index of socioeconomic pressure in Indonesia, built on a view of discontent as dissatisfaction that can persist without surfacing as collective action. Indicators observed at very different frequencies are placed on a common province-week calendar, with a joint state-space model and extended Kalman filter estimating slow-moving indicators between official releases. The main analytical novelty lies in aggregation: instead of fixed weights, a large language model reads each region's history and statistical evidence on dependencies among indicators, then writes and selects an executable aggregation program for each province and week, which a separate executor fits, runs, and checks. The index is evaluated in a backtest that respects information timing: signals are scores exceeding a rolling threshold from prior weeks, matched one-to-one with later protest onsets. National and Jakarta signals precede half of the evaluated protests, yet most signals are followed by no recorded event, so the index serves better as a diagnostic of local conditions than as a predictor of unrest.",
+    "url": "https://arxiv.org/abs/2612.31776"
+  },
+  {
+    "id": "2612.31923",
+    "kind": "new",
+    "title": "Testing for Predictability in Functional Responses: An Application to the Pre-FOMC Drift",
+    "authors": "Seok Young Hong, Won-Ki Seo, Dakyung Seong",
+    "cats": [
+      "econ.EM",
+      "stat.AP"
+    ],
+    "abstract": "We ask whether information available before scheduled Federal Open Market Committee (FOMC) announcements helps predict how SPY excess returns evolve on announcement days. To answer this question, we develop predictability tests that treat each day's cumulative excess return path as a curve. This approach allows us to examine predictive patterns that an end-of-window return or a period average may conceal. Our tests allow for an unknown degree of persistence in a scalar predictor whose innovations may be correlated with return shocks. Motivated by empirical likelihood, we combine regularized covariance weighting with Stein-like stabilization. The resulting test statistic has a weighted chi-square null limit common across various persistence regimes. We provide feasible critical values and establish consistency against a class of fixed alternatives. We find strong evidence that the dividend payout ratio, the default yield spread, and several measures of volatility and monetary policy uncertainty predict the pre-announcement return path. Although predictability is generally weaker after the announcement, the predictive content of the VVIX is concentrated in this period. The estimated coefficient on log VVIX declines sharply after the release and then recovers, a pattern that aggregate return measures may obscure.",
+    "url": "https://arxiv.org/abs/2612.31923"
+  },
+  {
+    "id": "2612.32105",
+    "kind": "new",
+    "title": "Uniform Inference on Impulse Response Surfaces",
+    "authors": "Giorgi Nikolaishvili",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "In nonlinear dynamic models, impulse responses may vary with the size and sign of the shock. The collection of these responses across shock sizes and horizons forms an impulse response surface. Testing the shape restrictions that parametric models impose on this surface requires flexible estimation and joint inference across shock sizes and horizons. I develop uniform inference methods for impulse response surfaces estimated using semiparametric local projections. I establish a functional Gaussian limit over a continuum of shock sizes and a finite set of horizons and show that a dependent multiplier bootstrap consistently approximates it. These results yield simultaneous confidence bands and joint tests that allow us to assess whether and where parametric restrictions on the surface fail. In an illustration, I find that nonlinearities in the dynamic relationship between daily S&P 500 returns and implied volatility extend beyond the piecewise-linear asymmetry from the volatility literature.",
+    "url": "https://arxiv.org/abs/2612.32105"
+  },
+  {
+    "id": "2612.32262",
+    "kind": "new",
+    "title": "Likelihood and Order Selection for ARMA Dynamics in Panel Models with Interactive Effects",
+    "authors": "Jushan Bai, Pablo Mones",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "We study dynamic panel data models with short time dimension $T$ and large cross-sectional dimension $N$ in which outcomes follow an ARMA$(p_0,q_0)$ process with $r_0$ interactive effects, extending the workhorse AR$(1)$ dynamic specification. The model implies a parametric structure for the $T\\times T$ covariance matrix of the outcome that captures dynamic dependence through an ARMA process, cross-sectional dependence via the interactive effects, and time-series heteroskedasticity in the innovations. Exploiting these covariance restrictions, we develop estimation and inference based on Gaussian quasi-maximum likelihood and a second-moment GMM approach. Both procedures operate in levels without the incidental-parameter (Nickell) bias associated with within estimation when $T$ is fixed. We establish generic consistency and asymptotic normality as $N\\to\\infty$ with fixed $T$, and provide feasible variance estimation. Additionally, we propose an information criterion that consistently selects the true unknown orders $(p_0,q_0,r_0)$ in this setting.",
+    "url": "https://arxiv.org/abs/2612.32262"
+  },
+  {
+    "id": "2612.32651",
+    "kind": "new",
+    "title": "Nonparametric Identification and Estimation of Demand Price Elasticities under Endogeneity",
+    "authors": "Javier Fuertes-Pina",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "This paper identifies and estimates conditional average structural elasticities in nonseparable triangular systems with endogenous regressors. Unlike elasticities of conditional mean demand, these objects capture average behavioral responsiveness. Identification accommodates multiple endogenous regressors and multidimensional unobserved heterogeneity without imposing demand-index restrictions, reduced-form monotonicity, or an ordering of endogenous regressors. Instead, a control-function restriction on the price-generating process identifies the entire elasticity matrix from derivatives of observable conditional expectations without recovering the underlying demand system. For estimation, I develop a sparse multi-output deep neural network approach and derive non-asymptotic convergence rates under suitable network and first-stage conditions. Monte Carlo experiments assess the estimator across alternative demand systems, and an application to Dominick's Finer Foods scanner data illustrates heterogeneity in own- and cross-price elasticities.",
+    "url": "https://arxiv.org/abs/2612.32651"
+  },
+  {
+    "id": "2612.33892",
+    "kind": "new",
+    "title": "When Are Local Projection Weights Optimal?",
+    "authors": "Guilherme Vianna",
+    "cats": [
+      "econ.EM",
+      "math.ST",
+      "stat.TH"
+    ],
+    "abstract": "In closing the discussion of their article on the measurement of dynamic causal effects in nonlinear models, Kolesár and Plagborg-M\\oller ask whether the average marginal effect identified by linear local projections is the easiest to estimate. I answer this question in the negative, giving a necessary and sufficient condition for local projection weights to minimize the semiparametric efficiency bound among convex averages induced by nondecreasing transformations of an observed shock. Applying this characterization to two classes of stationary processes, I show that local projection weights are generically suboptimal in both, even when the conditional mean of the outcome given the shock is linear and its conditional variance is constant. The intuition is that, while local projection weights depend only on the distribution of the shock, the relative precision with which these averages can be estimated also depends on what past observations reveal about the future outcome.",
+    "url": "https://arxiv.org/abs/2612.33892"
+  },
+  {
+    "id": "2612.33906",
+    "kind": "new",
+    "title": "Macroeconomics under Partially Identified Expectations",
+    "authors": "Carlos Chavez",
+    "cats": [
+      "econ.EM",
+      "econ.TH"
+    ],
+    "abstract": "This paper shows how to construct the identified set for a macroeconomic counterfactual when the distribution of expectations mechanisms is known but their assignment across households is not. Under a scalar responsiveness channel, the assignment reaches the equilibrium through the responsiveness among unconstrained households. Rearrangement bounds this statistic sharply. Because household composition responds to the assignment, the equilibrium restricts the admissible assignments through a fixed point. The image gives sharp bounds on the aggregate. I test it in a reference economy, where the identified set spans 25.93 percent of its midpoint, and 12.96 percent when no household type becomes constrained at more than twice the average rate. Average responsiveness by income or liquidity group does not narrow the set at any sample size, while a classification refining the economic state identifies the statistic. In euro area survey data, whether a precise spending contrast restricts the counterfactual depends on an unidentified measurement scale.",
+    "url": "https://arxiv.org/abs/2612.33906"
+  },
+  {
+    "id": "2612.33933",
+    "kind": "new",
+    "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference",
+    "authors": "Jiti Gao and Yufeng Mao and Yayi Yan",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "Generative AI is increasingly used to construct regressors from unstructured data for two-way fixed effects panels, but nonclassical measurement error can bias estimates and invalidate inference. Addressing such error with validation data is nonstandard in this setting for both estimation and inference: the within transformation introduces cross-observation products across individuals and dates, while existing HAC inference robust to serial and cross-sectional dependence requires full-panel observations of the true regressor. We propose a validation design that measures the true regressor on randomly sampled rectangles of two individuals and two dates. Double-difference products over these rectangles not only recover the within-transformed moments without restricting measurement error, but also reconstruct the unobserved date-specific cross-sectional sums to enable HAC inference. The AI proxy enters as a control variate with a weight chosen to minimize the validation variance of the coefficient of interest. We establish asymptotic normality and consistent adjusted HAC inference even when the validated share vanishes, and derive inference on the control-variate weight to assess whether the AI proxy improves estimation precision. In an application to U.S. stock returns, the positive next-month predictability of news sentiment measured by generative AI disappears after validation, while the AI proxy reduces the estimated variance of the sentiment coefficient by 53\\% relative to validation alone.",
+    "url": "https://arxiv.org/abs/2612.33933"
+  },
+  {
+    "id": "2612.35247",
+    "kind": "new",
+    "title": "Gaussian Quasi-Maximum Likelihood When the Mean and the Autocovariances Share Parameters",
+    "authors": "Anders Norlyk",
+    "cats": [
+      "econ.EM",
+      "math.ST",
+      "stat.TH"
+    ],
+    "abstract": "Many models with a latent structure, such as models on a random clock and pulse models of rainfall, have intractable likelihoods and complicated higher-order moments, while their means and autocovariances are explicit and share parameters. The Gaussian quasi-maximum likelihood estimator uses only these two moments, and we extend its theory in two directions. First, we show that it is consistent and asymptotically normal for strongly mixing processes, without the linear or ARMA structure that earlier theory requires for asymptotic normality. Second, we let the mean share parameters with the autocovariances, whereas earlier theory mostly takes the mean as a nuisance parameter or as zero. A shared mean can identify parameters that the autocovariances alone cannot, but it also changes the asymptotic variance through third-order cumulants. We show that a HAC estimator of this variance is consistent and needs only the two moments. The proofs rest on a new uniform Baxter inequality. In an application to hourly rainfall in Copenhagen, Gaussian standard errors of the parameters that only the autocovariances identify, such as the duration of a rain cell, are several times too small, whereas HAC standard errors are accurate.",
+    "url": "https://arxiv.org/abs/2612.35247"
+  },
+  {
+    "id": "2612.35378",
+    "kind": "new",
+    "title": "Bottom-Up Mixed-Frequency Data Sampling (BUMIDAS)",
+    "authors": "Quinlan Lee and Stephen Snudden",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "We derive the bottom-up functional form of mixed-frequency data sampling (BUMIDAS) models for temporally aggregated VARMA processes. The required lag dimension depends on the disaggregated data-generating process and is invariant to aggregation, simplifying unrestricted estimation. BUMIDAS yields the same population forecast as recursive bottom-up forecasting when the relevant high-frequency information, including the target's own history, is observed or recoverable. A mean-squared forecast error decomposition separates information loss from forecast inefficiency. When the high-frequency target is proxied or unavailable, information criteria select finite approximations of a state-space filter. Simulations and applications to interest rates, exchange rates, inflation, and GDP nowcasts show substantial gains over restricted and unrestricted MIDAS, particularly for persistent processes under daily-to-monthly and daily-to-quarterly aggregation.",
+    "url": "https://arxiv.org/abs/2612.35378"
+  },
+  {
+    "id": "2612.35511",
+    "kind": "new",
+    "title": "Denoised IPW: Efficient Covariate Adjustment for Rank-Weighted Average Treatment Effects in Randomized Experiments",
+    "authors": "Mingqian Guan",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "Rank-weighted average treatment effects (RATEs), such as the Qini coefficient and the area under the targeting operator characteristic curve (AUTOC), evaluate a rule that prioritizes individuals for treatment. Two questions remain open: how precise a RATE estimator can be, and when covariate adjustment improves its precision. We derive the efficiency bound for RATEs. As with the average treatment effect, augmented inverse probability weighting (AIPW) attains this bound when the propensity score is known and its outcome regressions are consistent. In practice, however, with regressions learned from limited data, AIPW can be more precise than unadjusted inverse probability weighting (IPW) under the Qini coefficient but less precise under the AUTOC. For randomized experiments, we propose denoised IPW (DIPW). DIPW subtracts a function of the covariates, which we call a denoiser, from the outcome before IPW, and learns how much of it to subtract by least squares weighted by the squared rank weights, which minimizes the variance of the RATE estimator. Asymptotically, DIPW is at least as precise as IPW and as AIPW, and it attains the bound under a weaker condition than AIPW. In a field experiment on water-conservation letters, DIPW with last summer's water use as its denoiser would need a 34--61% smaller sample to be as precise as AIPW.",
+    "url": "https://arxiv.org/abs/2612.35511"
+  },
+  {
+    "id": "2612.35512",
+    "kind": "new",
+    "title": "Quantile Mixture Models: Theory and Applications",
+    "authors": "Luis Alvarez and Victor Orestes",
+    "cats": [
+      "econ.EM",
+      "econ.TH",
+      "math.ST",
+      "stat.TH"
+    ],
+    "abstract": "This paper introduces estimation and inference tools for mixtures of quantile functions that themselves are quantile functions, in short, quantile mixtures. We begin by showing that these objects naturally appear as the solution to a myriad of economic problems, ranging from financial economics to causal inference applications. We then introduce an estimator of mixture weights based on L-moments, a robust alternative to standard moments. In our context, the proposed estimator takes a particularly convenient computational form, being the solution of a quadratic program with convex constraints. We consider a statistical distribution theory for the proposed estimator that allows the number of mixed components to be large relative to sample size, and provide inference tools that explicitly account for biases due to ridge regularization and limited expressivity of the quantiles being mixed. We illustrate our proposed methods in three empirical applications, where we (i) conduct portfolio management while remaining robust to misspecification of the model adopted for asset return dependence; (ii) estimate and validate an ambiguity-averse consumption based asset pricing model; and (iii) assess the effects of a barrage rupture in Brumadinho, Brazil, on the distribution of wages of the affected municipality.",
+    "url": "https://arxiv.org/abs/2612.35512"
+  },
+  {
+    "id": "2612.31802",
+    "kind": "new",
+    "title": "Revealed history in Andean quipus and the design of memory",
+    "authors": "Victor H. Aguiar",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "A handwritten inventory of an Andean quipu lists 53 hanging cords. The modern catalogue lists 54. Can we still tell which cord each row describes? I introduce the Neo Quipu, a mathematical way to record what was observed, where it was observed and which conclusions depend on it. I show how to find the observations that must survive to preserve an answer, and what two records must tell each other to answer a new question. For the unequal inventories, I allow one omitted cord, any starting point, either direction and at most one disagreement in the number of attached branches. Four alignments fit. They agree on the identity of 50 cords. All four disagree with the inventory on the same row, yet deleting that row makes the reconstruction less precise. Two reliable identity checks, chosen in sequence, could distinguish the four alignments. Choosing the checks in advance requires three. I apply the method to six Santa Valley quipus and to the Puruchuco accounts. A matching example turns the question around: what should we ask today so we can still make a decision after someone leaves?",
+    "url": "https://arxiv.org/abs/2612.31802"
+  },
+  {
+    "id": "2612.32321",
+    "kind": "new",
+    "title": "Quantifying the Cost of Formalization: Evidence from a License Requirement on a Short-Term-Rental Platform",
+    "authors": "Kaede Hanazawa, Kan Kuno, Suguru Otani, Atsushi Yamagishi, Peter Coles, Leilei Shen",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "We study how formalization costs select suppliers. Japan's 2018 short-term-rental reform required suppliers to register under a lower-tier Minpaku status with no statutory application fee and a cap of 180 operating nights per year, obtain a more demanding but uncapped hotel license, or cease operating on the platform. We use a listing-level panel from Tokyo to estimate a model of demand, pricing, and legal-status choice. Pre-reform operating histories identify demand and marginal costs, and post-reform choices identify the private economic burden of formalization. In April 2019, 92.1 percent of the estimation cohort were no longer active on the platform. This measure of platform non-participation does not show whether the properties left accommodation supply. Mean annual profit-equivalent formalization costs are US\\$31,084 for Minpaku and US\\$42,154 for Hotel status, over six times the corresponding mean potential annual profits. In counterfactual simulations, access to Minpaku more than doubles formal participation relative to a hotel-license-only regime. Removing the Minpaku option lowers total surplus by 38.4 percent. With Minpaku still available, removing its night cap raises formalization from 8.7 to 9.9 percent, increases nights supplied by 58.9 percent, and raises total surplus by 31.6 percent. These surplus measures exclude housing, neighborhood, safety, and fiscal effects, and the paper does not assess whether the night cap's benefits justify its costs.",
+    "url": "https://arxiv.org/abs/2612.32321"
+  },
+  {
+    "id": "2612.32430",
+    "kind": "new",
+    "title": "Measuring Intelligence in Markets: The Human Baseline Paradox",
+    "authors": "Juan Aparicio, José L. Zofío",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC",
+      "stat.ME"
+    ],
+    "abstract": "How will we know when artificial general intelligence (AGI) has arrived? If artificial intelligence (AI) reaches human capabilities, its effects should be visible in firm organization, employment, and wages. In Organizing Intelligence, Imas, Koh, and Legg (2026) formalize this idea: humans and replicable AI agents differ in task competence and coordination and organize endogenously into firms. Comparison with human capabilities defines four regimes: minimal AGI, supercompetent AI, supercooperative AI, and artificial superintelligence (ASI). Transitions between regimes can transform firms abruptly. We study which observable indicators identify each regime. Our main result, the human baseline paradox, is that identification hinges on measuring human capabilities. Existing benchmarks assess AI performance, and official statistics track adoption, but neither establishes how deployed AI compares with the average person in a country. Market data can reveal AI capabilities while leaving the human baseline unidentified, so economies in different regimes can generate identical equilibria. In more than 60,000 simulated equilibria, three benchmarks suffice to identify the regime at 2% measurement error: AI performance relative to the best and average humans, and AI-team coordination relative to human teams. At 5% error, this set no longer identifies the supercooperative or ASI regimes. Market signals can replace some of these measurements, but human capabilities still have to be measured directly. We apply the framework to U.S. markets and other settings to assess what can be inferred about their current regimes.",
+    "url": "https://arxiv.org/abs/2612.32430"
+  },
+  {
+    "id": "2612.32882",
+    "kind": "new",
+    "title": "Model Misspecification and the Annuity Puzzle: Why Demand for Level Annuities Vanishes",
+    "authors": "Yosuke Hashidate, Takumi Yamaguchi",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Retirees rarely buy life annuities, even though their average survival expectations at retirement are close to those implied by life tables. We show that fear that the life table is misspecified, modeled by multiplier preferences, can explain low annuity demand without any bias in beliefs. Because being alive is valued above being dead, the worst case shifts probability toward early death. A household that fears misspecification therefore wants a consumption path that declines with age, which a level annuity bought at retirement cannot deliver. In a static comparison, the household prefers the fair lump sum to the annuity exactly when its fear exceeds a unique threshold. In a dynamic consumption-saving model, demand for the annuity converges to zero as the fear grows, even without a bequest motive; with fair prices and an interest rate that offsets impatience, demand is exactly zero only if wealth left at death has value. In a calibration with relative risk aversion near one, fear alone halves demand only if its worst case lies about ten years of life expectancy below the table, a larger shortfall than survey measures of pessimism. Alongside market loads, however, a moderate fear brings the money's worth at which demand halves into the observed range.",
+    "url": "https://arxiv.org/abs/2612.32882"
+  },
+  {
+    "id": "2612.33594",
+    "kind": "new",
+    "title": "The Spatial Dynamics of Affordability: An Economic Model of Housing, Commuting, and Residential Mobility",
+    "authors": "Shawn Berry",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "This study extends the income-based commuting distance model formulated by Berry (2022) by proposing an integrated spatial economic framework. This framework incorporates shelter costs, commuting expenditures, and income to analyze shifting affordability zones and their implications for residential mobility. Anchored in classical bid-rent theory and microeconomic comparative-static analysis, the model delineates geographical boundaries where shelter and commuting expenditures align with income-based affordability constraints. Utilizing census and migration data from Toronto and adjacent Ontario communities between 2016 and 2021, the empirical analysis uncovers statistically significant nonlinear relationships between shelter costs and distance, as well as heterogeneous changes in migration and automobile commuting. The results illustrate how increasing shelter and transportation costs can restrict or eliminate spatially viable residential options, particularly for lower-income households, although income growth can alleviate these constraints. This model contributes to urban and regional economics by offering a potentially transferable framework for partially explaining residential decentralization, evolving commuting patterns, and the spatial redistribution of housing demand.",
+    "url": "https://arxiv.org/abs/2612.33594"
+  },
+  {
+    "id": "2612.33717",
+    "kind": "new",
+    "title": "Automated Collection of Data on Occupational Regulation Using AI Agents",
+    "authors": "Vít Macháček, Karolína Hájková, Štěpán R\\rut",
+    "cats": [
+      "econ.GN",
+      "cs.CL",
+      "cs.CY",
+      "q-fin.EC"
+    ],
+    "abstract": "Context: Detailed and comparable data on entry regulation in the professions are almost non-existent, particularly in the EU, and collecting them manually takes years. Data: We present a dataset on entry regulation covering 53 professions in 48 jurisdictions, a total of 2,544 profession x country pairs. For each pair, it describes the regulatory regimes, qualification tracks, reserved activities and other entry requirements in a structured format, accompanied by a research report with references to the relevant legislation. Method: The data were collected by AI agents that independently searched the web in the language of the country concerned. The findings were then converted into a unified data model, which distinguishes the individual regulatory regimes within each pair, both licensed and unregulated, and describes for each of them the mechanism of regulation (type of authorization, mandatory chamber membership), the qualification tracks (education, practical experience, examination) and the reserved activities. Validation: Measured against a manually verified reference dataset (18 pairs, 300 evaluation questions), the tool answered 90% of the questions correctly and captured all expected regulatory regimes. The validation measures whether the output contains the key facts, not whether it adds redundant or false information to them. Applications: The dataset supports international comparisons of regulation, the identification of candidates for simplification, and research into the effects of individual regulatory instruments. It is available for download from the Zenodo repository, together with an interactive browser. Implications: AI agents are now capable of reliably collecting detailed data on occupational regulation from legislative sources. Using AI to measure regulation can therefore bring significant gains both for empirical research and for policy practice.",
+    "url": "https://arxiv.org/abs/2612.33717"
+  },
+  {
+    "id": "2612.34847",
+    "kind": "new",
+    "title": "Estimating the Economic Complexity of Services through the Organization of Work",
+    "authors": "Viktor Stojkoski, Petar Jolakoski, César A. Hidalgo",
+    "cats": [
+      "econ.GN",
+      "physics.soc-ph",
+      "q-fin.EC"
+    ],
+    "abstract": "Services account for nearly two thirds of world output, yet economic complexity measures used in international comparisons rely mainly on physical product exports, patents, research, and software. Here, we use a novel International Labour Organization dataset on the number of workers in each industry-occupation pair, which we call a job, to estimate a job-based index of economic complexity for nearly 60 countries covering goods and services. We show that ECI (jobs) explains variation in levels of income and inequality that other estimates of complexity leave unexplained. We also find that diversification in the job space is path dependent, with related industries being more strongly associated than related occupations with entries and exits. Together, these findings suggest that job-based measures can help extend economic complexity methods to the service sector.",
+    "url": "https://arxiv.org/abs/2612.34847"
+  },
+  {
+    "id": "2612.34878",
+    "kind": "new",
+    "title": "Accounting for the cesarean section surge in Uruguay (2002-2024): decomposition evidence from a national birth registry",
+    "authors": "José-Ignacio Antón, Zuleika Ferre and Patricia Triunfo",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "This study analyzes the determinants of the rising cesarean section rate in Uruguay over the period 2002-2024, during which this mode of delivery increased from 26.5% to 52.7% of all births, well above World Health Organization recommendations. We use administrative data from a national hospital birth registry and apply the decomposition techniques proposed by Kitagawa and Oaxaca-Blinder, which separate the role of changes in maternal composition from changes in clinical and organizational practice. The Kitagawa decomposition indicates that the marked rise in cesarean sections is driven largely by the growth of planned cesareans and labor inductions, together with the mechanical effect of prior cesarean deliveries on subsequent births. The Oaxaca-Blinder decomposition shows that more than half of the cumulative increase cannot be explained by observable maternal or pregnancy characteristics. Changes in maternal age, multiparity, and the share of mothers with a prior cesarean are the most important observable determinants of the historical increase, while rising educational attainment moderates the growth of cesarean deliveries. From a policy standpoint, we recommend targeting performance goals at the safe reduction of primary cesarean sections among nulliparous women with a single cephalic fetus at term, conducting clinical audits, and strengthening the model of care (midwifery-led support, continuous accompaniment during labor, and rational use of induction) backed by real-time information systems for timely monitoring.",
+    "url": "https://arxiv.org/abs/2612.34878"
+  },
+  {
+    "id": "2612.31648",
+    "kind": "new",
+    "title": "The Paradox of Cheap Compute: How AI and Human Effort Interact in Contests",
+    "authors": "David Gill, Thomas W. L. Norman",
+    "cats": [
+      "econ.TH",
+      "cs.CY",
+      "cs.GT"
+    ],
+    "abstract": "Does cheaper AI make contests for jobs, grants, procurement contracts, and innovation prizes cheaper to fight? To answer this, we study contestants who buy AI drafts, keep the best, and add human input that AI cannot supply, such as domain expertise or proprietary data. A race in drafts is a lottery, so spending on AI compute does not depend on its price. But when AI quality has a ceiling, as when proposals are scored on fixed criteria, more drafts bring contestants' best drafts closer together, making human input more decisive. Cheaper compute therefore raises total spending by increasing spending on human input: the paradox of cheap compute. Cheaper compute can also lower welfare and reinforce initial disparities between contestants. When AI quality has a long tail, as in open-ended discovery, these effects reverse. Competition thus makes AI and human effort complements with a ceiling and substitutes with a long tail.",
+    "url": "https://arxiv.org/abs/2612.31648"
+  },
+  {
+    "id": "2612.31716",
+    "kind": "new",
+    "title": "Rows and Columns: Gibbard's Theorems on Restricted Domains",
+    "authors": "Giorgio Farace",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "A strict preference profile can be written as a zero-one matrix with individuals as rows and pairwise comparisons as columns. We use this representation to prove a unified generalization of Gibbard's (1973; 1977) voting theorems and show how their conclusions can diverge under natural restrictions on preferences.",
+    "url": "https://arxiv.org/abs/2612.31716"
+  },
+  {
+    "id": "2612.31792",
+    "kind": "new",
+    "title": "Buyer-Optimal Search and Oligopoly Pricing",
+    "authors": "Joosung Lee, Wenhao Li",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "In online marketplaces, consumers search to discover products' prices and match values. A platform that knows consumers' match values can discipline oligopoly pricing by personalizing both the order in which consumers inspect products and the cost of inspecting the next product. By jointly designing the two, the platform can even eliminate market power entirely, driving prices to zero and delivering higher consumer surplus than under full-information Bertrand competition despite product differentiation. We characterize the consumer-optimal search design for any number of firms. An optimal design ranks products in descending order of match value, occasionally reversing the top two. When the second-best product comes first, the search cost equals the difference in match values, so that even the slightest price increase costs the firm the sale. In equilibrium, all consumers stop at their first inspection. In the limit as the number of firms grows, the optimal search design reduces prices by around 60% relative to the Bertrand benchmark.",
+    "url": "https://arxiv.org/abs/2612.31792"
+  },
+  {
+    "id": "2612.31801",
+    "kind": "new",
+    "title": "Optimal Insurance with Persistent Private Information: Welfare and Finite-Horizon Approximation",
+    "authors": "Ted Loch-Temzelides",
+    "cats": [
+      "econ.TH",
+      "math.OC"
+    ],
+    "abstract": "We characterize optimal insurance in a continuous-time Atkeson--Lucas economy with persistent private tastes using a recursive representation of reporting incentives. With unrestricted reporting and any finite irreducible Markov taste process, we construct bounded, globally incentive-compatible contracts of finite duration that respect the resource constraint at a.e. date and approximate infinite-horizon optimal welfare. Any feasible, incentive-compatible continuation can be started at the horizon of any finite-horizon optimum. As the horizon grows, every feasible, incentive-compatible extension recovers the same optimal truthful allocation, consumption, and continuation utility in discounted norms. This implies substantial flexibility over long-run consumption. Even with resource exhaustion at a.e. date, individual consumption can converge a.s. to any common level between zero and the unit endowment. We demonstrate that, holding other primitives fixed, optimal welfare weakly increases with the switching speed $s$. The gain over autarky is O(s) as s goes to 0. The loss relative to full information is O(1/s) as s goes to infinity, with a matching lower bound when the highest taste can change directly to every other. With binary tastes and only upward misreports, an implementation of the exact optimum exhibits asymptotic immiseration.",
+    "url": "https://arxiv.org/abs/2612.31801"
+  },
+  {
+    "id": "2612.31864",
+    "kind": "new",
+    "title": "Aumann Meets Spohn in the Tropics: Agreement and Speculation with Ranking Functions",
+    "authors": "Burkhard C. Schipper",
+    "cats": [
+      "econ.TH",
+      "cs.GT",
+      "cs.LO"
+    ],
+    "abstract": "Ranking functions (Spohn, 1988, 1990, 2012, Goldszmidt and Pearl, 1992a, b, 1996) are used in artificial intelligence and formal epistemology to model degrees of disbelief. We prove two agreement theorems for ranking functions. The first extends Aumann's (1976) ``No agreeing to disagree'' theorem: If agents with a common prior ranking function commonly know their posterior ranks of an event, then these ranks coincide. The second replaces common knowledge by common belief with firmness $f$, the analog of Monderer and Samet's (1989) common $p$-belief. Unlike in the probabilistic case, agreement is then exact rather than approximate. Replacing sums by minima and products by sums, as in tropical mathematics, we define the expectation of a random variable with respect to a ranking function and prove a no-speculative-betting theorem. In contrast to the probabilistic case, its converse fails. The absence of commonly known acceptable bets is equivalent to the much weaker condition that every common knowledge component contains a state that no agent disbelieves. We show that the absence of commonly known acceptable bets from every common endowment characterizes a common prior, using a characterization of common priors as potentials of the agents' rank differences. We also show that agents who publicly announce their posterior ranks learn to agree in finitely many rounds. Finally, unlike their probabilistic counterparts, the agreement theorem and the no-betting theorem under a common prior extend to non-partitional information structures without any requirement other than that agents do not know false events.",
+    "url": "https://arxiv.org/abs/2612.31864"
+  },
+  {
+    "id": "2612.31995",
+    "kind": "new",
+    "title": "AI Alignment: Incomplete Communication and Guardrail Design",
+    "authors": "Tan Gan, Yingkai Li",
+    "cats": [
+      "econ.TH",
+      "cs.AI",
+      "cs.GT",
+      "cs.LG"
+    ],
+    "abstract": "We model AI as an agent whose preferences can be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preferences perfectly. The user delegates a high-dimensional decision to an AI that observes the state but whose default preferences differ from hers. She can state her preferences on a limited number of dimensions, perfectly aligning the AI with her on those dimensions, and can impose guardrails on its actions. Without guardrails, no instruction hurts, the values of instructions are additive, and she should communicate the most misaligned dimensions. With ambiguity about the state distribution beyond its known mean and covariance, (i) a single linear guardrail or no guardrail is optimal; (ii) greater uncertainty on a dimension favors communicating it, whereas larger misalignment need not; (iii) communicating some dimensions can be worse than not communicating at all, but communicating where uncertainty remains greatest never backfires; (iv) instructions that are each worth giving are weak complements.",
+    "url": "https://arxiv.org/abs/2612.31995"
+  },
+  {
+    "id": "2612.32066",
+    "kind": "new",
+    "title": "Most Dangerous, Most Vulnerable: Network Position and Tariff Spillovers in Multimarket Oligopoly",
+    "authors": "Norma Olaizola",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Recent tariff escalations have shown that the effects of a tariff spread well beyond the countries directly involved. We study how network position determines the harm a country's tariffs cause abroad and its exposure to foreign tariffs, in a multimarket Cournot model where firms with convex costs reallocate sales across markets after a tariff. From a country-level welfare spillover matrix we derive two measures: dangerousness, the net harm that a country's marginal tariff imposes on the rest of the world, and vulnerability, the net loss that a country suffers from foreign tariffs. Both separate direct trade exposure from the effects of sales reallocation. Countries with equal import and export volumes can differ in both measures. Network position can even reverse the expected effects of a tariff: when costs are convex enough, the importing hub of a market-centred star with enough countries benefits the exporting countries it taxes, as their firms redirect sales home, and in both the market- and the firm-centred star a marginal tariff can raise world welfare. In 1,800 randomly generated networks, the largest importer is the most dangerous country in at most 37\\% of cases, whereas the largest exporter is the most vulnerable in 47--75\\%. In the configurations studied, the main rankings largely persist at Nash equilibria verified against all unilateral tariff deviations. Because the matrix depends only on which firms sell in which markets and on one cost parameter, it is a simple tool for assessing exposure, retaliation and trade agreements beyond bilateral trade volumes.",
+    "url": "https://arxiv.org/abs/2612.32066"
+  },
+  {
+    "id": "2612.32126",
+    "kind": "new",
+    "title": "Imperfect Competition in Markets with Adverse Selection",
+    "authors": "Daniel Gottlieb and Christopher Sandmann",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We study imperfect competition in markets with adverse selection, such as insurance. We show that a symmetric pure-strategy Nash equilibrium exists if firms are sufficiently differentiated, characterize the equilibrium, and contrast it with monopoly. Competition amplifies distortions at the top, as firms engage in ``lemon dropping,'' but reduces distortions at the bottom. Imperfectly competitive firms sell comprehensive coverage at a loss, cross-subsidized by contracts with intermediate coverage. Using data from California's health insurance exchange, we estimate profits across coverage tiers and find that persistent losses on the most comprehensive plans are offset by positive profits on less comprehensive plans, as predicted by our model. We also show that public coverage can crowd out private insurance by more than one for one, reducing total coverage for some buyers, and pass-through rates may exceed one.",
+    "url": "https://arxiv.org/abs/2612.32126"
+  },
+  {
+    "id": "2612.32420",
+    "kind": "new",
+    "title": "Bargaining with Costly Information Acquisition",
+    "authors": "Zihao Li and Zikai Xu",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "A buyer makes offers to a seller who privately knows the quality of his asset. She can learn about quality from the seller's responses to her offers and from costly information acquisition, which produces conclusive evidence. We construct equilibria in which these two ways of learning are first substitutes and then complements. The initial offer screens the seller before any information acquisition. If he rejects it, the buyer acquires information while she gradually raises her offer, and his continued rejection makes her more optimistic although the absence of evidence is unfavorable. Bargaining then reaches a deadlock, in which her offer is fixed and screening continues, but the absence of evidence keeps her belief constant. In these equilibria, bargaining can give the buyer strictly more than she would earn by acquiring information and buying at a fixed price. This gain can explain why buyers bargain while they conduct due diligence.",
+    "url": "https://arxiv.org/abs/2612.32420"
+  },
+  {
+    "id": "2612.32533",
+    "kind": "new",
+    "title": "Who Should Deliver? Delivery Governance and Blockchain Adoption in a Restaurant-Platform Supply Chain",
+    "authors": "Enhui Ding, Ran Gu, Shigui Ma",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Online food-delivery platforms allocate delivery authority, commissions, technology costs, and investment returns between restaurants and platforms. Reusable packaging illustrates this allocation problem because delivery governance determines who controls last-mile pricing, captures the quality and demand gains from green traceability, and has incentives to invest in blockchain. We develop a continuous-time Stackelberg game in which the restaurant invests in dish quality, the platform invests in delivery-service reputation and decides whether to adopt blockchain, and the delivery provider sets the delivery fee. Whether profit sharing stimulates complementary effort depends on the recipient's effectiveness in building quality or reputation. Platform-provided delivery entails lower initial platform profit but faster subsequent growth, while restaurant-provided delivery yields higher restaurant profit. Blockchain supports meal-box recovery and preserves delivery-service reputation. It increases platform reputation effort in both modes and restaurant quality effort only under restaurant-provided delivery. Higher commissions strengthen the platform's blockchain adoption incentive under platform delivery, whereas high environmental penalties favor restaurant delivery. Effective regulation should combine fines with subsidies or tax credits for blockchain operation and maintenance. Centralization increases blockchain value and coordinates pricing and effort decisions. Cooperation is especially valuable when blockchain costs lie just above decentralized adoption thresholds, as coordination enables adoption.",
+    "url": "https://arxiv.org/abs/2612.32533"
+  },
+  {
+    "id": "2612.32575",
+    "kind": "new",
+    "title": "How Does Corporate Culture Create Value? Conformity and the Coordination of Dispersed Information",
+    "authors": "Shunsuke Matsuno",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Some organizations are characterized by a conformity culture, where followers are expected to conform to their leaders' behavior. In contrast, other organizations exhibit an anticonformity culture. What drives the variation in conformity culture across organizations? This paper develops a model of leadership and conformity/anticonformity culture in organizations with dispersed information. The optimal culture trades off coordination gains against informational losses. With strategic complementarity, conformity is optimal; the degree of optimal conformity is higher when the leader has better information than the followers. The opposite holds with strategic substitutability, where anticonformity is optimal. The optimal culture achieves constrained efficiency by coordinating agents with dispersed knowledge, akin to how prices coordinate agents in decentralized markets. The paper further provides a microfoundation of the conformity culture by showing that it can be implemented through repeated interactions, and derives a robust culture that maximizes the organization's performance under uncertain environments. This paper offers an informational perspective on the origins of cultural variation across organizations.",
+    "url": "https://arxiv.org/abs/2612.32575"
+  },
+  {
+    "id": "2612.32731",
+    "kind": "new",
+    "title": "A Note on Robust Full-Surplus Extraction with Non-Expected-Utility Buyers",
+    "authors": "Mengxi Zhang, Mu Zhang",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We characterize robust full-surplus extraction from a non-expected-utility buyer using full-insurance mechanisms. The key property is first-order risk aversion near the outside option. Our result is robust to unknown risk and information preferences and extends to environments with context-dependent risk preferences. We also illustrate the possibility of full-surplus extraction under narrow bracketing.",
+    "url": "https://arxiv.org/abs/2612.32731"
+  },
+  {
+    "id": "2612.32975",
+    "kind": "new",
+    "title": "Utility Functions, Competitive Equilibrium, and Indivisibility",
+    "authors": "Xu Lang, Zaifu Yang",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "This paper introduces utility functions for studying economies with indivisible commodities, based on unimodular exchange systems. Such a system $\\Omega$ is a finite set of primitive integer vectors in the discrete commodity space. A function is called $\\Omega$-discrete concave if it satisfies a discrete analogue of the law of diminishing marginal utility through elements in $\\Omega$. We establish equivalence between $\\Omega$-discrete concavity, universal gross substitutes, universal single improvement, and unimodular demand types. We prove the existence of equilibrium (also with integer equilibrium prices) for every feasible integer supply and a necessity theorem for universal equilibrium existence. These functions substantially extend existing utility classes, yield rich new specifications, and have implications for welfare analysis and market design. Several applications of practical interest are provided.",
+    "url": "https://arxiv.org/abs/2612.32975"
+  },
+  {
+    "id": "2612.33092",
+    "kind": "new",
+    "title": "The Dividing-the-Pie Order",
+    "authors": "Mark Whitmeyer, Zibo Zhao",
+    "cats": [
+      "econ.TH",
+      "econ.EM"
+    ],
+    "abstract": "We introduce a new stochastic order, which characterizes universal improvements in problems in which a principal distributes rewards from a common pool. For moral hazard in teams, the order ranks monitoring structures; for allocation or procurement with verification, exogenous information structures about agents' types; and for production with a common resource, vectors of (expected) returns. This ``dividing-the-pie'' order is strictly weaker than the lower orthant order and the increasing convex order, and, for fixed equal marginals, is strictly weaker than the reversed supermodular or concordance orders.",
+    "url": "https://arxiv.org/abs/2612.33092"
+  },
+  {
+    "id": "2612.33152",
+    "kind": "new",
+    "title": "Each complete lattice is a lattice of stable systems",
+    "authors": "Vladimir Danilov",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "In the short note, we show that any complete lattice can be represented by the lattice of stable sets in the stability problem with a bipartite contract graph and Plott choice functions for participants.",
+    "url": "https://arxiv.org/abs/2612.33152"
+  },
+  {
+    "id": "2612.33234",
+    "kind": "new",
+    "title": "The price of solidarity in transferable-utility games",
+    "authors": "Christopher Blier-Wong, Jean-Gabriel Lauzier, Andreas Tsanakas",
+    "cats": [
+      "econ.TH",
+      "math.OC",
+      "q-fin.RM"
+    ],
+    "abstract": "When people or firms create value together, a set of rules often prescribes how they share the benefits and the costs. These rules are typically simple, transparent, and based on fairness considerations; examples include uniform/proportional pricing and discrimination-free pricing in insurance. However, a given set of rules might generate welfare allocations that are coalitionally unstable: a group of members may receive less than it could obtain by leaving and cooperating on its own, in which case the arrangement shrinks or dissolves. This paper analyzes the most efficient way to make a given allocation coalitionally stable. We consider three approaches: subsidies, relaxing the prescribed division of benefits and costs, or a mixed approach. To do so, we introduce the novel notion of the implementation frontier, which gives the smallest deviation from the prescribed division that keeps every group in the arrangement for a given level of subsidy. We prove that committing a subsidy to the whole arrangement never costs more than topping up individual members after they agree on a division, and that it can cost less. Motivated by insurance, we apply the framework to risk-sharing pools where the regulator prescribes fair premiums. For a pool of employers, we compare the implementation frontiers of actuarially fair, unawareness and discrimination-free pricing rules and determine the subsidy needed to prevent the pool from breaking up. Using this framework, regulators and sponsors can assess whether a fair pricing rule keeps the pool viable for the protected group and how much external subsidy is needed to retain all members.",
+    "url": "https://arxiv.org/abs/2612.33234"
+  },
+  {
+    "id": "2612.33489",
+    "kind": "new",
+    "title": "Managing Skills and Signals: Firm Training with Career-Concerned Workers",
+    "authors": "Alvaro J. Name-Correa and Huseyin Yildirim",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We study how firms allocate training between core skills, which are shared across workers, and idiosyncratic skills, which differentiate them. Trained workers compete for a promotion that yields an immediate raise and signals skill to outside employers, creating career concerns. Core training raises average skill and levels the contest, but makes promotion less informative about relative skill, dampening career incentives. This skill--incentive tradeoff offers new rationales for voluntary certification, firm-sponsored general training, and up-or-out contracts. Monopsonistic firms certify their training mix to amplify career concerns, sometimes excessively. When effort responds sufficiently to incentives, they make idiosyncratic skills general; otherwise, they keep them firm-specific and dismiss nonpromoted workers. In both cases, core skills remain firm-specific. Firms competing for workers promise larger raises and more core training, certify efficiently, and make core skills general. Asymmetric performance information shifts training toward idiosyncratic skills.",
+    "url": "https://arxiv.org/abs/2612.33489"
+  },
+  {
+    "id": "2612.33492",
+    "kind": "new",
+    "title": "Comment on \"Bayesian Learning in Social Networks\": Social Learning with Bounded Beliefs",
+    "authors": "Xiaoyu Chen",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Theorems 3(c) and 4 of Acemoglu et al. (2011) concern whether asymptotic learning is possible with bounded private beliefs. Both are incorrect as stated, and we provide counterexamples. For Theorem 3(c), we construct a deterministic network in which asymptotic learning occurs although private beliefs are bounded and each agent observes a bounded number of predecessors. For Theorem 4, we construct a stochastic network in which asymptotic learning fails although infinitely many agents act on their own signals and the probability of observing the entire history tends to one. Alternative conditions are provided for both results.",
+    "url": "https://arxiv.org/abs/2612.33492"
+  },
+  {
+    "id": "2612.33597",
+    "kind": "new",
+    "title": "A Lexicographic Characterization of Admissibility",
+    "authors": "Ashwin Kambhampati",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Let $X$ be a nonempty convex set of decisions, $\\Theta$ be a nonempty finite set of states, and $u:X \\times \\Theta \\rightarrow \\mathbb{R}$ be a payoff function that is affine in its first argument. An admissible decision need not be a best-response to any single full support belief. This note shows, however, that a decision is admissible if and only if it maximizes lexicographic expected utility with respect to a full support lexicographic probability system with at most $|\\Theta|$ beliefs.",
+    "url": "https://arxiv.org/abs/2612.33597"
+  },
+  {
+    "id": "2612.34005",
+    "kind": "new",
+    "title": "Market Unraveling and the Cost of Prevention",
+    "authors": "M. Bumin Yenmez",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Can an efficient, truthful clearinghouse prevent unraveling without an outside subsidy? We answer this question for a two-sided market in which a firm and a worker can sign outside the clearinghouse before learning their types, once each knows its own type, or once they know each other's types. We characterize the networks of feasible partnerships on which the clearinghouse never needs an outside subsidy. If partners sign before learning their types, these are the networks whose components are stars. Otherwise, whether or not partners know each other's types, the answer is the same: no two partnerships may share an agent.",
+    "url": "https://arxiv.org/abs/2612.34005"
+  },
+  {
+    "id": "2612.34306",
+    "kind": "new",
+    "title": "When More Advice Is Worse",
+    "authors": "Ronen Gradwohl",
+    "cats": [
+      "econ.TH",
+      "cs.AI",
+      "cs.GT"
+    ],
+    "abstract": "Can a user protect herself against a potentially misaligned AI by consulting a second one? We study the payoff a decision maker can guarantee when misaligned advisers can pool their evidence. A second opinion can destroy the entire value of the first even when each adviser is more likely aligned than not: the information that makes a second truthful adviser useful lets two misaligned advisers make their reports jointly uninformative. Isolating advisers prevents this loss. More generally, adding advisers never hurts if the original advisers' access to evidence is unchanged. We also characterize the value of advice in large panels with correlated signals. Under pooling, the decision maker may be better off if all advisers run the same test than if each runs an independent one. Finally, sequential consultation preserves the value of earlier opinions, but unlimited sequential consultation may be worth less than a handful of isolated advisers.",
+    "url": "https://arxiv.org/abs/2612.34306"
+  },
+  {
+    "id": "2612.34781",
+    "kind": "new",
+    "title": "The Optimality of the Straight-Jacket Auction",
+    "authors": "Joseph Basford and Daniele Condorelli",
+    "cats": [
+      "econ.TH",
+      "cs.GT"
+    ],
+    "abstract": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval. We prove the conjecture of Giannakopoulos and Koutsoupias (2018) that the Straight-Jacket Auction maximises expected revenue for any finite number of goods, even when the seller can offer lotteries. The buyer chooses which goods to purchase and pays a posted price that depends only on how many she takes. Effective marginal prices decrease strictly while positive and are zero thereafter. We show that the optimal mechanism is unique almost everywhere. Consequently, the seller incurs no first-order revenue loss from retaining the original prices under small perturbations of the joint density of values. Our proof is entirely analytic.",
+    "url": "https://arxiv.org/abs/2612.34781"
+  },
+  {
+    "id": "2612.31992",
+    "kind": "cross",
+    "title": "Sequential Learning for Adaptive Network Formation with Unobserved Heterogeneity",
+    "authors": "Yan Xu, Bo Zhou",
+    "cats": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM",
+      "math.OC"
+    ],
+    "abstract": "Firms and platforms repeatedly decide who interacts with whom to improve collaboration, learning, and social outcomes. Often, they observe interaction outcomes but not individual characteristics or how these combine. Outcomes are observed only for chosen interactions, creating an exploration-exploitation trade-off. To meet these challenges, we develop Sequential Bayesian Assignment (SBA), a batched structured-bandit algorithm that jointly learns individual heterogeneity and the production relationship to guide network formation. It combines approximate Bayesian updating with a network production model: a parametric constant-elasticity-of-substitution model or a flexible weighted stochastic block model with latent types. SBA incorporates reference-batch updating to stabilize estimation as assignments concentrate, and Bayesian model averaging to accommodate an unknown number of types. Because assignments depend on earlier outcomes, standard asymptotic arguments need not apply. Under regularity conditions, we derive a sequential Gaussian representation of learning. It shows that SBA can learn the production relationship one batch at a time with no asymptotic loss of information. We evaluate SBA in Monte Carlo simulations and in LLM-agent environments, where outcomes arise from dialogue and the data-generating process is unknown. In both settings, SBA substantially reduces regret within a few batches and outperforms explore-then-commit policies, an unstructured bandit, and heuristic rules.",
+    "url": "https://arxiv.org/abs/2612.31992"
+  },
+  {
+    "id": "2612.33918",
+    "kind": "cross",
+    "title": "Optimal Variance Swaps",
+    "authors": "Emanuele Luzzi, Paul Schneider, Rohan Sen",
+    "cats": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM",
+      "q-fin.PR"
+    ],
+    "abstract": "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio. A single convex contract function sets both the weights of the replicating option strip and the delta hedge in the forward, so that the data determine where variance exposure accrues. The investment problem is a projection of the unit payoff onto the closed convex cone of attainable swap payoffs. We estimate the contract function in a reproducing kernel Hilbert space and derive finite-sample bounds under temporal dependence. The estimated payoff and its Sharpe ratio are consistent, even if no contract function attains the optimum and convexity is imposed on a finite grid. In S&P 500 index options from 1997 to 2023, the gains accrue to the buyer of variance, and the monthly long contract earns an annualized out-of-sample Sharpe ratio of 0.81, against -0.41 for the VIX contract.",
+    "url": "https://arxiv.org/abs/2612.33918"
+  },
+  {
+    "id": "2612.33966",
+    "kind": "cross",
+    "title": "Simultaneous inference for high-dimensional factor models",
+    "authors": "Yuqi Zhang, Matteo Barigozzi, Haeran Cho",
+    "cats": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "abstract": "We study simultaneous inference for loadings, factors and common components of approximate factor models for high-dimensional time series. We focus on principal component estimators in a setting where both the sample size $n$ and the cross-sectional dimension $p$ increase jointly, while the number of factors remains fixed. We first derive finite-sample error bounds for the estimators of loadings and factors, with which we establish non-asymptotic Gaussian approximation results for the maximum estimation errors of all three targets while permitting both temporal and cross-sectional dependence. These approximations lay the foundation for constructing confidence intervals with simultaneous coverage over the entire loading matrix, factor sequence, or the common components across all cross-sections and time stamps. To this end, we propose calibration methods utilising multiplier bootstrap and regularised estimation of the large covariance matrix of the limiting Gaussian distribution. We demonstrate their good performance on simulated datasets as well as in an application to monthly state-level employment growth rates in the United States.",
+    "url": "https://arxiv.org/abs/2612.33966"
+  },
+  {
+    "id": "2612.31417",
+    "kind": "cross",
+    "title": "Optimal Program Design in Elite Figure Skating",
+    "authors": "Gleb Vasiliev",
+    "cats": [
+      "math.OC",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Choosing the technical content of a figure skating program requires making decisions about both elements and their order. I propose a framework that combines predictions from historical competition protocols with mixed-integer linear programming. For each skater and event, candidate elements are drawn from the preceding two years, and the main model selects a complete program satisfying the encoded International Skating Union composition rules. The analysis covers 13,876 complete programs from 2018 to 2024. In a holdout of 2,500 programs allowing changes in content and order, optimized layouts score 8.25 points higher on average when both layouts are evaluated with the main model. Positive estimated differences remain under a difficulty limit based on the skater's highest recent total base value, and element selection is stable under the tested changes in predicted scores. A dynamic extension allows for carryover after severe execution errors and accumulated load under supplied element load profiles. Calibration supports a small association between earlier errors and later execution, while the additional load penalty is zero in all eight examined profiles. This framework provides program alternatives for assessment by coaches and choreographers.",
+    "url": "https://arxiv.org/abs/2612.31417"
+  },
+  {
+    "id": "2612.32070",
+    "kind": "cross",
+    "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
+    "authors": "James Caton (Visual Knowledge), John Schuler (George Mason University), Kevin Vallier (University of Toledo)",
+    "cats": [
+      "cs.MA",
+      "cs.AI",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Economists know little about how AI agents form prices. Yet developers are releasing millions of agents to engage in various forms of exchange across the web. To study these new agentic markets, we need some basis for modeling their behavior. We propose a harness that lets us compare AI agents' behavior with that of zero-intelligence traders under the same conditions. We start from them because they make clear that institutional rules determine much of market behavior. One of our core questions is whether rules similarly determine AI agent behavior. Most of the rationality in zero-intelligence traders' markets derives from the no-loss rule operating in the context of stable institutions (e.g., secure property rights) (Gode and Sunder 1993). We thus conduct an experiment with our harness: 2,983 runs with five agents, four built on large language models and one, Jev, on a decision model. Without the no-loss rule, these agentic markets have variable efficiency, ranging from about 8% to 92%. The rules narrow the range. On average across periods in a symmetric market, all five agents come within about six points of the efficiency of the zero-intelligence traders. Three are still materially less efficient. Even so, the five do not trade in the same fashion. Take, for instance, a lopsided market, one defined by steep demand but flat supply. In that case, zero-intelligence traders miss the competitive price by about twelve units, but two of the five agents miss it by less than five. By contrast, in a steep market, many traders barely miss profitable trades, while four of the five agents fall short of the benchmark by three to ten points. Our aim here is not to have the final word on agentic price formation. Rather, we provide a proof of concept for a new way to study how agentic markets operate.",
+    "url": "https://arxiv.org/abs/2612.32070"
+  },
+  {
+    "id": "2612.32519",
+    "kind": "cross",
+    "title": "Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks",
+    "authors": "Daniela Agostina Gonzalez, Rodrigo García Arancibia, Ricardo Luis Descalzi",
+    "cats": [
+      "stat.AP",
+      "cs.LG",
+      "econ.GN",
+      "q-fin.EC",
+      "stat.OT"
+    ],
+    "abstract": "Inflation remains one of the main macroeconomic problems in many emerging economies. Argentina is a paradigmatic case, with persistently high inflation over the past two decades and an unresolved debate on its causes. Two views dominate this debate: one regards inflation as an essentially monetary phenomenon, while the other places its origin in fiscal deficits and their monetary financing. This paper proposes a new framework to contrast competing theories of inflation using Bayesian networks. Each theory is represented as a directed acyclic graph that encodes the relationships it postulates and is confronted with the structure learned from the data, without imposing a functional form or a causal ordering a priori. To adapt this framework to macroeconomic time series, we develop extensions for inference under serial dependence and for lagged variables, and introduce a directional arc strength measure that assesses how stable the orientation of each link is. We apply the framework to monthly data over 2003-2024. The data support the fiscal monetization channel and a role for real money balances through inflation expectations, whereas the direct money-inflation link is directionally fragile and external channels act as consequences rather than drivers of inflation. Once lags are included, inertia emerges as the most robust feature of price dynamics. These results suggest that ending the monetary financing of deficits is necessary but not sufficient for disinflation, which also requires anchoring expectations and breaking inflation inertia.",
+    "url": "https://arxiv.org/abs/2612.32519"
+  },
+  {
+    "id": "2612.32948",
+    "kind": "cross",
+    "title": "Multiplayer Lotteries Without Advanced Cryptography",
+    "authors": "Jonas Lindstr\\om, Kostas Kryptos Chalkias, Lam-Anh Phan",
+    "cats": [
+      "cs.CR",
+      "cs.DC",
+      "cs.GT",
+      "cs.LO",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominance: for every coalition and threshold, its probability of collecting at least that amount is no greater than in the ideal lottery. We show that natural multi-winner designs (single tournaments or networks with several survivors, and parallel tournaments) violate this property. Sequential rounds, in which a win removes one ticket rather than the whole player, satisfy it when tickets are fixed before round one. With joins, top-ups, exits, or trades, we obtain fairness in expectation only. A composition theorem shows that a duel fair up to error e yields an n-player lottery fair up to about (n-1)e per prize, under adaptive pairing, late joins, top-ups, and early exits, with stake shares measured against a total-stake cap. We instantiate it with a hash-only duel whose commitments bind each secret to its lottery, duel, and role. We prove fairness in the random-oracle and quantum random-oracle models, assuming bounded transaction-inclusion delay. For an ideal oracle, 512-bit secrets and commitments, and up to 2^64 queries, e < 2^-186. A reverse hash chain lets each player commit once. The composition theorem (apart from its local-to-global lemma), multi-winner analysis, and classical random-oracle proofs are machine-checked in Lean 4, with stated exceptions. Quantum proofs are by hand; extraction and one-way-to-hiding lemmas are formalization hypotheses. We implement and test the smart contract on the Sui blockchain and report its execution costs.",
+    "url": "https://arxiv.org/abs/2612.32948"
+  },
+  {
+    "id": "2612.32963",
+    "kind": "cross",
+    "title": "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams",
+    "authors": "Bruce (Siyuan) Jin, Lynn Wu, Wei Thoo Yue, Kar Yan Tam, Eros Ye",
+    "cats": [
+      "cs.HC",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Generative AI can answer developers questions while senior colleagues are offline, potentially improving productivity for both teams and individuals. Using company records covering 7,074 teams at a global technology firm from January 2024 through May 2025, we study whether an AI coding assistant is especially valuable to teams whose members work across time zones. In such teams, junior developers may otherwise wait for senior expertise. At the team level, adoption increases software releases by 7% and code submissions and review requests by 92%. These gains grow with the time-zone gap among team members, particularly between junior and senior members, but are unrelated to physical distance or gaps among junior members. At the individual level, in months when junior developers use AI, those with wider time-zone gaps to senior colleagues shift from review requests toward code submissions. Senior developers also make more submissions, including those who never use the assistant. Together, these findings suggest that AI improves team productivity by reducing delays in junior developers access to expertise while also improving individual productivity by enabling juniors to work more independently and allowing seniors to focus on their own work. More broadly, when organizational expertise is documented and accessible to AI, firms may coordinate more effectively across wider time-zone gaps and gain greater flexibility in where they locate junior talent relative to senior colleagues. The larger gains in teams with wider time-zone gaps suggest that AI and distributed staffing may complement each other.",
+    "url": "https://arxiv.org/abs/2612.32963"
+  },
+  {
+    "id": "2612.33081",
+    "kind": "cross",
+    "title": "Information compartmentalization and decision-process modeling in a multi-agent organizational simulation",
+    "authors": "Mehdi Bozzo-Rey, Samprit Ghosh, Tymofii Kargin, Prangya Parida, Reza Sadoughian, and Mei Xiao",
+    "cats": [
+      "cs.MA",
+      "econ.GN",
+      "math.OC",
+      "q-fin.EC"
+    ],
+    "abstract": "We simulate a team deciding which business opportunities to pursue. With full information the five roles use either uniform weights (A) or role-specific weights (B). In C, specialists receive noisy estimates of hidden attributes and may request information. Our correction lowers mean gross margin at positive competition levels and reverses its slope. With capped linear scoring at the default cutoff, A earns the most net revenue and pursues more deals. Who may request information at a tie can reverse the B and C ranking. After initial mismatches a source-informed simulator reproduces nine original and composite means at the available precision. Its factorial analysis shows that the margin change alone lowers revenue while both composite revisions raise it. In one revision no pairwise difference meets the adjusted threshold. In the other the largest detected gap is about 0.11% of mean revenue. With twenty attributes, C has the highest mean discounted net profit under both margin laws. Under decreasing margins, the 95% confidence interval for C's mean profit includes zero. Several rules change together. These results do not establish a general advantage for restricting access.",
+    "url": "https://arxiv.org/abs/2612.33081"
+  },
+  {
+    "id": "2612.33965",
+    "kind": "cross",
+    "title": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
+    "authors": "Zihan Chen, Zhaoqi Cheng, Kaige Gao",
+    "cats": [
+      "cs.HC",
+      "cs.IR",
+      "cs.SI",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Online platforms collapse user evaluations into a single average rating that guides consumer choices, algorithmic rankings, and creator rewards. Yet many rated digital products, such as game levels, online courses, and AI-assisted tasks, require skill and can end in failure. For such products, an average rating confounds how favorably successful users evaluate a product with how many succeed. Drawing on self-selection and expectation-disconfirmation theories, this study investigates how consumption outcomes shape individual evaluations and aggregate rating decision support, using Super Mario Maker 2 server records (290.3 million plays and 27.5 million comments). Players who complete a level endorse it far more often than players who fail, and this outcome gap widens with difficulty, reaching 52.3% versus 5.8% in the hardest decile. Within the same player and level, praise in comments rises from 28.1% to 45.2% when the status flag switches from unbeaten to beaten and falls from 47.4% to 32.9% when a past finisher later comments under an unbeaten flag: expressed evaluations shift with the immediate outcome, alongside selection on persistence. Because few users complete hard levels, pooled ratings rank the hardest decile lowest (38th percentile), whereas a common completion share ranks it highest (78th percentile). Conditioning outcome-separated like rates on a held-out user's estimated completion probability removes this outcome-composition bias, nearly halves group-level calibration error, and improves personalized top-N recommendation lists, while within-outcome taste heterogeneity remains. These findings establish boundary conditions for when rating and recommender decision-support systems should display pooled, outcome-separated, or personalized scores.",
+    "url": "https://arxiv.org/abs/2612.33965"
+  },
+  {
+    "id": "2307.11846",
+    "kind": "cross",
+    "title": "Social and individual learning in the Minority Game",
+    "authors": "Bryce Morsky and Fuwei Zhuang and Zuojun Zhou",
+    "cats": [
+      "physics.soc-ph",
+      "econ.TH",
+      "q-bio.PE",
+      "q-fin.ST"
+    ],
+    "abstract": "We study the roles of social and individual learning on outcomes of the Minority Game model of a financial market. Social learning occurs via agents adopting the strategies of their neighbours within a social network, while individual learning results in agents changing their strategies without input from other agents. In particular, we show how social learning can undermine efficiency of the market due to negative frequency dependent selection and loss of strategy diversity. The latter of which can lock the population into a maximally inefficient state. We show how individual learning can rescue a population engaged in social learning from such inefficiencies.",
+    "url": "https://arxiv.org/abs/2307.11846"
+  },
+  {
+    "id": "2612.33747",
+    "kind": "cross",
+    "title": "Too Clean to Switch: An Econophysics Approach to Carbon Leakage",
+    "authors": "Bastian Castorene and Matías Cáceres Habit",
+    "cats": [
+      "cond-mat.stat-mech",
+      "econ.TH"
+    ],
+    "abstract": "A carbon charge on domestic electricity can cut emissions at home through fuel switching or displace them abroad through additional imports. We model both responses as reallocations of supply shares whose cost is measured by relative entropy. The result is a fluctuation-response relation: the fuel-switching response is proportional to the variance of emission rates among sources operating in the same interval, and the charge reduces joint domestic and foreign emissions only if the ratio of domestic to trade response scales exceeds a critical value. Both responses derive from a nested free energy whose susceptibility matrix obeys a Maxwell relation, so that leakage is the sign of an off-diagonal susceptibility. Consequently, only the differential part of carbon prices can cause leakage, and a border adjustment removes it only if it charges marginal rather than average emissions. Pooling intervals inflates the variance, whereas pooling technologies suppresses it, and fixing individual interconnectors yields sharp bounds on the critical ratio. We apply the framework to Britain's Carbon Price Support using 140,256 half hours from 2012 to 2019. For April 2015 through December 2019, with both import routes free, the critical ratio is 0.585 when all gas is treated as combined cycle and 1.389 when it is treated as open cycle. The framework thus connects observable fluctuations within each interval to the sign of carbon leakage and makes explicit which assumptions about technological flexibility and interconnection determine it.",
+    "url": "https://arxiv.org/abs/2612.33747"
+  },
+  {
+    "id": "2612.34161",
+    "kind": "cross",
+    "title": "The Exact Welfare Guarantee of Buyer-Offering with a Reserve in Bilateral Trade",
+    "authors": "Saurav Bellam, Kensei Nara",
+    "cats": [
+      "cs.GT",
+      "econ.TH"
+    ],
+    "abstract": "In bilateral trade, the best fixed price guarantees about $0.738$ of the optimal social welfare. Dobzinski and Shaulker (2026) showed that a simple mechanism does better: the buyer makes a take-it-or-leave-it offer, but may not offer less than a reserve price chosen by the designer. We determine its guarantee exactly. For every pair of independent distributions of the seller's cost and the buyer's value, some reserve obtains at least a $\\rho^\\ast=0.80150\\ldots$ fraction of the optimal welfare, and no larger constant has this property. The constant has a closed form in terms of the exponential integral; the best previous lower bound was $0.784$. In the worst case the seller's costs follow an equal-revenue law, so that a high buyer type offers exactly the reserve, whatever it is, and lower buyer types are distributed so that every reserve loses the same welfare. To prove that nothing is worse, we show that every seller has a best randomized reserve, which uses the seller's distribution alone and is the fixed point of a contraction; that a worst pair of distributions exists, with a single buyer value above all costs; and that a worst seller makes this buyer offer the reserve. The last step is computer-assisted: three finite families of inequalities are certified in exact integer arithmetic. A reserve is also the best restriction of the buyer's offers: no set of allowed prices guarantees more than $\\rho^\\ast$. By a characterization of Dobzinski and Shaulker, $\\rho^\\ast$ is therefore the best welfare guarantee among deterministic, Bayesian incentive compatible, ex post individually rational, budget-balanced mechanisms in which the seller has a dominant strategy. Against sellers with at most three costs the guarantee is $0.8496\\ldots$, the value of the three-point version of the worst instance; this equality is formalized in Lean 4. With four costs that version is no longer worst.",
+    "url": "https://arxiv.org/abs/2612.34161"
+  },
+  {
+    "id": "2612.34464",
+    "kind": "cross",
+    "title": "Optimal Dynamic Pricing under Price Bounds and Market Penetration Constraints: A Bass Diffusion Approach",
+    "authors": "Achraf Bouhmady, Nadia Raissi, Mustapha Serhani",
+    "cats": [
+      "math.OC",
+      "econ.TH"
+    ],
+    "abstract": "We study how a monopolist should price a new durable product over its life cycle when the price must stay inside a band [P_min, P_max], set by a regulator or by market convention, and cumulative sales must reach a minimum market penetration x(T) >= eta N. Demand follows the Bass diffusion model with an exponential price response. We derive the closed-form diffusion path at a constant price and an explicit feasibility threshold for the target, prove that an optimal price path exists, and characterize it through the Pontryagin maximum principle. Because the Hamiltonian is constant along extremals, the necessary conditions are also sufficient, and the optimal price takes a feedback form in which it depends on cumulative sales only through the Bass adoption rate. Our main structural result follows: the optimal price is nondecreasing until cumulative sales reach the Bass inflection level and nonincreasing afterwards. Every optimal policy is therefore a sub-sequence of floor, rising price, ceiling, falling price and floor, and a price cut before the inflection point is never optimal. In a numerical illustration calibrated on quarterly iPhone sales, charging the ceiling throughout cannot meet a 50% penetration target. The optimal policy starts at the floor, raises the price continuously and ends at the ceiling. It earns 9.6% more than the best feasible constant price, and a single price increase from floor to ceiling achieves 99.8% of the optimal profit. The target costs 8.4% of the profit and the ceiling 0.11%. \\\\ ( https://arxiv.org/abs/2612.34464 , 678kb) %%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%--%%",
+    "url": "https://arxiv.org/abs/2612.34464"
+  },
+  {
+    "id": "2309.05639",
+    "kind": "replaced",
+    "title": "Forecasted Treatment Effects with Short Panels",
+    "authors": "Irene Botosaru, Raffaella Giacomini, Martin Weidner",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "We propose the Forecasted Average Treatment effect (FAT) estimator for policy evaluation with short panels when a credible untreated group is unavailable. FAT constructs a counterfactual forecast for each treated unit from its own pre-treatment outcomes and averages the resulting treatment-effect estimates across units. We show that forecast unbiasedness, rather than forecast accuracy, is sufficient for unbiased treatment-effect estimation and can be achieved by simple basis-function regressions under a broad class of counterfactual processes, allowing for heterogeneous dynamics across units. With a large cross-section and a fixed number of time periods, the average estimator is consistent and asymptotically normal. We also propose pre-treatment tests to inform the choice of forecasting specification and extend the method to settings with an untreated group through the difference-in-FAT estimator, DFAT. Applications to published studies illustrate how FAT and DFAT can provide complementary evidence under different identifying assumptions.",
+    "url": "https://arxiv.org/abs/2309.05639"
+  },
+  {
+    "id": "2503.00772",
+    "kind": "replaced",
+    "title": "Bayesian inference for dynamic spatial quantile models with interactive effects",
+    "authors": "Tomohiro Ando, Jushan Bai, Kunpeng Li, Yong Song",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "This paper proposes a dynamic spatial panel quantile model that accounts for unobserved heterogeneity. The Bayesian MCMC algorithm developed here introduces several novel features tailored to the challenges of high-dimensional dynamic spatial quantile models. Key innovations include quantile randomisation, which enables conditional conjugacy and facilitates efficient sampling, and a new Gibbs sampler specifically designed to handle structural spatial parameters. We also establish the loss-based pseudo-posterior consistency of the proposed estimation method. Finally, we demonstrate the practical utility of the approach through an application to the quantile co-movement structure of the Australian gasoline market.",
+    "url": "https://arxiv.org/abs/2503.00772"
+  },
+  {
+    "id": "2510.22347",
+    "kind": "replaced",
+    "title": "Robust Structural Estimation under Misspecified Latent-State Dynamics",
+    "authors": "Ertian Chen",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "Estimation and counterfactual analysis in dynamic structural models rely on assumptions about the dynamic process of latent variables, which may be misspecified. We propose a framework to quantify the sensitivity of scalar parameters of interest (e.g., welfare, elasticity) to such assumptions. We derive bounds on the scalar parameter by perturbing a reference dynamic process, while imposing stationarity in time-homogeneous models or the Markov restriction in time-inhomogeneous models. The bounds are the solutions to optimization problems, for which we derive a computationally tractable dual formulation. We establish consistency, convergence rate, and asymptotic distribution for the estimator of the bounds. We demonstrate the approach with an infinite-horizon dynamic demand model for new cars in the UK, Germany, and France. Under the perturbed dynamics, global sensitivity reaches 4.94% for price elasticity and 85.61% for the change in consumer surplus from an electric vehicle subsidy.",
+    "url": "https://arxiv.org/abs/2510.22347"
+  },
+  {
+    "id": "2512.00399",
+    "kind": "replaced",
+    "title": "Explainable Machine Learning for Macroeconomic and Financial Nowcasting: A Decision-Grade Framework for Business and Policy",
+    "authors": "Luca Attolico",
+    "cats": [
+      "econ.EM",
+      "stat.AP"
+    ],
+    "abstract": "Macroeconomic nowcasting sits at the intersection of traditional econometrics, data-rich information systems, and AI applications in business, economics, and policy. Machine learning (ML) methods are increasingly used to nowcast quarterly GDP growth, but adoption in high-stakes settings requires that predictive accuracy be matched by interpretability and robust uncertainty quantification. This article reviews recent developments in macroeconomic nowcasting and compares econometric benchmarks with ML approaches in data-rich and shock-prone environments, emphasizing the use of nowcasts as decision inputs rather than as mere error-minimization exercises. The discussion is organized along three axes. First, we contrast penalized regressions, dimension-reduction techniques, tree ensembles, and neural networks with autoregressive models, Dynamic Factor Models, and Random Walks, emphasizing how each family handles small samples, collinearity, mixed frequencies, and regime shifts. Second, we examine explainability tools (intrinsic measures and model-agnostic XAI methods), focusing on temporal stability, sign coherence, and their ability to sustain credible economic narratives and nowcast revisions. Third, we analyze non-parametric uncertainty quantification via block bootstrapping for predictive intervals and confidence bands on feature importance under serial dependence and ragged edge. We translate these elements into a reference workflow for \"decision-grade\" nowcasting systems, including vintage management, time-aware validation, and automated reliability audits, and we outline a research agenda on regime-dependent model comparison, bootstrap design for latent components, and temporal stability of explanations. Explainable ML and uncertainty quantification emerge as structural components of a responsible forecasting pipeline, not optional refinements.",
+    "url": "https://arxiv.org/abs/2512.00399"
+  },
+  {
+    "id": "2603.12536",
+    "kind": "replaced",
+    "title": "Aggregating Heterogeneous Elasticities",
+    "authors": "Ellen Munroe, Alexander Newton, Meet Shah",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "When individuals have heterogeneous elasticities, the elasticity of the total -- which weights each individual's response by their outcome -- can be arbitrarily different from the average individual elasticity. We develop a framework for a general class of elasticities, which makes the choice of aggregation over heterogeneous individual elasticities explicit. Log-log OLS and Poisson pseudo-maximum likelihood (PPML) weight individual elasticities implicitly, and are consistent for the average individual elasticity and the elasticity of the total respectively only in special cases, such as without covariates and, for PPML, with a log-normally distributed treatment. We characterise the asymptotic bias of PPML. We provide debiased machine learning estimators that are consistent for our class of elasticities and robust to misspecification. Re-estimating 1,619 results from 140 papers with our estimators, we find that the average individual elasticity and the elasticity of the total differ significantly in 23% of estimates, that at least one OLS estimate differs significantly from the average individual elasticity in 47% of papers, and that at least one PPML estimate differs significantly from the elasticity of the total in 46%, with median absolute biases of 53% and 54% when they differ. Unlike for additive treatment effects, where the average response equals the response of the average, the average individual elasticity and the elasticity of the total can differ even among units with the same observable characteristics, and this within-cell heterogeneity drives 51% of the difference between them in our replications. Our results extend to binary treatments.",
+    "url": "https://arxiv.org/abs/2603.12536"
+  },
+  {
+    "id": "2605.02414",
+    "kind": "replaced",
+    "title": "How Much to Experiment? Admissible Sample Sizes in Test-and-Roll Experiments",
+    "authors": "Kentaro Kawato, Shosei Sakaguchi",
+    "cats": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "abstract": "This paper studies welfare-based sample-size choice in finite-population test-and-roll experiments. A decision-maker conducts a balanced randomized experiment on $m$ of $N$ units and assigns the remaining $N-m$ units to the arm with the higher sample mean. Regret reflects the welfare cost of experimentation and the risk of an inferior rollout. Under a Gaussian sampling model, direct minimax regret is uninformative unless both the treatment effect and the noise scale are bounded. The resulting sample size can depend materially on these bounds. We therefore derive a sharp characterization of admissible sample sizes, defined as those undominated in regret under the same rollout rule. With two treatment arms, the admissible set under the continuous relaxation is exactly $(0,N/3]$, and $N/3$ strictly dominates every larger sample size. This characterization requires neither a prior nor externally specified parameter bounds. Partial information about the signal-to-noise ratio can further narrow this set. We extend the analysis to covariate targeting and multiple treatment arms. Under a plug-in targeting rule, a root-$m$ estimator of conditional average treatment effects recovers the $N/3$ envelope, while slower convergence yields a smaller envelope. With $K\\geq3$ treatment arms and common variance, the envelope exceeds $N/3$ and is a fixed fraction of $N$ determined solely by $K$. However, allowing even arbitrarily small variance heterogeneity makes every sample size in $(0,N)$ admissible. Despite this discontinuity, the potential welfare gain from experimenting beyond the common-variance envelope is limited under mild variance heterogeneity.",
+    "url": "https://arxiv.org/abs/2605.02414"
+  },
+  {
+    "id": "2606.14057",
+    "kind": "replaced",
+    "title": "Granular Instrumental Variables: Estimation and Inference",
+    "authors": "Jinyong Hahn, Niu He, Zhipeng Liao, Wenyu Zhou",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "We develop an estimation and inference framework for granular instrumental variables (GIVs) in models with latent aggregate shocks. Our key insight is that valid GIVs are characterized by the orthogonal complement of the factor-loading space. This characterization yields a feasible procedure for constructing GIVs when factor loadings are unknown and does not require a large cross-sectional dimension. We provide practical procedures for inference and specification testing, and apply the framework to estimate the aggregate equity market multiplier. Our empirical results reveal substantial heterogeneity in equity demand elasticities across investor sectors and may provide nuanced support for the inelastic-markets hypothesis.",
+    "url": "https://arxiv.org/abs/2606.14057"
+  },
+  {
+    "id": "2606.20240",
+    "kind": "replaced",
+    "title": "Two-Sample IV: Efficient Estimation, Overidentification Testing, Weak-Instrument Tests and Inference",
+    "authors": "Fatima Kasenally, Ruoxi Guan, Frank Windmeijer",
+    "cats": [
+      "econ.EM",
+      "stat.AP"
+    ],
+    "abstract": "Two-sample instrumental variables (IV) estimation is widely used when the outcome and treatment variables are observed in different samples, with instruments available in both. The standard two-sample two-stage least squares (TS2SLS) estimator is efficient under homoskedasticity and homogeneity of the samples. We develop a two-step generalised minimum-distance procedure for efficient estimation under general heteroskedasticity and sample heterogeneity, together with an associated two-sample Hansen test for overidentifying restrictions. Our approach requires only the estimated coefficient vectors and their homoskedastic and heteroskedasticity-robust covariance matrices from the reduced-form and first-stage regressions. We establish the applicability of Stock--Yogo critical values for testing weak instruments in terms of proportional bias under homoskedasticity and sample homogeneity, and their applicability to Wald-test size distortions. We further develop a generalised effective F-statistic for the heteroskedastic and heterogeneous case. For weak-instrument robust inference, we propose an exact computational method for Anderson--Rubin confidence sets based on a generalised eigenvalue problem, avoiding the need for a grid search. We show that the conventional Wald test is undersized under weak identification when testing a zero treatment effect, and illustrate how the Anderson--Rubin test can have greater power against nonzero effects. Simulation studies and an application to the effect of education on voting behaviour from Marshall (2019) illustrate the proposed methods, including cluster-robust inference. The methods are implemented in the R package TwoSampleIV.",
+    "url": "https://arxiv.org/abs/2606.20240"
+  },
+  {
+    "id": "2607.22028",
+    "kind": "replaced",
+    "title": "To what extent can long-differencing capture climate adaptation?",
+    "authors": "Dalia Ghanem, Felix Pretis, Daniel Schuurman",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "Climate adaptation is commonly inferred by comparing long-differences (LD) and fixed-effects (FE) estimators. We show that long-differencing does not isolate climate and fixed effects do not isolate weather shocks: both estimands are weighted averages of short- and long-run responses and generally cannot both be uncontaminated. Thus, the standard LD-FE adaptation test controls size, but a non-rejection is consistent with no adaptation or significant adaptation masked by contamination. In simulations calibrated to US temperature data, the LD-FE difference understates adaptation by 30--80\\%. Under an assumed climate process, we propose weak-identification-robust confidence sets for the extent of adaptation.",
+    "url": "https://arxiv.org/abs/2607.22028"
+  },
+  {
+    "id": "2609.18172",
+    "kind": "replaced",
+    "title": "Testing Whether Flexible Controls Change the IV Estimate",
+    "authors": "Parush Arora",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "Applied work usually enters covariates linearly in two-stage least squares, but recent work shows that the choice between linear and flexible controls can change what the estimate means. When treatment effects may vary with the covariates, the estimate is guaranteed a causal interpretation only when the controls reproduce the conditional mean of the instrument. While linear controls can fail to do so, flexible controls can leave the instrument with little variation of its own when few observations with the same covariates differ in it. Researchers can compare linear and flexible estimates, but a standard comparison becomes unreliable when the instrument is weak in the flexible specification. We give a test of the null that the linear and flexible estimands are equal, and it remains valid in that case. No first-stage statistic can answer the question, and we show that the first-stage F can stay large even when the instrument barely varies among observations with the same covariates. In a health insurance design with F above 35,000 and only 9 percent of the first-stage covariance due to curvature, the estimate more than doubles when husband income enters flexibly, and the test rejects.",
+    "url": "https://arxiv.org/abs/2609.18172"
+  },
+  {
+    "id": "2609.36445",
+    "kind": "replaced",
+    "title": "An Algebraic Approach to Continuously Updating GMM: Estimation and Inference",
+    "authors": "Marcelo J. Moreira, Whitney K. Newey, Mahrad Sharifvaghefi",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "The continuously updating GMM estimator (CUE) minimizes a nonconvex objective. We give an algebraic solution in linear instrumental variables models with a fixed joint variance estimate that allows for heteroskedasticity, autocorrelation, or clustering. With one endogenous regressor and a positive definite variance estimate, the objective is a ratio of polynomials. Its global minimum is obtained by comparing the objective at no more than 4k-2 real stationary points and at infinity, with k instruments. The roots can be computed as eigenvalues of a companion matrix. We extend the results to singular variance estimates and characterize the multivariate minimum using finitely many stationary objective values. These results provide methods for computing CUE, overidentification statistics, and likelihood ratio-based tests. Simulations show that local optimization can lead to substantially different estimates and test decisions. The algebraic results are exact, although their numerical implementation requires care in computing polynomial coefficients and roots.",
+    "url": "https://arxiv.org/abs/2609.36445"
+  },
+  {
+    "id": "2610.17104",
+    "kind": "replaced",
+    "title": "Dynamic Panel Multinomial Logit Models",
+    "authors": "Kevin Dano, Bo E. Honoré, Martin Weidner",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "This paper provides moment conditions for dynamic panel multinomial logit models with individual-specific fixed effects. The moment conditions do not depend on the fixed effects and thus form the basis for generalized method of moments estimation. For a leading case, we provide sufficient conditions under which the moment conditions identify the common parameters, and we illustrate their use in an empirical application to household soft drink purchases. The construction of moment conditions is based on transformed models obtained by permuting outcomes across time periods. For any cyclic permutation, the ratio of the transformed model to the true model is free of the fixed effects, and comparing two such ratios yields restrictions on the common parameters. This construction is not specific to the multinomial logit. Under an appropriate support condition, it applies to any AR(1) dynamic panel data model whose static counterpart admits a symmetric sufficient statistic for the fixed effects.",
+    "url": "https://arxiv.org/abs/2610.17104"
+  },
+  {
+    "id": "2612.13809",
+    "kind": "replaced",
+    "title": "Factor-Augmented Local Projections with External Instruments",
+    "authors": "Zhan Shi",
+    "cats": [
+      "econ.EM"
+    ],
+    "abstract": "This paper studies factor-augmented local projections with external instruments (FA-LP-IV) in a dynamic factor model in which the outcome, the policy variable, and the controls are all measured with error. The two-step FA-LP-IV estimator, based on principal components and two-stage least squares, is consistent and asymptotically normal, unaffected in the limit by factor estimation error. Relative to standard LP-IV, factor augmentation weakens the exogeneity condition required for identification, makes the heteroskedasticity-robust standard error sufficient for valid inference without lag augmentation while improving efficiency, and increases effective instrument strength. These results hold even when the LP-IV controls, if measured without error, carry the same information as the factors and thus go beyond the usual informational motivation for factor augmentation. Monte Carlo simulations demonstrate these advantages at a realistic sample size. In an empirical application, factor augmentation shortens confidence intervals for the price-level response to monetary policy shocks by 21% to 38% relative to LP-IV, whereas adding more observable controls to LP-IV further widens its confidence intervals and substantially weakens the instrument.",
+    "url": "https://arxiv.org/abs/2612.13809"
+  },
+  {
+    "id": "2509.13623",
+    "kind": "replaced",
+    "title": "Deep Learning in the Sequence Space",
+    "authors": "Marlon Azinovic-Yang, Jan Žemlička",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "We develop a general, robust, and efficient deep learning algorithm for constructing globally accurate approximations to functional rational expectations equilibria of dynamic stochastic economies. We use deep neural networks to parameterize key equilibrium objects, such as policies or prices, as functions of truncated histories of exogenous shocks. Furthermore, we show how to design practical neural network architectures that guarantee known shape properties of equilibrium functions. We illustrate the wide applicability of our method in three environments: (i) a high-dimensional overlapping generations economy with portfolio choice and multiple sources of aggregate risk; (ii) an economy with heterogeneous households and firms featuring time-varying uncertainty, and downward wage rigidity; and (iii) a stochastic life-cycle economy where households face a mix of discrete and continuous choices.",
+    "url": "https://arxiv.org/abs/2509.13623"
+  },
+  {
+    "id": "2604.18849",
+    "kind": "replaced",
+    "title": "From Exposure to Use: Who Takes Up AI at Work?",
+    "authors": "Golo Henseke",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Occupational exposure indices measure the theoretical efficiency gains from AI; this study asks where, and by whom, AI was used at work. In the 2024 European Working Conditions Survey (35 countries), one standard deviation of exposure multiplied AI use by 2.6. Within jobs, women and workers aged 55+ used AI a third less, and non-graduates half as much; women did so despite holding more exposed jobs. Use was higher with direct employee participation, and in countries with more digital, cognitively demanding work. Later surveys show the gender gap largely closed by 2026, but the age and degree gaps had not.",
+    "url": "https://arxiv.org/abs/2604.18849"
+  },
+  {
+    "id": "2609.14487",
+    "kind": "replaced",
+    "title": "Equilibrium Transition and Cartel Formation: A Structural Analysis of Chile's Pharmacy Cartel",
+    "authors": "Yu (Jasmine) Hao",
+    "cats": [
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "This paper studies how Chile's three largest pharmacy chains moved from the price war to collusion, using court-record daily prices and a structural model. A court-ordered advertisement ban ended the comparison campaign, reducing the gain from loss-leader pricing and weakening the incentive to continue the war. With an upstream supplier's help, the chains verified a procedure for raising prices in turn. Once verified, they restored margins on former loss leaders and raised prices to extract rents, spreading more slowly than margin restoration. A model letting leaders' beliefs about follower participation update matches this pattern better than one imposing rational beliefs.",
+    "url": "https://arxiv.org/abs/2609.14487"
+  },
+  {
+    "id": "2611.38133",
+    "kind": "replaced",
+    "title": "Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms",
+    "authors": "Beril Demiroglu",
+    "cats": [
+      "econ.GN",
+      "cs.GT",
+      "cs.MA",
+      "q-fin.EC"
+    ],
+    "abstract": "When a policy changes how firms compete, comparing treated and untreated firms does not give the effect on the whole market, because firms interact through the price. We ask which policy effect common causal estimators recover in this setting. We simulate a Cournot market with Q-learning firms, in which the true effects are known from paired counterfactual worlds: the direct effect, the total effect on treated firms, the spillover effect on untreated firms, and the global effect of treating everyone. We compare a naive contrast, within-market regression, difference-in-differences, double machine learning, causal forests, and exposure-aware versions of the last two. In markets with 4 to 8 firms, slow learning, and no selection into treatment, the within-market estimators recover the total effect on the treated minus the spillover effect, not the direct effect, and their average absolute bias against the direct effect is 12 to 22%. This gap becomes smaller as the market grows and is close to the gap in the static Nash equilibrium; with slower learners, the gap is smaller and does not shrink with market size; with independent assignment, the naive contrast, double machine learning and the forest recover the direct effect. The global effect is not identified when the treated share is the same in all markets; when the share varies, the exposure-aware estimators recover it within 10% without selection, but with selection the bias grows with market size. Double machine learning and causal forests give similar results. The design, code, and protocol are public.",
+    "url": "https://arxiv.org/abs/2611.38133"
+  },
+  {
+    "id": "2202.10121",
+    "kind": "replaced",
+    "title": "A Dutch-Book Trap for Misspecification",
+    "authors": "Emiliano Catonini and Giacomo Lanzani",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We formulate Dutch-book arguments targeting misspecified Bayesian learners. In our model, an agent is offered bets while progressively learning about a fundamental state. We call \"deterministic\" a Dutch book where the agent accepts all bets but faces negative ex-post payoff in every state. A \"general\" Dutch book results in negative expected payoff in every state. We show that agents avoid deterministic Dutch books if and only if they follow Bayes' rule, regardless of misspecification. However, avoiding general Dutch books requires Bayesian updating with a lexicographic prior and the correct understanding of the data-generating process.",
+    "url": "https://arxiv.org/abs/2202.10121"
+  },
+  {
+    "id": "2304.14977",
+    "kind": "replaced",
+    "title": "Normative Ceilings and Stochastic Giving",
+    "authors": "Yosuke Hashidate, Keisuke Yoshihara",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "People randomize when they allocate money to others, and what else is available changes how they randomize: adding an alternative can raise the probability that an existing one is chosen, in violation of Regularity. We characterize a model of stochastic choice in which a selfish decision maker faces norm-driven social pressure and the menu matters only through one scalar, the normative ceiling, defined as the most pro-social alternative available. We introduce two conditions on cross-menu comparisons: comparisons line up through a single rescaling attached to each menu's most normative alternative, and higher normative levels are more selective. Together with standard positivity, continuity, acyclicity, order and richness requirements, these conditions force the randomization cost to depend on the menu only through the ceiling. Raising the ceiling makes the cost uniformly more curved. Random utility and baseline perturbed utility models imply Regularity; models of deliberate randomization necessarily violate it; ours does neither. Instead, our model predicts that Regularity can fail only when the ceiling rises across behaviorally distinguishable levels, and that it then fails at the least selfish alternatives. This prediction is a sign restriction with no free parameters, and we show how nested menus test it.",
+    "url": "https://arxiv.org/abs/2304.14977"
+  },
+  {
+    "id": "2507.15438",
+    "kind": "replaced",
+    "title": "Active Product Development",
+    "authors": "Santiago Oliveros",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Product development is about building objects, improving the product in steps and overcoming setbacks until the prototype is ready for the market. We study a single developer whose product quality evolves as a Brownian motion, who pays a flow cost while developing, and who can reset the process back to the best version at a fixed cost, launch it at a fixed cost, or abandon the project. We characterize the optimal policy completely. The developer's type of intervention depends on the best quality attained: deterioration ends the project at low quality, is met by resetting at intermediate quality, and leads to launch at high quality. Resetting is not used when profitability is low relative to costs, emerges as profitability increases, and in sufficiently profitable markets abandonment may never be optimal. Technically, the problem combines impulse control and optimal stopping with payoffs depending on the running maximum.",
+    "url": "https://arxiv.org/abs/2507.15438"
+  },
+  {
+    "id": "2601.14538",
+    "kind": "replaced",
+    "title": "The Lookahead Required to Bound Costs in the Overloaded Loss Network is $\\Theta(\\log(N)/N)$",
+    "authors": "Robert L. Bray",
+    "cats": [
+      "econ.TH",
+      "math.PR"
+    ],
+    "abstract": "We study the simplest model of revenue management with reusable resources: admission control of two customer classes into a loss queue. This model's long-run average collected reward has two natural upper bounds: the deterministic relaxation and the full-information offline problem. With these bounds, we can decompose the costs faced by the online decision maker into (i) the cost of variability, given by the difference between the deterministic value and the offline value, and (ii) the cost of uncertainty, given by the difference between the offline value and the online value. [cite] established that the sum of these two costs is $Θ(\\log N)$, as the number of servers, $N$, goes to infinity. We show that this $Θ(\\log N)$ rate is entirely attributable to the cost of uncertainty, as the cost of variability remains $O(1)$. In other words, we show that anticipating future fluctuations is sufficient to bound operating costs---smoothing out these fluctuations is unnecessary. Specifically, we show that the lookahead required to bound operating costs is $Θ(\\log(N)/N)$.",
+    "url": "https://arxiv.org/abs/2601.14538"
+  },
+  {
+    "id": "2601.15580",
+    "kind": "replaced",
+    "title": "Screening for Choice Sets",
+    "authors": "Tan Gan, Yingkai Li",
+    "cats": [
+      "econ.TH",
+      "cs.GT"
+    ],
+    "abstract": "We propose a screening framework in which private information concerns feasibility rather than payoffs. An agent with private access to technologies can disclose any subset of them, expanding the principal's choice set. The principal commits to how she chooses from each expanded choice set, disciplining strategic concealment. Because a concealing agent obtains exactly the payoff of the type he mimics, multidimensional screening becomes more tractable than with payoff-relevant uncertainty. We construct a multidimensional terracing operator that improves any mechanism type by type, independently of the prior. Consequently, in all \"rationalizable\" mechanisms, whenever the principal does not put the technology to her best use, she also does not reward the agent for some better proposal. We also develop an approach to optimal mechanisms based on changing the order of integration and pointwise optimization. We apply the framework to managing persuasion, action elicitation, production-technology elicitation, and project choice.",
+    "url": "https://arxiv.org/abs/2601.15580"
+  },
+  {
+    "id": "2604.19044",
+    "kind": "replaced",
+    "title": "Fair Commodity Taxation",
+    "authors": "Eric Gao and Daniel Luo",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We study optimal taxation by an inequality-averse regulator in monopoly screening problems. Such a setting admits a taxation principle: for any (and only) nondecreasing allocation q, an appropriate tax schedule renders q optimal for the monopolist. Despite this flexibility, the regulator never strictly benefits from randomization or nonlinear taxes. When the type distribution is log-concave, the regulator need only consider per- unit excise taxes with marginal rates between the consumer-surplus maximizing rate and the Laffer peak. Finally, we show subsidies are never used, all frontier taxes ration more than an unregulated monopolist, and optimal taxes increase in the degree of inequality-aversion.",
+    "url": "https://arxiv.org/abs/2604.19044"
+  },
+  {
+    "id": "2605.02776",
+    "kind": "replaced",
+    "title": "Truthful Communication and Exclusive Information Clubs",
+    "authors": "Paolo Pin",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Why do agents form exclusive information clubs when they can share evidence with several partners? Agents estimate a common state and coordinate with neighbors. With simultaneous cheap talk, a single missing link in a connected network rules out full revelation, however weak the coordination motive. Communication between agents who do not coordinate directly can restore full revelation. When partnerships are costly and endogenous, the core is nonempty. In every core outcome, agents form disjoint cliques, share signals fully, and sort by signal precision. Automatic sharing yields the same stable clubs. This concentration of expertise can reduce welfare.",
+    "url": "https://arxiv.org/abs/2605.02776"
+  },
+  {
+    "id": "2607.06282",
+    "kind": "replaced",
+    "title": "Axioms for Correlated Equilibrium",
+    "authors": "Florian Brandl",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We characterize correlated equilibrium in finite normal-form games. Interpreting correlated strategies as joint distributions over action recommendations, we show that correlated equilibrium is the unique total and continuous solution concept that never recommends a pure-strategy dominated action, treats payoff-equivalent actions interchangeably, and respects the sure-thing principle separately for uncertainty about payoffs and for uncertainty about the correlation device. A parallel characterization identifies coarse correlated equilibrium among solution concepts that recommend dominant actions whenever they exist and treat payoff-equivalent actions as strongly interchangeable.",
+    "url": "https://arxiv.org/abs/2607.06282"
+  },
+  {
+    "id": "2609.09693",
+    "kind": "replaced",
+    "title": "The Attention Cost of Stable Matching",
+    "authors": "Victor H. Aguiar and Dian Hong",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Limited attention changes what a proposal reveals and what a rejection settles. A proposer can choose the best partner considered without choosing the best partner available. A receiver can reject a proposal and later need to reconsider it if the offer held instead becomes ineligible. Neither requires preferences to change. We introduce limited-attention deferred acceptance (LA-DA), a protocol that uses comparisons among considered partners and reopens a rejected proposal when it is again eligible and still authorized. In finite markets with strict preferences, LA-DA terminates and returns proposer deferred acceptance on final consideration. Implementing that assignment does not require a full ranking when the revealed comparisons already determine it. Simulated collaboration markets quantify the gains. With identical menus, reports, and separately reserved processing costs, an eight-application cap per proposer, and a one-half probability of replacing each displayed profile per update, retention matches 55.9% versus 38.4% with resubmission. With ample application budgets, both reach the same allocations, while retention saves 8.8% of total attention.",
+    "url": "https://arxiv.org/abs/2609.09693"
+  },
+  {
+    "id": "2609.36093",
+    "kind": "replaced",
+    "title": "Endogenous Informational Evolution with Mechanism and Information Design: A System-Level Approach",
+    "authors": "Guoqiang Tian",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "This paper develops a system-level endogenization approach to informational evolution and provides a formal analytical framework for globally optimal joint mechanism and information design relative to the economic system under consideration, for more effective and robust institutions. We view an economic system as a dynamic, endogenously evolving joint adjustment process of resource and information allocation linked by recursive feedback and jointly endogenize the economically consequential margins studied separately across the relevant literatures, including endogenous information production, acquisition, information-production technology, disclosure, learning, incentives, actions, future feasibility, private payoff-relevant information, and hidden actions. Partial endogenization of selected margins is indispensable to scientific inquiry, yet economically consequential interdependencies and decision opportunities may remain outside the model but inside the system, potentially undermining structural invariance or genuine implementation, two fundamental concerns emphasized by Hurwicz. Our results address both concerns. We establish three impossibility results concerning informational-frontier attainability, incentive--disclosure separability, and informational monotonicity. We recursively characterize implementability, optimal contracting, and optimal disclosure structures and dynamics. We also identify which economic and mathematical structures established under partial endogenization remain invariant, which change and why, and under what conditions the intended allocations remain implementable.",
+    "url": "https://arxiv.org/abs/2609.36093"
+  },
+  {
+    "id": "2610.03146",
+    "kind": "replaced",
+    "title": "Signaling via Money",
+    "authors": "Olivier Bos and Martin Pollrich",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We study mechanisms in which agents' preferences depend both on an object allocation and on an aftermarket's beliefs about private information. A mechanism determines an allocation, transfers, and sends signals to the aftermarket. We compare two informational environments: (i) private transfers, where the aftermarket observes allocations and signals, and (ii) public transfers, where transfers are publicly observable. Our main result shows that any equilibrium outcome implementable with hidden transfers can be approximated arbitrarily well with public transfers. Thus, transfer observability generates at most a vanishing informational distortion and helps rationalize the common assumption that transfers remain hidden from aftermarkets. With finite types and strict report incentives exact implementation is possible.",
+    "url": "https://arxiv.org/abs/2610.03146"
+  },
+  {
+    "id": "2610.24819",
+    "kind": "replaced",
+    "title": "Rating Multiple Agents with Career Concerns",
+    "authors": "Huseyin Yildirim",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "A principal designs performance ratings for career-concerned agents with correlated talents. Peer output both signals talent, creating reputational free-riding, and benchmarks effort. Unlike with a single agent, full output disclosure is thus suboptimal under confidential ratings. Relaxing Bayes plausibility to linear orthogonality yields computable effort bounds for general priors. Under Gaussianity, the relaxation is exact: optimal confidential ratings weight peer output positively (team-based) when own output is noisy and negatively (relative-performance) when precise. Public ratings require joint Bayes plausibility, so the principal prefers confidentiality but every agent prefers transparency. With Gaussian talents and identical effort costs, optimal public ratings fully disclose output regardless of talent and noise covariances and are thus team-based. Heterogeneous costs can induce partial disclosure to redirect incentives toward low-cost agents. Rating transparency can even reverse the incentive effect of talent similarity. The results inform rating, pay, and hiring policies.",
+    "url": "https://arxiv.org/abs/2610.24819"
+  },
+  {
+    "id": "2611.35325",
+    "kind": "replaced",
+    "title": "Walrasian non-tâtonnement: A kinetic model of bargaining on an Eid souk",
+    "authors": "Nizar Riane and Claire David",
+    "cats": [
+      "econ.TH",
+      "math-ph",
+      "math.MP"
+    ],
+    "abstract": "We propose a kinetic model of price formation in bargaining markets, inspired by the sheep souks held in Morocco before Eid al-Adha. Buyers and sellers, described by their current prices and their reservation prices, meet at random: each meeting either ends with a trade, after which both agents leave the market, or with a separation, after which both agents have conceded part of the gap between their prices. The resulting Boltzmann-type equation with losses is well-posed in the space of measures. We prove that the distributions of buyers and sellers converge, and that the remaining offers lie below the remaining asking prices. When they are strictly separated, no mutually profitable trade remains, and a price bracket separates the remaining buyers and sellers, which provides a decentralized counterpart of Marshall's scissors; when they touch, the limit need not be a stationary state. We also prove two limits of decentralized bargaining: the trades between agents whose opening prices already cross make the traded volume exceed the Walrasian volume, by an amount bounded below independently of the bargaining behaviour, and the bracket may remain at a fixed distance from the Walrasian price, even when the concession rates go to zero. Numerical simulations with Gaussian reservation prices show that the bracket lies close to the Walrasian price, and that transaction prices depend on the bargaining power of each side and on the timing of supply shocks.",
+    "url": "https://arxiv.org/abs/2611.35325"
+  },
+  {
+    "id": "2611.38030",
+    "kind": "replaced",
+    "title": "Majority Voting with Multidimensional Single-Crossing Preferences",
+    "authors": "Joshua S. Gans",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "With one characteristic, single-crossing preferences make the median voter decisive. With several, majorities can cycle even with single-crossing in each. A supermajority protects a type's ideal policy exactly when the voters weakly below that type in every characteristic, and those weakly above, can each block a challenge. In two dimensions, a supermajority guarantees a stable policy exactly when it protects some type, not necessarily the median. Under independence, the supermajority that guarantees stability on every finite menu also guarantees a stable policy that rises with the electorate. Below it, an arbitrarily small upward shift in one characteristic can lower the only stable policy. This supermajority is three-quarters with two characteristics and approaches unanimity exponentially fast with more. If every vote splits voters by a straight line, stability and a rising choice no longer need the same supermajority: with positively associated characteristics, about 62 per cent guarantees a stable policy, but one that rises needs two-thirds. Under positive association, two-step amendments restore three-quarters in any dimension. For each menu size and step limit we find the quotas for existence and for a rising choice, which differ only if the extreme policies can challenge each other.",
+    "url": "https://arxiv.org/abs/2611.38030"
+  },
+  {
+    "id": "2611.38103",
+    "kind": "replaced",
+    "title": "Strictly Speaking: Log-Supermodularity, Single Crossing, and Transversality",
+    "authors": "Jaime Orrillo",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "Log-supermodularity of a kernel is used to draw two conclusions about the integral of a single-crossing function: strict single crossing, and transversality, a strictly positive derivative at the crossing. We show that the first is characterized by strictly increasing likelihood ratios and the second by a strictly increasing score; the gap consists of crossings with zero derivative. In the security-bid auctions of DeMarzo, Kremer and Skrzypacz (2005), the strict monotone likelihood ratio property therefore does not deliver the strict ranking of slopes of their Lemma 5, as a counterexample within their model, including their normalization of the signal, shows. Their revenue ranking nevertheless holds: by strict single crossing in second-price auctions and, under a regularity condition that debt, equity and call options satisfy, by a comparison argument in first-price auctions. The same argument delivers the revenue ranking of Yuan (2026) without the derivative conclusion.",
+    "url": "https://arxiv.org/abs/2611.38103"
+  },
+  {
+    "id": "2612.22354",
+    "kind": "replaced",
+    "title": "Instability in Constrained School Choice",
+    "authors": "R. Pablo Arribillaga, Pablo Neme, and Juan Pablo Torres-Martínez",
+    "cats": [
+      "econ.TH"
+    ],
+    "abstract": "We analyze how restricting the number of schools that students can list---a common policy in many admission systems worldwide---affects stability. We focus on $κ$-stable mechanisms, centralized protocols that implement stable assignments considering only the top $κ$ schools for each student. In contrast to comparisons based on individual or coalitional manipulability, we show that the school-optimal $κ$-stable mechanism (${\\rm{DA}}^{\\rm{S},κ}$) minimizes instability, whereas the student-optimal $κ$-stable mechanism (${\\rm{DA}}^κ$)---the protocol most widely used to assign students to schools---maximizes it. Interestingly, at every preference profile, the students who can block ${\\rm{DA}}^{\\rm{S},κ}$ are those who can manipulate ${\\rm{DA}}^κ$. Furthermore, under multiple comparison criteria, when there are more students than available seats, instability decreases as the number of schools that students can list increases, and every $κ$-stable mechanism outperforms the immediate acceptance mechanism and its truncated variants.",
+    "url": "https://arxiv.org/abs/2612.22354"
+  },
+  {
+    "id": "2503.21715",
+    "kind": "replaced",
+    "title": "A Bootstrap Test of Pairwise Independence in High Dimensions",
+    "authors": "Mauricio Olivares, Tomasz Olma, Daniel Wilhelm",
+    "cats": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "abstract": "This paper proposes a nonparametric test of pairwise independence of one random variable from a large pool of other random variables. The test statistic is the maximum of several Chatterjee's rank correlations, and critical values are computed via a block multiplier bootstrap. We show that the proposed test is asymptotically exact uniformly over a large class of data-generating processes, even when the number of variables is much larger than the sample size and their dependence is completely unrestricted. The test is consistent against any fixed alternative. Combined with a stepwise procedure, it also permits selection of variables that violate independence while controlling the family-wise error rate. Simulations show that our test controls size well and is powerful, particularly in high dimensions and against nonlinear alternatives.",
+    "url": "https://arxiv.org/abs/2503.21715"
+  },
+  {
+    "id": "2508.00658",
+    "kind": "replaced",
+    "title": "Multi-Band Variable-Lag Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific Delays",
+    "authors": "Chakattrai Sookkongwaree, Tattep Lakmuang, and Chainarong Amornbunchornvej",
+    "cats": [
+      "cs.AI",
+      "cs.LG",
+      "econ.EM",
+      "stat.ME"
+    ],
+    "abstract": "Granger causality states that a time series X causes a time series Y if the past of X improves the prediction of Y. The standard test assumes a fixed delay between the cause and the effect, and variable-lag Granger causality allows one time-varying delay for the whole signal. In many systems, the slow and the fast components of the cause act with different delays. Moreover, the standard test often reports causation in both directions for strongly related series, and the direction stays unknown. We propose Multi-Band Variable-Lag Granger Causality (MB-VLGC), a model selection framework over four prediction models of Y. The first model uses the past of Y only. The other three models add fixed lags of X, or X shifted by one time-varying delay, or each frequency band of X shifted by its own time-varying delay. The framework chooses the simplest adequate model on the first half of the record and tests this model on the second half. If the standard test reports both directions, then the framework decides with the two delay-based models only. The only user input is the maximum delay. We show that fixed lags recover only the fraction $\\sum_k π_k^2$ of a signal whose delay takes the value $k$ with probability $π_k$, and that one time-varying delay cannot fully recover a signal with band-specific delays. In simulations with long or time-varying delays, MB-VLGC gives the correct direction for 334 of 360 pairs with a known cause, and it makes a false claim on 3 of 60 unrelated pairs. No baseline is better on both counts. On rainfall and streamflow records of 90 river basins, MB-VLGC gives the correct direction in 55 basins and makes a false claim on 15 of 180 unrelated pairs. The only baseline with more correct basins (58) makes a false claim on all 180 unrelated pairs.",
+    "url": "https://arxiv.org/abs/2508.00658"
+  },
+  {
+    "id": "2605.00709",
+    "kind": "replaced",
+    "title": "Beyond Gaussian Limits: Panel Inference with Spatially and Serially Dependent Common Effects",
+    "authors": "Ulrich Hounyo, Jiahao Lin",
+    "cats": [
+      "math.ST",
+      "econ.EM",
+      "stat.TH"
+    ],
+    "abstract": "We study inference on a panel mean with spatially dependent unit effects and serially dependent time effects. Their interaction can generate non-Gaussian limits when first-order projections are weak. We estimate the interaction's contribution to sampling variance separately from cell noise and distinguish five mutually exclusive and exhaustive regimes. We show that in one of these regimes no estimator uniformly recovers the distribution of the standardized mean, even when the variance of the panel mean is known. A hybrid wild bootstrap is uniformly asymptotically exact in the other four regimes. A conservative bootstrap guarantees at least nominal asymptotic coverage uniformly over all five regimes and remains asymptotically exact in the three Gaussian regimes. We propose a diagnostic for assessing whether the interaction matters. A Gaussian test that withholds rejection after a warning controls asymptotic size uniformly. We extend the results to contrasts of generalized method of moments estimators and revisit mineral prices and conflict in Africa.",
+    "url": "https://arxiv.org/abs/2605.00709"
+  },
+  {
+    "id": "2605.31599",
+    "kind": "replaced",
+    "title": "Normal approximations in nonparametric empirical Bayes",
+    "authors": "Jiafeng Chen, Nabarun Deb, and Nikolaos Ignatiadis",
+    "cats": [
+      "math.ST",
+      "econ.EM",
+      "stat.TH"
+    ],
+    "abstract": "Empirical Bayes (EB) analyses in economics routinely model noisy measurements of latent parameters as normal. This working model is often justified by an informal appeal to the central limit theorem (CLT), since the noisy measurements are often aggregates of micro-data. This paper studies this ``CLT heuristic'' both theoretically and empirically. We bound the denoising regret of nonparametric EB methods by the rate attained under exact normality plus a term that measures the error in the normal approximation. We mainly consider two regimes that allow for non-normal micro-data. In the independent measurements regime, each noisy measurement is an average of i.i.d. micro-data. In the linear measurements regime, each measurement is a known linear combination of independent micro-data, allowing the measurements to be correlated with each other. Motivated by our theoretical results, we also study sensitivity of EB methods to normal approximation in two empirical contexts. Overall, our results provide theoretical justification and empirical support for the CLT heuristic for nonparametric EB.",
+    "url": "https://arxiv.org/abs/2605.31599"
+  },
+  {
+    "id": "2606.26432",
+    "kind": "replaced",
+    "title": "Embedding Foundation Model Predictions in Discrete-Choice Models with Structural Guarantees",
+    "authors": "Yingshuo Wang, Xian Sun, Yanhang Li, Zhichao Fan, Zexin Zhuang",
+    "cats": [
+      "cs.LG",
+      "econ.EM"
+    ],
+    "abstract": "Tabular foundation models achieve strong accuracy on choice prediction tasks, but their predictions often violate the economic logic those tasks require: raising a price can increase predicted demand, implied estimates of willingness to pay are frequently negative or implausible, and unavailable alternatives receive nonzero probability. We propose TabFM-Logit, an adapter that takes a foundation model's predicted choice probabilities as a precomputed feature and embeds them inside a multinomial logit's utility. In Stage 1, we fit the multinomial logit's structural coefficients by maximum likelihood with sign constraints. In Stage 2, we freeze those coefficients and fit a small neural correction operating on the foundation model's predictions. We prove that this composition exactly preserves the multinomial logit's marginal rate of substitution, so the analytically computable value of time becomes a mathematical guarantee rather than an empirical accident, and that training the two stages jointly breaks identifiability of the structural coefficients. Counterfactual derivatives and response signs are therefore the multinomial logit's by construction, and the foundation model contributes accuracy on observed choices. On respondents and households unseen in training, the adapter gains 5.7-6.8 percentage points (pp) of test accuracy on Swissmetro, 1.5 pp on LPMC, and 3.3-3.6 pp on IoT-Wearables over the multinomial logit (4.2 pp on average), stays within 1.0 pp of the raw foundation model, maintains 100% cost monotonicity, and keeps the multinomial logit's values of time exactly. The gain is largest where the multinomial logit is weakest and smallest where it is already strong. In every case it comes with the multinomial logit's guarantees, which the raw foundation models lack.",
+    "url": "https://arxiv.org/abs/2606.26432"
+  },
+  {
+    "id": "2609.37477",
+    "kind": "replaced",
+    "title": "Calibrated Order-Randomized Rosenblatt Tests",
+    "authors": "Mehrdad Pournaderi",
+    "cats": [
+      "stat.ME",
+      "econ.EM",
+      "stat.AP"
+    ],
+    "abstract": "We consider testing whether a single multivariate observation conforms to a given distribution. The Rosenblatt transformation reduces this problem to a test of uniformity, but it requires an ordering of the coordinates, and under dependence the power depends on this arbitrary choice. In this paper, we study tests that apply the transformation under several random orderings and pool the resulting evidence by merging rules for p-values and e-values that are valid under arbitrary dependence. For a fully specified null, the pooled tests are valid for any number of orderings. For a Gaussian null with mean and covariance estimated from a reference sample, the observation enters every statistic through a pivot independent of the pooled scatter matrix. This recovers the classical conditional probability integral transform under every ordering, gives valid e-values under estimation, and leads to a conditional Monte Carlo calibration with exact level in finite samples. Moreover, the e-value averaged over all orderings can be computed without sampling, from the $n 2^{n-1}$ distinct conditional scores. In simulations with equicorrelated Gaussian nulls, the averaged e-value is more powerful than a single random ordering when the coordinates are correlated. Compared with the chi-square test and a test based on the symmetric square root of the covariance, it is competitive for concentrated mean shifts and for diffuse mean shifts under moderate or strong correlation, whereas the chi-square test is more powerful for diffuse shifts under weak correlation and for departures in the scales. Finally, we apply the tests to daily returns of nine exchange rates.",
+    "url": "https://arxiv.org/abs/2609.37477"
+  },
+  {
+    "id": "2605.23958",
+    "kind": "replaced",
+    "title": "AI in the Enterprise: How People Use M365 Copilot Chat",
+    "authors": "Scott Counts, Yan Chen, Jing Dong, Himanshu Sharma, Andrey Zaikin, Rui Hu, Alperen Kok, Gorkem Ozer Yilmaz, Siddharth Suri, Kiran Tomlinson, Sonia Jaffe, Will Wang",
+    "cats": [
+      "cs.CY",
+      "cs.AI",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "M365 Copilot is used every week by millions of people across more than a million companies around the world as part of their workflows. Uniquely positioned in the AI landscape given its near-exclusive use for work purposes, M365 Copilot can offer a clear picture of how people use AI for work and where that usage may expand next. This paper characterizes that usage through direct classification of user interactions with M365 Copilot Chat. Based on an anonymized and privacy-preserving analysis of a sample of approximately 5.5 million sessions, we combine a learned classification of user intent with a classification of O*NET work activities done with M365 Copilot Chat. We find that M365 Copilot is emerging as an everyday assistant for knowledge work: writing dominates, but users also rely on it for information retrieval, analysis, decision making and strategizing, and evaluating and diagnosing programs and systems, among others. Information seeking tasks remain common, but time trends suggest a relative shift away from ``chat as search'' and toward content and communication-related work. Comparisons across occupational groupings and to work done in the labor market further show that usage is broad but uneven, where the relative share of work done with M365 Copilot Chat cuts across jobs in some cases and is occupation-specific in others. Areas of relative underrepresentation in the labor market suggest the next frontier for enterprise AI adoption.",
+    "url": "https://arxiv.org/abs/2605.23958"
+  },
+  {
+    "id": "2606.19118",
+    "kind": "replaced",
+    "title": "Solar power and neighbours dominate European electricity price variation: an analysis using XAI",
+    "authors": "Antoine Pesenti and Aidan O'Sullivan",
+    "cats": [
+      "cs.AI",
+      "cs.LG",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "The European electricity market is a deeply interconnected system made up of 49 bidding zones spanning 36 countries, where each bidding zone settles at its own price. The complex interactions between neighbouring bidding zones mean that understanding drivers of electricity price variation in any one bidding zone requires an analysis of its connected neighbours as well as an understanding of the zone's own generation mix. In this work, we present the first analysis to deploy deep neural networks and explainable AI methods across 39 of these bidding zones to understand the drivers of price variation across each bidding zone. Training an individual model for each bidding zone using features from its connected neighbours, we are able to model the relationship between price and the real-time conditions driving the market. Our results show that the prices in many bidding zones are heavily influenced by neighbours, that renewables despite being small components of the mix are leading contributors to the variation in prices, particularly solar. We also identify a number of bidding zones where electricity prices are primarily driven by gas prices. These results show that the European electricity market is currently in a state of flux with two regimes, renewables driven bidding zones and gas driven bidding zones co-existing within the same system.",
+    "url": "https://arxiv.org/abs/2606.19118"
+  },
+  {
+    "id": "2609.37820",
+    "kind": "replaced",
+    "title": "Information Games: Strategic Repositioning in Language-Model Representations",
+    "authors": "Marcus Gawronsky, Chun-Sung Huang",
+    "cats": [
+      "q-fin.CP",
+      "econ.GN",
+      "q-fin.EC"
+    ],
+    "abstract": "Product-market competition can draw rival firms into the same activities or push them apart, with opposing consequences for shareholder risk. We model multi-business firms choosing how to reallocate fixed capital across activities under proportional divisional moving costs, peer complementarity, and market-wide crowding, translating the equilibrium directly into portfolio-risk units to show when rivals converge or separate. Across 100 U.S.-listed equities over 7 annual transitions (2018-2025, anchored from 2017), corporate coverage tilts toward recently rewarded cross-sector themes in fixed-reference and cross-sector specifications while rolling aggregate estimates are borderline. Realized factor betas and long-term return correlations move far less than static levels predict, rejecting reliability-adjusted parity in six of seven tests, whereas dynamic panels show strong contemporaneous peer comovement and little crowding repulsion. Corporate narratives therefore adapt faster than underlying risk exposures, even as major restructurings register clearly in peer networks.",
+    "url": "https://arxiv.org/abs/2609.37820"
+  }
+]
