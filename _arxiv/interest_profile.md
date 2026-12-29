@@ -41,10 +41,12 @@ Sources: pbousquet.com (research list, Dec 2026) and github.com/paulbousquet/pap
 - Finance/OR/physics papers cross-listed to econ, LLM-as-participant experiments, crypto
 
 ## Threshold
-Flag if score >= 6. Scores only; no written reasons on the page. Revisions can be flagged like any other listing.
+Flag if score >= 6 and not marked low confidence. Scores only; no written reasons on the page. Revisions can be flagged like any other listing.
 
 ## Calibration and storage
-Use a direct integer 0–10 rating based on the abstract; never add subscores, apply a quota, or use publication type and prestige as a multiplier. A 6 means worth opening, not necessarily central to active work. Keep the original site design and the original new/cross-list/revision sections; flag anything rated 6 or above. Rate every distinct ID; no abstract means 0–3 and never flag. Save `{"rubric":"ten-point-v1","papers":{"<id>":{"score":6}}}`. All rows must have a single score; no public reasons or feedback.
+Use a direct integer 0–10 rating based on the abstract; never add subscores, apply a quota, or use publication type and prestige as a multiplier. A 6 means there is a concrete reason to open an adjacent paper. A 7 requires a clearly transferable result or a close fit to a research question; a shared method or topic alone does not qualify. Keep the original site design and listing sections. Rate every distinct ID; no abstract means 0–3 and never flag. Save `{"rubric":"ten-point-v1","papers":{"<id>":{"score":6}}}`. All rows must have a single score; no public reasons or feedback.
+
+Judge relevance separately from confidence in the contribution. If the relevance score is 6 or higher but the paper provides too little credible support for its central claim, add the optional boolean `"low_confidence":true` to its score row. For example, a model decomposition may attribute effects to channels that change with an arbitrary calculation convention, or an ambitious empirical claim may lack an informative benchmark. Use the separate section only when the weakness is concrete, not for every adjacent or unflagged paper. Do not infer AI authorship from style. Omit this field for title-only records.
 
 Concrete 6 anchors: serious contamination bias, regression weights, or misspecification for multi-valued/continuous treatments even in a cross-sectional application; empirical measurement error from LLM or automated labeling when the paper quantifies error and downstream inferential bias. Generic AI, transformer theory, or literature-review automation without measurement/identification is not an automatic flag.
 

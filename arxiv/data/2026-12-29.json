@@ -552,19 +552,6 @@
   "url": "https://arxiv.org/abs/2612.00350"
  },
  {
-  "id": "2612.31778",
-  "kind": "replaced",
-  "title": "Any-One Robust Treatment Effect Estimation with Higher-Order Neyman Orthogonality",
-  "authors": "Rivka Lipkovitz",
-  "cats": [
-   "econ.EM",
-   "math.ST",
-   "stat.TH"
-  ],
-  "abstract": "There are many empirical settings where a unit is treated only when $C$ conditions are satisfied, such as difference-in-differences ($C=2$) and triple-difference ($C=3$) designs. Researchers typically estimate the average treatment effect on the treated (ATT) using linear regressions, which can be biased if the functional form is misspecified. I develop a semiparametric estimation framework for these settings that combines an outcome regression with $C$ condition-specific density-ratio weights, each analogous to an inverse propensity weight. This framework nests many common estimators, including double/debiased machine learning and difference-in-differences estimators. Under appropriate restrictions on the outcome model and density ratios, the resulting estimator is any-one robust, meaning it is consistent if any one of the $C+1$ nuisance functions is correctly specified. Moreover, its score is Neyman orthogonal of order $C$, which allows for root-$n$ inference if the product of the $C+1$ nuisance estimation errors shrinks faster than $1/\\sqrt{n}$. In a simulation with slowly converging random forests, the estimator achieves near-nominal coverage, while a first-order Neyman orthogonal estimator does not. In an application to the USPTO's 2020 switch to automated examiner assignment, I estimate an increase in examiner specialization approximately 40% smaller than the difference-in-differences estimate.",
-  "url": "https://arxiv.org/abs/2612.31778"
- },
- {
   "id": "2612.33933",
   "kind": "replaced",
   "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference",

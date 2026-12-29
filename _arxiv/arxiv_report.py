@@ -205,14 +205,19 @@ def score_items(items, scores):
             raise ValueError('ten-point scores must cover every arXiv ID exactly once')
         for item in items:
             row = papers[item['id']]
-            if not isinstance(row, dict) or set(row) != {'score'}:
-                raise ValueError('each ten-point row must contain score only')
+            if not isinstance(row, dict) or 'score' not in row or set(row) - {'score', 'low_confidence'}:
+                raise ValueError('each ten-point row must contain score and optionally low_confidence')
             val = row['score']
+            low_confidence = row.get('low_confidence', False)
+            if type(low_confidence) is not bool:
+                raise ValueError('low_confidence must be a boolean')
             if type(val) is not int or not 0 <= val <= 10:
                 raise ValueError('score must be an integer 0–10')
             if not item['abstract'] and val > 3:
                 raise ValueError('title-only score must not exceed 3')
-            item.update(score=val, flag=val >= 6)
+            if low_confidence and val < 6:
+                raise ValueError('low_confidence requires a relevance score of at least 6')
+            item.update(score=val, flag=val >= 6 and not low_confidence, low_confidence=low_confidence)
         return 'ten-point-v1'
     if set(scores) != {'rubric', 'papers'} or scores['rubric'] != 'v1' or not isinstance(scores['papers'], dict):
         raise ValueError('expected v1 rubric with a papers object')
@@ -283,11 +288,15 @@ def card(it, flagged):
 def page(day, items, days, rubric):
     cutoff = 7 if rubric == 'v1' else 6
     flagged = sorted([i for i in items if i['flag']], key=lambda i: -i['score'])
-    rest = [i for i in items if i not in flagged]
+    low_confidence = sorted([i for i in items if i.get('low_confidence')], key=lambda i: -i['score'])
+    rest = [i for i in items if not i['flag'] and not i.get('low_confidence')]
     nice = lambda d: datetime.date.fromisoformat(d).strftime('%a %b %-d')
     tabs = ''.join(f'<a class="{"on" if d == day else ""}" href="{d}.html">{nice(d)}</a>' for d in days)
     n = {k: sum(i['kind'] == k for i in items) for k in ('new', 'cross', 'replaced')}
     body = [f'<h2>Flagged ({len(flagged)})</h2>' + (''.join(card(i, True) for i in flagged) or '<p>Nothing cleared the bar today.</p>')]
+    if low_confidence:
+        body.append(f'<h2>Relevant, but low confidence ({len(low_confidence)})</h2>'
+                    + ''.join(card(i, False) for i in low_confidence))
     for k, lab in (('new', 'New'), ('cross', 'Cross-lists'), ('replaced', 'Revisions')):
         xs = [i for i in rest if i['kind'] == k]
         if xs:
