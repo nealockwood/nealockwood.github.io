@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:41:16.457646+00:00",
+  "generatedAt": "2027-01-01T19:49:36.032624+00:00",
   "startWeek": 31,
   "maxWeek": 54,
   "source": "AEA JOE native XLS result sets",
@@ -28,15 +28,16 @@
     "joe_resultset_2025-01.xlsx",
     "joe_resultset_2025-02.xlsx",
     "joe_resultset_2026-01.xlsx",
-    "joe_resultset_2026-02.xlsx"
+    "joe_resultset_2026-02.xlsx",
+    "joe_resultset_2027-02.xlsx"
   ],
   "categories": [
     {
       "id": "all",
       "title": "All postings",
-      "observations": 20227,
-      "latestYearTotal": 973,
-      "latestWeek": 52,
+      "observations": 21122,
+      "latestYearTotal": 1868,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -1695,140 +1696,146 @@
         },
         {
           "year": 2026,
-          "total": 973,
-          "latestWeek": 52,
+          "total": 1868,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 34.0,
-              "cumulative": 34.0,
-              "rolling4": 34.0
+              "count": 61.0,
+              "cumulative": 61.0,
+              "rolling4": 61.0
             },
             {
               "week": 32,
-              "count": 13.0,
-              "cumulative": 47.0,
-              "rolling4": 47.0
+              "count": 23.0,
+              "cumulative": 84.0,
+              "rolling4": 84.0
             },
             {
               "week": 33,
-              "count": 33.0,
-              "cumulative": 80.0,
-              "rolling4": 80.0
+              "count": 64.0,
+              "cumulative": 148.0,
+              "rolling4": 148.0
             },
             {
               "week": 34,
-              "count": 24.0,
-              "cumulative": 104.0,
-              "rolling4": 104.0
+              "count": 47.0,
+              "cumulative": 195.0,
+              "rolling4": 195.0
             },
             {
               "week": 35,
-              "count": 32.0,
-              "cumulative": 136.0,
-              "rolling4": 102.0
+              "count": 57.0,
+              "cumulative": 252.0,
+              "rolling4": 191.0
             },
             {
               "week": 36,
-              "count": 37.0,
-              "cumulative": 173.0,
-              "rolling4": 126.0
+              "count": 68.0,
+              "cumulative": 320.0,
+              "rolling4": 236.0
             },
             {
               "week": 37,
-              "count": 44.0,
-              "cumulative": 217.0,
-              "rolling4": 137.0
+              "count": 86.0,
+              "cumulative": 406.0,
+              "rolling4": 258.0
             },
             {
               "week": 38,
-              "count": 50.0,
-              "cumulative": 267.0,
-              "rolling4": 163.0
+              "count": 92.0,
+              "cumulative": 498.0,
+              "rolling4": 303.0
             },
             {
               "week": 39,
-              "count": 89.0,
-              "cumulative": 356.0,
-              "rolling4": 220.0
+              "count": 167.0,
+              "cumulative": 665.0,
+              "rolling4": 413.0
             },
             {
               "week": 40,
-              "count": 72.0,
-              "cumulative": 428.0,
-              "rolling4": 255.0
+              "count": 137.0,
+              "cumulative": 802.0,
+              "rolling4": 482.0
             },
             {
               "week": 41,
-              "count": 69.0,
-              "cumulative": 497.0,
-              "rolling4": 280.0
+              "count": 126.0,
+              "cumulative": 928.0,
+              "rolling4": 522.0
             },
             {
               "week": 42,
-              "count": 81.0,
-              "cumulative": 578.0,
-              "rolling4": 311.0
+              "count": 152.0,
+              "cumulative": 1080.0,
+              "rolling4": 582.0
             },
             {
               "week": 43,
-              "count": 69.0,
-              "cumulative": 647.0,
-              "rolling4": 291.0
+              "count": 128.0,
+              "cumulative": 1208.0,
+              "rolling4": 543.0
             },
             {
               "week": 44,
-              "count": 66.0,
-              "cumulative": 713.0,
-              "rolling4": 285.0
+              "count": 125.0,
+              "cumulative": 1333.0,
+              "rolling4": 531.0
             },
             {
               "week": 45,
-              "count": 48.0,
-              "cumulative": 761.0,
-              "rolling4": 264.0
+              "count": 91.0,
+              "cumulative": 1424.0,
+              "rolling4": 496.0
             },
             {
               "week": 46,
-              "count": 43.0,
-              "cumulative": 804.0,
-              "rolling4": 226.0
+              "count": 84.0,
+              "cumulative": 1508.0,
+              "rolling4": 428.0
             },
             {
               "week": 47,
-              "count": 54.0,
-              "cumulative": 858.0,
-              "rolling4": 211.0
+              "count": 103.0,
+              "cumulative": 1611.0,
+              "rolling4": 403.0
             },
             {
               "week": 48,
-              "count": 18.0,
-              "cumulative": 876.0,
-              "rolling4": 163.0
+              "count": 34.0,
+              "cumulative": 1645.0,
+              "rolling4": 312.0
             },
             {
               "week": 49,
-              "count": 39.0,
-              "cumulative": 915.0,
-              "rolling4": 154.0
+              "count": 77.0,
+              "cumulative": 1722.0,
+              "rolling4": 298.0
             },
             {
               "week": 50,
-              "count": 28.0,
-              "cumulative": 943.0,
-              "rolling4": 139.0
+              "count": 56.0,
+              "cumulative": 1778.0,
+              "rolling4": 270.0
             },
             {
               "week": 51,
-              "count": 13.0,
-              "cumulative": 956.0,
-              "rolling4": 98.0
+              "count": 26.0,
+              "cumulative": 1804.0,
+              "rolling4": 193.0
             },
             {
               "week": 52,
-              "count": 17.0,
-              "cumulative": 973.0,
-              "rolling4": 97.0
+              "count": 34.0,
+              "cumulative": 1838.0,
+              "rolling4": 193.0
+            },
+            {
+              "week": 53,
+              "count": 30.0,
+              "cumulative": 1868.0,
+              "rolling4": 146.0
             }
           ]
         }
@@ -1838,9 +1845,9 @@
     {
       "id": "us_tenure",
       "title": "US tenure track",
-      "observations": 6999,
-      "latestYearTotal": 359,
-      "latestWeek": 52,
+      "observations": 7334,
+      "latestYearTotal": 694,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -3475,140 +3482,146 @@
         },
         {
           "year": 2026,
-          "total": 359,
-          "latestWeek": 52,
+          "total": 694,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 16.0,
-              "cumulative": 16.0,
-              "rolling4": 16.0
+              "count": 28.0,
+              "cumulative": 28.0,
+              "rolling4": 28.0
             },
             {
               "week": 32,
-              "count": 6.0,
-              "cumulative": 22.0,
-              "rolling4": 22.0
+              "count": 12.0,
+              "cumulative": 40.0,
+              "rolling4": 40.0
             },
             {
               "week": 33,
-              "count": 13.0,
-              "cumulative": 35.0,
-              "rolling4": 35.0
-            },
-            {
-              "week": 34,
-              "count": 12.0,
-              "cumulative": 47.0,
-              "rolling4": 47.0
-            },
-            {
-              "week": 35,
-              "count": 11.0,
-              "cumulative": 58.0,
-              "rolling4": 42.0
-            },
-            {
-              "week": 36,
-              "count": 17.0,
-              "cumulative": 75.0,
-              "rolling4": 53.0
-            },
-            {
-              "week": 37,
-              "count": 16.0,
-              "cumulative": 91.0,
-              "rolling4": 56.0
-            },
-            {
-              "week": 38,
-              "count": 21.0,
-              "cumulative": 112.0,
+              "count": 25.0,
+              "cumulative": 65.0,
               "rolling4": 65.0
             },
             {
+              "week": 34,
+              "count": 23.0,
+              "cumulative": 88.0,
+              "rolling4": 88.0
+            },
+            {
+              "week": 35,
+              "count": 20.0,
+              "cumulative": 108.0,
+              "rolling4": 80.0
+            },
+            {
+              "week": 36,
+              "count": 33.0,
+              "cumulative": 141.0,
+              "rolling4": 101.0
+            },
+            {
+              "week": 37,
+              "count": 32.0,
+              "cumulative": 173.0,
+              "rolling4": 108.0
+            },
+            {
+              "week": 38,
+              "count": 41.0,
+              "cumulative": 214.0,
+              "rolling4": 126.0
+            },
+            {
               "week": 39,
-              "count": 46.0,
-              "cumulative": 158.0,
-              "rolling4": 100.0
+              "count": 88.0,
+              "cumulative": 302.0,
+              "rolling4": 194.0
             },
             {
               "week": 40,
-              "count": 27.0,
-              "cumulative": 185.0,
-              "rolling4": 110.0
+              "count": 53.0,
+              "cumulative": 355.0,
+              "rolling4": 214.0
             },
             {
               "week": 41,
-              "count": 36.0,
-              "cumulative": 221.0,
-              "rolling4": 130.0
+              "count": 65.0,
+              "cumulative": 420.0,
+              "rolling4": 247.0
             },
             {
               "week": 42,
-              "count": 35.0,
-              "cumulative": 256.0,
-              "rolling4": 144.0
+              "count": 70.0,
+              "cumulative": 490.0,
+              "rolling4": 276.0
             },
             {
               "week": 43,
-              "count": 23.0,
-              "cumulative": 279.0,
-              "rolling4": 121.0
+              "count": 44.0,
+              "cumulative": 534.0,
+              "rolling4": 232.0
             },
             {
               "week": 44,
-              "count": 20.0,
-              "cumulative": 299.0,
-              "rolling4": 114.0
+              "count": 40.0,
+              "cumulative": 574.0,
+              "rolling4": 219.0
             },
             {
               "week": 45,
-              "count": 15.0,
-              "cumulative": 314.0,
-              "rolling4": 93.0
+              "count": 28.0,
+              "cumulative": 602.0,
+              "rolling4": 182.0
             },
             {
               "week": 46,
-              "count": 9.0,
-              "cumulative": 323.0,
-              "rolling4": 67.0
+              "count": 18.0,
+              "cumulative": 620.0,
+              "rolling4": 130.0
             },
             {
               "week": 47,
-              "count": 12.0,
-              "cumulative": 335.0,
-              "rolling4": 56.0
+              "count": 23.0,
+              "cumulative": 643.0,
+              "rolling4": 109.0
             },
             {
               "week": 48,
-              "count": 3.0,
-              "cumulative": 338.0,
-              "rolling4": 39.0
+              "count": 5.0,
+              "cumulative": 648.0,
+              "rolling4": 74.0
             },
             {
               "week": 49,
-              "count": 7.0,
-              "cumulative": 345.0,
-              "rolling4": 31.0
+              "count": 14.0,
+              "cumulative": 662.0,
+              "rolling4": 60.0
             },
             {
               "week": 50,
-              "count": 5.0,
-              "cumulative": 350.0,
-              "rolling4": 27.0
+              "count": 10.0,
+              "cumulative": 672.0,
+              "rolling4": 52.0
             },
             {
               "week": 51,
-              "count": 6.0,
-              "cumulative": 356.0,
-              "rolling4": 21.0
+              "count": 12.0,
+              "cumulative": 684.0,
+              "rolling4": 41.0
             },
             {
               "week": 52,
-              "count": 3.0,
-              "cumulative": 359.0,
-              "rolling4": 21.0
+              "count": 6.0,
+              "cumulative": 690.0,
+              "rolling4": 42.0
+            },
+            {
+              "week": 53,
+              "count": 4.0,
+              "cumulative": 694.0,
+              "rolling4": 32.0
             }
           ]
         }
@@ -3618,9 +3631,9 @@
     {
       "id": "finance",
       "title": "Finance",
-      "observations": 2665,
-      "latestYearTotal": 170,
-      "latestWeek": 52,
+      "observations": 2808,
+      "latestYearTotal": 313,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -5153,140 +5166,146 @@
         },
         {
           "year": 2026,
-          "total": 170,
-          "latestWeek": 52,
+          "total": 313,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 3.0,
-              "cumulative": 3.0,
-              "rolling4": 3.0
+              "count": 6.0,
+              "cumulative": 6.0,
+              "rolling4": 6.0
             },
             {
               "week": 32,
-              "count": 2.0,
-              "cumulative": 5.0,
-              "rolling4": 5.0
+              "count": 4.0,
+              "cumulative": 10.0,
+              "rolling4": 10.0
             },
             {
               "week": 33,
-              "count": 2.0,
-              "cumulative": 7.0,
-              "rolling4": 7.0
+              "count": 4.0,
+              "cumulative": 14.0,
+              "rolling4": 14.0
             },
             {
               "week": 34,
-              "count": 5.0,
-              "cumulative": 12.0,
-              "rolling4": 12.0
+              "count": 10.0,
+              "cumulative": 24.0,
+              "rolling4": 24.0
             },
             {
               "week": 35,
-              "count": 3.0,
-              "cumulative": 15.0,
-              "rolling4": 12.0
+              "count": 5.0,
+              "cumulative": 29.0,
+              "rolling4": 23.0
             },
             {
               "week": 36,
-              "count": 3.0,
-              "cumulative": 18.0,
-              "rolling4": 13.0
+              "count": 6.0,
+              "cumulative": 35.0,
+              "rolling4": 25.0
             },
             {
               "week": 37,
-              "count": 6.0,
-              "cumulative": 24.0,
-              "rolling4": 17.0
+              "count": 11.0,
+              "cumulative": 46.0,
+              "rolling4": 32.0
             },
             {
               "week": 38,
-              "count": 12.0,
-              "cumulative": 36.0,
-              "rolling4": 24.0
+              "count": 19.0,
+              "cumulative": 65.0,
+              "rolling4": 41.0
             },
             {
               "week": 39,
-              "count": 18.0,
-              "cumulative": 54.0,
-              "rolling4": 39.0
-            },
-            {
-              "week": 40,
-              "count": 19.0,
-              "cumulative": 73.0,
-              "rolling4": 55.0
-            },
-            {
-              "week": 41,
-              "count": 20.0,
-              "cumulative": 93.0,
-              "rolling4": 69.0
-            },
-            {
-              "week": 42,
-              "count": 10.0,
-              "cumulative": 103.0,
+              "count": 31.0,
+              "cumulative": 96.0,
               "rolling4": 67.0
             },
             {
+              "week": 40,
+              "count": 35.0,
+              "cumulative": 131.0,
+              "rolling4": 96.0
+            },
+            {
+              "week": 41,
+              "count": 36.0,
+              "cumulative": 167.0,
+              "rolling4": 121.0
+            },
+            {
+              "week": 42,
+              "count": 17.0,
+              "cumulative": 184.0,
+              "rolling4": 119.0
+            },
+            {
               "week": 43,
-              "count": 7.0,
-              "cumulative": 110.0,
-              "rolling4": 56.0
+              "count": 11.0,
+              "cumulative": 195.0,
+              "rolling4": 99.0
             },
             {
               "week": 44,
-              "count": 7.0,
-              "cumulative": 117.0,
-              "rolling4": 44.0
+              "count": 13.0,
+              "cumulative": 208.0,
+              "rolling4": 77.0
             },
             {
               "week": 45,
-              "count": 7.0,
-              "cumulative": 124.0,
-              "rolling4": 31.0
+              "count": 13.0,
+              "cumulative": 221.0,
+              "rolling4": 54.0
             },
             {
               "week": 46,
-              "count": 12.0,
-              "cumulative": 136.0,
-              "rolling4": 33.0
+              "count": 23.0,
+              "cumulative": 244.0,
+              "rolling4": 60.0
             },
             {
               "week": 47,
-              "count": 8.0,
-              "cumulative": 144.0,
-              "rolling4": 34.0
+              "count": 15.0,
+              "cumulative": 259.0,
+              "rolling4": 64.0
             },
             {
               "week": 48,
-              "count": 3.0,
-              "cumulative": 147.0,
-              "rolling4": 30.0
+              "count": 5.0,
+              "cumulative": 264.0,
+              "rolling4": 56.0
             },
             {
               "week": 49,
-              "count": 12.0,
-              "cumulative": 159.0,
-              "rolling4": 35.0
+              "count": 23.0,
+              "cumulative": 287.0,
+              "rolling4": 66.0
             },
             {
               "week": 50,
-              "count": 7.0,
-              "cumulative": 166.0,
-              "rolling4": 30.0
+              "count": 14.0,
+              "cumulative": 301.0,
+              "rolling4": 57.0
             },
             {
               "week": 51,
-              "count": 2.0,
-              "cumulative": 168.0,
-              "rolling4": 24.0
+              "count": 4.0,
+              "cumulative": 305.0,
+              "rolling4": 46.0
             },
             {
               "week": 52,
-              "count": 2.0,
-              "cumulative": 170.0,
-              "rolling4": 23.0
+              "count": 4.0,
+              "cumulative": 309.0,
+              "rolling4": 45.0
+            },
+            {
+              "week": 53,
+              "count": 4.0,
+              "cumulative": 313.0,
+              "rolling4": 26.0
             }
           ]
         }
@@ -5296,9 +5315,9 @@
     {
       "id": "jel_e",
       "title": "JEL E",
-      "observations": 2857,
-      "latestYearTotal": 155,
-      "latestWeek": 52,
+      "observations": 2995,
+      "latestYearTotal": 293,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -6819,128 +6838,134 @@
         },
         {
           "year": 2026,
-          "total": 155,
-          "latestWeek": 52,
+          "total": 293,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 2.0,
-              "cumulative": 2.0,
-              "rolling4": 2.0
+              "count": 4.0,
+              "cumulative": 4.0,
+              "rolling4": 4.0
             },
             {
               "week": 33,
-              "count": 7.0,
-              "cumulative": 9.0,
-              "rolling4": 9.0
+              "count": 14.0,
+              "cumulative": 18.0,
+              "rolling4": 18.0
             },
             {
               "week": 34,
-              "count": 2.0,
-              "cumulative": 11.0,
-              "rolling4": 11.0
-            },
-            {
-              "week": 35,
-              "count": 1.0,
-              "cumulative": 12.0,
-              "rolling4": 12.0
-            },
-            {
-              "week": 36,
-              "count": 7.0,
-              "cumulative": 19.0,
-              "rolling4": 17.0
-            },
-            {
-              "week": 37,
-              "count": 8.0,
-              "cumulative": 27.0,
-              "rolling4": 18.0
-            },
-            {
-              "week": 38,
-              "count": 11.0,
-              "cumulative": 38.0,
-              "rolling4": 27.0
-            },
-            {
-              "week": 39,
-              "count": 12.0,
-              "cumulative": 50.0,
-              "rolling4": 38.0
-            },
-            {
-              "week": 40,
-              "count": 18.0,
-              "cumulative": 68.0,
-              "rolling4": 49.0
-            },
-            {
-              "week": 41,
-              "count": 16.0,
-              "cumulative": 84.0,
-              "rolling4": 57.0
-            },
-            {
-              "week": 42,
-              "count": 20.0,
-              "cumulative": 104.0,
-              "rolling4": 66.0
-            },
-            {
-              "week": 43,
-              "count": 12.0,
-              "cumulative": 116.0,
-              "rolling4": 66.0
-            },
-            {
-              "week": 44,
-              "count": 7.0,
-              "cumulative": 123.0,
-              "rolling4": 55.0
-            },
-            {
-              "week": 45,
-              "count": 6.0,
-              "cumulative": 129.0,
-              "rolling4": 45.0
-            },
-            {
-              "week": 46,
-              "count": 3.0,
-              "cumulative": 132.0,
-              "rolling4": 28.0
-            },
-            {
-              "week": 47,
-              "count": 6.0,
-              "cumulative": 138.0,
+              "count": 4.0,
+              "cumulative": 22.0,
               "rolling4": 22.0
             },
             {
+              "week": 35,
+              "count": 2.0,
+              "cumulative": 24.0,
+              "rolling4": 24.0
+            },
+            {
+              "week": 36,
+              "count": 13.0,
+              "cumulative": 37.0,
+              "rolling4": 33.0
+            },
+            {
+              "week": 37,
+              "count": 16.0,
+              "cumulative": 53.0,
+              "rolling4": 35.0
+            },
+            {
+              "week": 38,
+              "count": 18.0,
+              "cumulative": 71.0,
+              "rolling4": 49.0
+            },
+            {
+              "week": 39,
+              "count": 22.0,
+              "cumulative": 93.0,
+              "rolling4": 69.0
+            },
+            {
+              "week": 40,
+              "count": 33.0,
+              "cumulative": 126.0,
+              "rolling4": 89.0
+            },
+            {
+              "week": 41,
+              "count": 30.0,
+              "cumulative": 156.0,
+              "rolling4": 103.0
+            },
+            {
+              "week": 42,
+              "count": 38.0,
+              "cumulative": 194.0,
+              "rolling4": 123.0
+            },
+            {
+              "week": 43,
+              "count": 23.0,
+              "cumulative": 217.0,
+              "rolling4": 124.0
+            },
+            {
+              "week": 44,
+              "count": 12.0,
+              "cumulative": 229.0,
+              "rolling4": 103.0
+            },
+            {
+              "week": 45,
+              "count": 11.0,
+              "cumulative": 240.0,
+              "rolling4": 84.0
+            },
+            {
+              "week": 46,
+              "count": 6.0,
+              "cumulative": 246.0,
+              "rolling4": 52.0
+            },
+            {
+              "week": 47,
+              "count": 12.0,
+              "cumulative": 258.0,
+              "rolling4": 41.0
+            },
+            {
               "week": 48,
-              "count": 3.0,
-              "cumulative": 141.0,
-              "rolling4": 18.0
+              "count": 5.0,
+              "cumulative": 263.0,
+              "rolling4": 34.0
             },
             {
               "week": 49,
-              "count": 4.0,
-              "cumulative": 145.0,
-              "rolling4": 16.0
+              "count": 8.0,
+              "cumulative": 271.0,
+              "rolling4": 31.0
             },
             {
               "week": 50,
-              "count": 5.0,
-              "cumulative": 150.0,
-              "rolling4": 18.0
+              "count": 10.0,
+              "cumulative": 281.0,
+              "rolling4": 35.0
             },
             {
               "week": 52,
-              "count": 5.0,
-              "cumulative": 155.0,
-              "rolling4": 17.0
+              "count": 10.0,
+              "cumulative": 291.0,
+              "rolling4": 33.0
+            },
+            {
+              "week": 53,
+              "count": 2.0,
+              "cumulative": 293.0,
+              "rolling4": 30.0
             }
           ]
         }
@@ -6950,9 +6975,9 @@
     {
       "id": "jel_c",
       "title": "JEL C",
-      "observations": 2755,
-      "latestYearTotal": 122,
-      "latestWeek": 52,
+      "observations": 2872,
+      "latestYearTotal": 239,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -8545,140 +8570,146 @@
         },
         {
           "year": 2026,
-          "total": 122,
-          "latestWeek": 52,
+          "total": 239,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 3.0,
-              "cumulative": 3.0,
-              "rolling4": 3.0
+              "count": 6.0,
+              "cumulative": 6.0,
+              "rolling4": 6.0
             },
             {
               "week": 32,
-              "count": 2.0,
-              "cumulative": 5.0,
-              "rolling4": 5.0
-            },
-            {
-              "week": 33,
               "count": 3.0,
-              "cumulative": 8.0,
-              "rolling4": 8.0
-            },
-            {
-              "week": 34,
-              "count": 1.0,
               "cumulative": 9.0,
               "rolling4": 9.0
             },
             {
+              "week": 33,
+              "count": 6.0,
+              "cumulative": 15.0,
+              "rolling4": 15.0
+            },
+            {
+              "week": 34,
+              "count": 2.0,
+              "cumulative": 17.0,
+              "rolling4": 17.0
+            },
+            {
               "week": 35,
-              "count": 3.0,
-              "cumulative": 12.0,
-              "rolling4": 9.0
+              "count": 6.0,
+              "cumulative": 23.0,
+              "rolling4": 17.0
             },
             {
               "week": 36,
-              "count": 6.0,
-              "cumulative": 18.0,
-              "rolling4": 13.0
+              "count": 12.0,
+              "cumulative": 35.0,
+              "rolling4": 26.0
             },
             {
               "week": 37,
-              "count": 4.0,
-              "cumulative": 22.0,
-              "rolling4": 14.0
-            },
-            {
-              "week": 38,
               "count": 8.0,
-              "cumulative": 30.0,
-              "rolling4": 21.0
-            },
-            {
-              "week": 39,
-              "count": 9.0,
-              "cumulative": 39.0,
-              "rolling4": 27.0
-            },
-            {
-              "week": 40,
-              "count": 6.0,
-              "cumulative": 45.0,
-              "rolling4": 27.0
-            },
-            {
-              "week": 41,
-              "count": 12.0,
-              "cumulative": 57.0,
-              "rolling4": 35.0
-            },
-            {
-              "week": 42,
-              "count": 10.0,
-              "cumulative": 67.0,
-              "rolling4": 37.0
-            },
-            {
-              "week": 43,
-              "count": 13.0,
-              "cumulative": 80.0,
-              "rolling4": 41.0
-            },
-            {
-              "week": 44,
-              "count": 7.0,
-              "cumulative": 87.0,
-              "rolling4": 42.0
-            },
-            {
-              "week": 45,
-              "count": 3.0,
-              "cumulative": 90.0,
-              "rolling4": 33.0
-            },
-            {
-              "week": 46,
-              "count": 5.0,
-              "cumulative": 95.0,
+              "cumulative": 43.0,
               "rolling4": 28.0
             },
             {
+              "week": 38,
+              "count": 11.0,
+              "cumulative": 54.0,
+              "rolling4": 37.0
+            },
+            {
+              "week": 39,
+              "count": 16.0,
+              "cumulative": 70.0,
+              "rolling4": 47.0
+            },
+            {
+              "week": 40,
+              "count": 12.0,
+              "cumulative": 82.0,
+              "rolling4": 47.0
+            },
+            {
+              "week": 41,
+              "count": 21.0,
+              "cumulative": 103.0,
+              "rolling4": 60.0
+            },
+            {
+              "week": 42,
+              "count": 19.0,
+              "cumulative": 122.0,
+              "rolling4": 68.0
+            },
+            {
+              "week": 43,
+              "count": 26.0,
+              "cumulative": 148.0,
+              "rolling4": 78.0
+            },
+            {
+              "week": 44,
+              "count": 13.0,
+              "cumulative": 161.0,
+              "rolling4": 79.0
+            },
+            {
+              "week": 45,
+              "count": 6.0,
+              "cumulative": 167.0,
+              "rolling4": 64.0
+            },
+            {
+              "week": 46,
+              "count": 10.0,
+              "cumulative": 177.0,
+              "rolling4": 55.0
+            },
+            {
               "week": 47,
-              "count": 9.0,
-              "cumulative": 104.0,
-              "rolling4": 24.0
+              "count": 17.0,
+              "cumulative": 194.0,
+              "rolling4": 46.0
             },
             {
               "week": 48,
-              "count": 3.0,
-              "cumulative": 107.0,
-              "rolling4": 20.0
+              "count": 5.0,
+              "cumulative": 199.0,
+              "rolling4": 38.0
             },
             {
               "week": 49,
-              "count": 5.0,
-              "cumulative": 112.0,
-              "rolling4": 22.0
+              "count": 10.0,
+              "cumulative": 209.0,
+              "rolling4": 42.0
             },
             {
               "week": 50,
-              "count": 3.0,
-              "cumulative": 115.0,
-              "rolling4": 20.0
+              "count": 6.0,
+              "cumulative": 215.0,
+              "rolling4": 38.0
             },
             {
               "week": 51,
-              "count": 2.0,
-              "cumulative": 117.0,
-              "rolling4": 13.0
+              "count": 4.0,
+              "cumulative": 219.0,
+              "rolling4": 25.0
             },
             {
               "week": 52,
-              "count": 5.0,
-              "cumulative": 122.0,
-              "rolling4": 15.0
+              "count": 10.0,
+              "cumulative": 229.0,
+              "rolling4": 30.0
+            },
+            {
+              "week": 53,
+              "count": 10.0,
+              "cumulative": 239.0,
+              "rolling4": 30.0
             }
           ]
         }
@@ -8688,8 +8719,8 @@
     {
       "id": "fed",
       "title": "Fed / regulators",
-      "observations": 404,
-      "latestYearTotal": 21,
+      "observations": 418,
+      "latestYearTotal": 35,
       "latestWeek": 48,
       "years": [
         {
@@ -9635,74 +9666,74 @@
         },
         {
           "year": 2026,
-          "total": 21,
+          "total": 35,
           "latestWeek": 48,
           "rows": [
             {
               "week": 34,
-              "count": 5.0,
-              "cumulative": 5.0,
-              "rolling4": 5.0
-            },
-            {
-              "week": 36,
-              "count": 2.0,
-              "cumulative": 7.0,
-              "rolling4": 7.0
-            },
-            {
-              "week": 38,
-              "count": 2.0,
-              "cumulative": 9.0,
-              "rolling4": 9.0
-            },
-            {
-              "week": 39,
-              "count": 1.0,
+              "count": 10.0,
               "cumulative": 10.0,
               "rolling4": 10.0
             },
             {
+              "week": 36,
+              "count": 3.0,
+              "cumulative": 13.0,
+              "rolling4": 13.0
+            },
+            {
+              "week": 38,
+              "count": 3.0,
+              "cumulative": 16.0,
+              "rolling4": 16.0
+            },
+            {
+              "week": 39,
+              "count": 2.0,
+              "cumulative": 18.0,
+              "rolling4": 18.0
+            },
+            {
               "week": 41,
               "count": 1.0,
-              "cumulative": 11.0,
-              "rolling4": 6.0
+              "cumulative": 19.0,
+              "rolling4": 9.0
             },
             {
               "week": 42,
               "count": 2.0,
-              "cumulative": 13.0,
-              "rolling4": 6.0
+              "cumulative": 21.0,
+              "rolling4": 8.0
             },
             {
               "week": 43,
-              "count": 2.0,
-              "cumulative": 15.0,
-              "rolling4": 6.0
+              "count": 4.0,
+              "cumulative": 25.0,
+              "rolling4": 9.0
             },
             {
               "week": 45,
-              "count": 3.0,
-              "cumulative": 18.0,
-              "rolling4": 8.0
+              "count": 5.0,
+              "cumulative": 30.0,
+              "rolling4": 12.0
             },
             {
               "week": 46,
               "count": 1.0,
-              "cumulative": 19.0,
-              "rolling4": 8.0
+              "cumulative": 31.0,
+              "rolling4": 12.0
             },
             {
               "week": 47,
-              "count": 1.0,
-              "cumulative": 20.0,
-              "rolling4": 7.0
+              "count": 2.0,
+              "cumulative": 33.0,
+              "rolling4": 12.0
             },
             {
               "week": 48,
-              "count": 1.0,
-              "cumulative": 21.0,
-              "rolling4": 6.0
+              "count": 2.0,
+              "cumulative": 35.0,
+              "rolling4": 10.0
             }
           ]
         }
@@ -9712,9 +9743,9 @@
     {
       "id": "us",
       "title": "United States",
-      "observations": 13683,
-      "latestYearTotal": 653,
-      "latestWeek": 52,
+      "observations": 14283,
+      "latestYearTotal": 1253,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -11373,140 +11404,146 @@
         },
         {
           "year": 2026,
-          "total": 653,
-          "latestWeek": 52,
+          "total": 1253,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 29.0,
-              "cumulative": 29.0,
-              "rolling4": 29.0
+              "count": 51.0,
+              "cumulative": 51.0,
+              "rolling4": 51.0
             },
             {
               "week": 32,
-              "count": 9.0,
-              "cumulative": 38.0,
-              "rolling4": 38.0
+              "count": 18.0,
+              "cumulative": 69.0,
+              "rolling4": 69.0
             },
             {
               "week": 33,
-              "count": 23.0,
-              "cumulative": 61.0,
-              "rolling4": 61.0
+              "count": 45.0,
+              "cumulative": 114.0,
+              "rolling4": 114.0
             },
             {
               "week": 34,
-              "count": 21.0,
-              "cumulative": 82.0,
-              "rolling4": 82.0
+              "count": 41.0,
+              "cumulative": 155.0,
+              "rolling4": 155.0
             },
             {
               "week": 35,
-              "count": 27.0,
-              "cumulative": 109.0,
-              "rolling4": 80.0
+              "count": 48.0,
+              "cumulative": 203.0,
+              "rolling4": 152.0
             },
             {
               "week": 36,
-              "count": 26.0,
-              "cumulative": 135.0,
-              "rolling4": 97.0
+              "count": 47.0,
+              "cumulative": 250.0,
+              "rolling4": 181.0
             },
             {
               "week": 37,
-              "count": 33.0,
-              "cumulative": 168.0,
-              "rolling4": 107.0
+              "count": 64.0,
+              "cumulative": 314.0,
+              "rolling4": 200.0
             },
             {
               "week": 38,
-              "count": 36.0,
-              "cumulative": 204.0,
-              "rolling4": 122.0
+              "count": 68.0,
+              "cumulative": 382.0,
+              "rolling4": 227.0
             },
             {
               "week": 39,
-              "count": 68.0,
-              "cumulative": 272.0,
-              "rolling4": 163.0
+              "count": 126.0,
+              "cumulative": 508.0,
+              "rolling4": 305.0
             },
             {
               "week": 40,
-              "count": 42.0,
-              "cumulative": 314.0,
-              "rolling4": 179.0
+              "count": 81.0,
+              "cumulative": 589.0,
+              "rolling4": 339.0
             },
             {
               "week": 41,
-              "count": 48.0,
-              "cumulative": 362.0,
-              "rolling4": 194.0
+              "count": 88.0,
+              "cumulative": 677.0,
+              "rolling4": 363.0
             },
             {
               "week": 42,
-              "count": 50.0,
-              "cumulative": 412.0,
-              "rolling4": 208.0
+              "count": 95.0,
+              "cumulative": 772.0,
+              "rolling4": 390.0
             },
             {
               "week": 43,
-              "count": 40.0,
-              "cumulative": 452.0,
-              "rolling4": 180.0
+              "count": 74.0,
+              "cumulative": 846.0,
+              "rolling4": 338.0
             },
             {
               "week": 44,
-              "count": 45.0,
-              "cumulative": 497.0,
-              "rolling4": 183.0
+              "count": 86.0,
+              "cumulative": 932.0,
+              "rolling4": 343.0
             },
             {
               "week": 45,
-              "count": 28.0,
-              "cumulative": 525.0,
-              "rolling4": 163.0
+              "count": 53.0,
+              "cumulative": 985.0,
+              "rolling4": 308.0
             },
             {
               "week": 46,
-              "count": 31.0,
-              "cumulative": 556.0,
-              "rolling4": 144.0
+              "count": 60.0,
+              "cumulative": 1045.0,
+              "rolling4": 273.0
             },
             {
               "week": 47,
-              "count": 26.0,
-              "cumulative": 582.0,
-              "rolling4": 130.0
+              "count": 51.0,
+              "cumulative": 1096.0,
+              "rolling4": 250.0
             },
             {
               "week": 48,
-              "count": 11.0,
-              "cumulative": 593.0,
-              "rolling4": 96.0
+              "count": 20.0,
+              "cumulative": 1116.0,
+              "rolling4": 184.0
             },
             {
               "week": 49,
-              "count": 23.0,
-              "cumulative": 616.0,
-              "rolling4": 91.0
+              "count": 45.0,
+              "cumulative": 1161.0,
+              "rolling4": 176.0
             },
             {
               "week": 50,
-              "count": 17.0,
-              "cumulative": 633.0,
-              "rolling4": 77.0
+              "count": 34.0,
+              "cumulative": 1195.0,
+              "rolling4": 150.0
             },
             {
               "week": 51,
-              "count": 10.0,
-              "cumulative": 643.0,
-              "rolling4": 61.0
+              "count": 20.0,
+              "cumulative": 1215.0,
+              "rolling4": 119.0
             },
             {
               "week": 52,
-              "count": 10.0,
-              "cumulative": 653.0,
-              "rolling4": 60.0
+              "count": 20.0,
+              "cumulative": 1235.0,
+              "rolling4": 119.0
+            },
+            {
+              "week": 53,
+              "count": 18.0,
+              "cumulative": 1253.0,
+              "rolling4": 92.0
             }
           ]
         }
@@ -11516,9 +11553,9 @@
     {
       "id": "non_us",
       "title": "Non-US",
-      "observations": 6544,
-      "latestYearTotal": 320,
-      "latestWeek": 52,
+      "observations": 6839,
+      "latestYearTotal": 615,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -13147,140 +13184,146 @@
         },
         {
           "year": 2026,
-          "total": 320,
-          "latestWeek": 52,
+          "total": 615,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 5.0,
-              "cumulative": 5.0,
-              "rolling4": 5.0
+              "count": 10.0,
+              "cumulative": 10.0,
+              "rolling4": 10.0
             },
             {
               "week": 32,
-              "count": 4.0,
-              "cumulative": 9.0,
-              "rolling4": 9.0
+              "count": 5.0,
+              "cumulative": 15.0,
+              "rolling4": 15.0
             },
             {
               "week": 33,
-              "count": 10.0,
-              "cumulative": 19.0,
-              "rolling4": 19.0
+              "count": 19.0,
+              "cumulative": 34.0,
+              "rolling4": 34.0
             },
             {
               "week": 34,
-              "count": 3.0,
-              "cumulative": 22.0,
-              "rolling4": 22.0
+              "count": 6.0,
+              "cumulative": 40.0,
+              "rolling4": 40.0
             },
             {
               "week": 35,
-              "count": 5.0,
-              "cumulative": 27.0,
-              "rolling4": 22.0
+              "count": 9.0,
+              "cumulative": 49.0,
+              "rolling4": 39.0
             },
             {
               "week": 36,
-              "count": 11.0,
-              "cumulative": 38.0,
-              "rolling4": 29.0
+              "count": 21.0,
+              "cumulative": 70.0,
+              "rolling4": 55.0
             },
             {
               "week": 37,
-              "count": 11.0,
-              "cumulative": 49.0,
-              "rolling4": 30.0
+              "count": 22.0,
+              "cumulative": 92.0,
+              "rolling4": 58.0
             },
             {
               "week": 38,
-              "count": 14.0,
-              "cumulative": 63.0,
-              "rolling4": 41.0
-            },
-            {
-              "week": 39,
-              "count": 21.0,
-              "cumulative": 84.0,
-              "rolling4": 57.0
-            },
-            {
-              "week": 40,
-              "count": 30.0,
-              "cumulative": 114.0,
+              "count": 24.0,
+              "cumulative": 116.0,
               "rolling4": 76.0
             },
             {
+              "week": 39,
+              "count": 41.0,
+              "cumulative": 157.0,
+              "rolling4": 108.0
+            },
+            {
+              "week": 40,
+              "count": 56.0,
+              "cumulative": 213.0,
+              "rolling4": 143.0
+            },
+            {
               "week": 41,
-              "count": 21.0,
-              "cumulative": 135.0,
-              "rolling4": 86.0
+              "count": 38.0,
+              "cumulative": 251.0,
+              "rolling4": 159.0
             },
             {
               "week": 42,
-              "count": 31.0,
-              "cumulative": 166.0,
-              "rolling4": 103.0
+              "count": 57.0,
+              "cumulative": 308.0,
+              "rolling4": 192.0
             },
             {
               "week": 43,
-              "count": 29.0,
-              "cumulative": 195.0,
-              "rolling4": 111.0
+              "count": 54.0,
+              "cumulative": 362.0,
+              "rolling4": 205.0
             },
             {
               "week": 44,
-              "count": 21.0,
-              "cumulative": 216.0,
-              "rolling4": 102.0
+              "count": 39.0,
+              "cumulative": 401.0,
+              "rolling4": 188.0
             },
             {
               "week": 45,
-              "count": 20.0,
-              "cumulative": 236.0,
-              "rolling4": 101.0
+              "count": 38.0,
+              "cumulative": 439.0,
+              "rolling4": 188.0
             },
             {
               "week": 46,
-              "count": 12.0,
-              "cumulative": 248.0,
-              "rolling4": 82.0
+              "count": 24.0,
+              "cumulative": 463.0,
+              "rolling4": 155.0
             },
             {
               "week": 47,
-              "count": 28.0,
-              "cumulative": 276.0,
-              "rolling4": 81.0
+              "count": 52.0,
+              "cumulative": 515.0,
+              "rolling4": 153.0
             },
             {
               "week": 48,
-              "count": 7.0,
-              "cumulative": 283.0,
-              "rolling4": 67.0
+              "count": 14.0,
+              "cumulative": 529.0,
+              "rolling4": 128.0
             },
             {
               "week": 49,
-              "count": 16.0,
-              "cumulative": 299.0,
-              "rolling4": 63.0
+              "count": 32.0,
+              "cumulative": 561.0,
+              "rolling4": 122.0
             },
             {
               "week": 50,
-              "count": 11.0,
-              "cumulative": 310.0,
-              "rolling4": 62.0
+              "count": 22.0,
+              "cumulative": 583.0,
+              "rolling4": 120.0
             },
             {
               "week": 51,
-              "count": 3.0,
-              "cumulative": 313.0,
-              "rolling4": 37.0
+              "count": 6.0,
+              "cumulative": 589.0,
+              "rolling4": 74.0
             },
             {
               "week": 52,
-              "count": 7.0,
-              "cumulative": 320.0,
-              "rolling4": 37.0
+              "count": 14.0,
+              "cumulative": 603.0,
+              "rolling4": 74.0
+            },
+            {
+              "week": 53,
+              "count": 12.0,
+              "cumulative": 615.0,
+              "rolling4": 54.0
             }
           ]
         }
@@ -13290,9 +13333,9 @@
     {
       "id": "tenure",
       "title": "Tenure track",
-      "observations": 11750,
-      "latestYearTotal": 609,
-      "latestWeek": 52,
+      "observations": 12316,
+      "latestYearTotal": 1175,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -14945,140 +14988,146 @@
         },
         {
           "year": 2026,
-          "total": 609,
-          "latestWeek": 52,
+          "total": 1175,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 21.0,
-              "cumulative": 21.0,
-              "rolling4": 21.0
+              "count": 38.0,
+              "cumulative": 38.0,
+              "rolling4": 38.0
             },
             {
               "week": 32,
-              "count": 9.0,
-              "cumulative": 30.0,
-              "rolling4": 30.0
+              "count": 16.0,
+              "cumulative": 54.0,
+              "rolling4": 54.0
             },
             {
               "week": 33,
-              "count": 22.0,
-              "cumulative": 52.0,
-              "rolling4": 52.0
+              "count": 42.0,
+              "cumulative": 96.0,
+              "rolling4": 96.0
             },
             {
               "week": 34,
-              "count": 15.0,
-              "cumulative": 67.0,
-              "rolling4": 67.0
+              "count": 29.0,
+              "cumulative": 125.0,
+              "rolling4": 125.0
             },
             {
               "week": 35,
-              "count": 16.0,
-              "cumulative": 83.0,
-              "rolling4": 62.0
+              "count": 29.0,
+              "cumulative": 154.0,
+              "rolling4": 116.0
             },
             {
               "week": 36,
-              "count": 26.0,
-              "cumulative": 109.0,
-              "rolling4": 79.0
+              "count": 50.0,
+              "cumulative": 204.0,
+              "rolling4": 150.0
             },
             {
               "week": 37,
-              "count": 25.0,
-              "cumulative": 134.0,
-              "rolling4": 82.0
+              "count": 50.0,
+              "cumulative": 254.0,
+              "rolling4": 158.0
             },
             {
               "week": 38,
-              "count": 33.0,
-              "cumulative": 167.0,
-              "rolling4": 100.0
-            },
-            {
-              "week": 39,
-              "count": 63.0,
-              "cumulative": 230.0,
-              "rolling4": 147.0
-            },
-            {
-              "week": 40,
-              "count": 52.0,
-              "cumulative": 282.0,
-              "rolling4": 173.0
-            },
-            {
-              "week": 41,
-              "count": 50.0,
-              "cumulative": 332.0,
-              "rolling4": 198.0
-            },
-            {
-              "week": 42,
-              "count": 61.0,
-              "cumulative": 393.0,
-              "rolling4": 226.0
-            },
-            {
-              "week": 43,
-              "count": 47.0,
-              "cumulative": 440.0,
-              "rolling4": 210.0
-            },
-            {
-              "week": 44,
-              "count": 33.0,
-              "cumulative": 473.0,
+              "count": 62.0,
+              "cumulative": 316.0,
               "rolling4": 191.0
             },
             {
+              "week": 39,
+              "count": 121.0,
+              "cumulative": 437.0,
+              "rolling4": 283.0
+            },
+            {
+              "week": 40,
+              "count": 99.0,
+              "cumulative": 536.0,
+              "rolling4": 332.0
+            },
+            {
+              "week": 41,
+              "count": 89.0,
+              "cumulative": 625.0,
+              "rolling4": 371.0
+            },
+            {
+              "week": 42,
+              "count": 118.0,
+              "cumulative": 743.0,
+              "rolling4": 427.0
+            },
+            {
+              "week": 43,
+              "count": 89.0,
+              "cumulative": 832.0,
+              "rolling4": 395.0
+            },
+            {
+              "week": 44,
+              "count": 65.0,
+              "cumulative": 897.0,
+              "rolling4": 361.0
+            },
+            {
               "week": 45,
-              "count": 30.0,
-              "cumulative": 503.0,
-              "rolling4": 171.0
+              "count": 56.0,
+              "cumulative": 953.0,
+              "rolling4": 328.0
             },
             {
               "week": 46,
-              "count": 17.0,
-              "cumulative": 520.0,
-              "rolling4": 127.0
+              "count": 34.0,
+              "cumulative": 987.0,
+              "rolling4": 244.0
             },
             {
               "week": 47,
-              "count": 33.0,
-              "cumulative": 553.0,
-              "rolling4": 113.0
+              "count": 63.0,
+              "cumulative": 1050.0,
+              "rolling4": 218.0
             },
             {
               "week": 48,
-              "count": 7.0,
-              "cumulative": 560.0,
-              "rolling4": 87.0
+              "count": 13.0,
+              "cumulative": 1063.0,
+              "rolling4": 166.0
             },
             {
               "week": 49,
-              "count": 19.0,
-              "cumulative": 579.0,
-              "rolling4": 76.0
+              "count": 38.0,
+              "cumulative": 1101.0,
+              "rolling4": 148.0
             },
             {
               "week": 50,
-              "count": 15.0,
-              "cumulative": 594.0,
-              "rolling4": 74.0
+              "count": 30.0,
+              "cumulative": 1131.0,
+              "rolling4": 144.0
             },
             {
               "week": 51,
-              "count": 9.0,
-              "cumulative": 603.0,
-              "rolling4": 50.0
+              "count": 18.0,
+              "cumulative": 1149.0,
+              "rolling4": 99.0
             },
             {
               "week": 52,
-              "count": 6.0,
-              "cumulative": 609.0,
-              "rolling4": 49.0
+              "count": 12.0,
+              "cumulative": 1161.0,
+              "rolling4": 98.0
+            },
+            {
+              "week": 53,
+              "count": 14.0,
+              "cumulative": 1175.0,
+              "rolling4": 74.0
             }
           ]
         }
@@ -15088,9 +15137,9 @@
     {
       "id": "non_tenure",
       "title": "Non-tenure academic",
-      "observations": 4120,
-      "latestYearTotal": 189,
-      "latestWeek": 52,
+      "observations": 4298,
+      "latestYearTotal": 367,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -16695,140 +16744,146 @@
         },
         {
           "year": 2026,
-          "total": 189,
-          "latestWeek": 52,
+          "total": 367,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 11.0,
-              "cumulative": 11.0,
-              "rolling4": 11.0
-            },
-            {
-              "week": 32,
-              "count": 4.0,
-              "cumulative": 15.0,
-              "rolling4": 15.0
-            },
-            {
-              "week": 33,
-              "count": 5.0,
-              "cumulative": 20.0,
-              "rolling4": 20.0
-            },
-            {
-              "week": 34,
-              "count": 2.0,
-              "cumulative": 22.0,
-              "rolling4": 22.0
-            },
-            {
-              "week": 35,
-              "count": 10.0,
-              "cumulative": 32.0,
-              "rolling4": 21.0
-            },
-            {
-              "week": 36,
-              "count": 2.0,
-              "cumulative": 34.0,
+              "count": 19.0,
+              "cumulative": 19.0,
               "rolling4": 19.0
             },
             {
-              "week": 37,
-              "count": 13.0,
-              "cumulative": 47.0,
-              "rolling4": 27.0
-            },
-            {
-              "week": 38,
-              "count": 4.0,
-              "cumulative": 51.0,
-              "rolling4": 29.0
-            },
-            {
-              "week": 39,
+              "week": 32,
               "count": 7.0,
-              "cumulative": 58.0,
+              "cumulative": 26.0,
               "rolling4": 26.0
             },
             {
-              "week": 40,
-              "count": 11.0,
-              "cumulative": 69.0,
-              "rolling4": 35.0
-            },
-            {
-              "week": 41,
-              "count": 9.0,
-              "cumulative": 78.0,
-              "rolling4": 31.0
-            },
-            {
-              "week": 42,
-              "count": 12.0,
-              "cumulative": 90.0,
-              "rolling4": 39.0
-            },
-            {
-              "week": 43,
+              "week": 33,
               "count": 10.0,
-              "cumulative": 100.0,
-              "rolling4": 42.0
+              "cumulative": 36.0,
+              "rolling4": 36.0
             },
             {
-              "week": 44,
-              "count": 20.0,
-              "cumulative": 120.0,
-              "rolling4": 51.0
-            },
-            {
-              "week": 45,
-              "count": 12.0,
-              "cumulative": 132.0,
-              "rolling4": 54.0
-            },
-            {
-              "week": 46,
-              "count": 11.0,
-              "cumulative": 143.0,
-              "rolling4": 53.0
-            },
-            {
-              "week": 47,
-              "count": 10.0,
-              "cumulative": 153.0,
-              "rolling4": 53.0
-            },
-            {
-              "week": 48,
-              "count": 8.0,
-              "cumulative": 161.0,
-              "rolling4": 41.0
-            },
-            {
-              "week": 49,
-              "count": 11.0,
-              "cumulative": 172.0,
+              "week": 34,
+              "count": 4.0,
+              "cumulative": 40.0,
               "rolling4": 40.0
             },
             {
+              "week": 35,
+              "count": 18.0,
+              "cumulative": 58.0,
+              "rolling4": 39.0
+            },
+            {
+              "week": 36,
+              "count": 3.0,
+              "cumulative": 61.0,
+              "rolling4": 35.0
+            },
+            {
+              "week": 37,
+              "count": 25.0,
+              "cumulative": 86.0,
+              "rolling4": 50.0
+            },
+            {
+              "week": 38,
+              "count": 8.0,
+              "cumulative": 94.0,
+              "rolling4": 54.0
+            },
+            {
+              "week": 39,
+              "count": 13.0,
+              "cumulative": 107.0,
+              "rolling4": 49.0
+            },
+            {
+              "week": 40,
+              "count": 22.0,
+              "cumulative": 129.0,
+              "rolling4": 68.0
+            },
+            {
+              "week": 41,
+              "count": 18.0,
+              "cumulative": 147.0,
+              "rolling4": 61.0
+            },
+            {
+              "week": 42,
+              "count": 23.0,
+              "cumulative": 170.0,
+              "rolling4": 76.0
+            },
+            {
+              "week": 43,
+              "count": 16.0,
+              "cumulative": 186.0,
+              "rolling4": 79.0
+            },
+            {
+              "week": 44,
+              "count": 38.0,
+              "cumulative": 224.0,
+              "rolling4": 95.0
+            },
+            {
+              "week": 45,
+              "count": 23.0,
+              "cumulative": 247.0,
+              "rolling4": 100.0
+            },
+            {
+              "week": 46,
+              "count": 21.0,
+              "cumulative": 268.0,
+              "rolling4": 98.0
+            },
+            {
+              "week": 47,
+              "count": 18.0,
+              "cumulative": 286.0,
+              "rolling4": 100.0
+            },
+            {
+              "week": 48,
+              "count": 16.0,
+              "cumulative": 302.0,
+              "rolling4": 78.0
+            },
+            {
+              "week": 49,
+              "count": 21.0,
+              "cumulative": 323.0,
+              "rolling4": 76.0
+            },
+            {
               "week": 50,
-              "count": 9.0,
-              "cumulative": 181.0,
-              "rolling4": 38.0
+              "count": 18.0,
+              "cumulative": 341.0,
+              "rolling4": 73.0
             },
             {
               "week": 51,
-              "count": 2.0,
-              "cumulative": 183.0,
-              "rolling4": 30.0
+              "count": 4.0,
+              "cumulative": 345.0,
+              "rolling4": 59.0
             },
             {
               "week": 52,
-              "count": 6.0,
-              "cumulative": 189.0,
-              "rolling4": 28.0
+              "count": 12.0,
+              "cumulative": 357.0,
+              "rolling4": 55.0
+            },
+            {
+              "week": 53,
+              "count": 10.0,
+              "cumulative": 367.0,
+              "rolling4": 44.0
             }
           ]
         }
@@ -16838,9 +16893,9 @@
     {
       "id": "industry",
       "title": "Industry",
-      "observations": 4357,
-      "latestYearTotal": 175,
-      "latestWeek": 52,
+      "observations": 4508,
+      "latestYearTotal": 326,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -18487,134 +18542,140 @@
         },
         {
           "year": 2026,
-          "total": 175,
-          "latestWeek": 52,
+          "total": 326,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 2.0,
-              "cumulative": 2.0,
-              "rolling4": 2.0
+              "count": 4.0,
+              "cumulative": 4.0,
+              "rolling4": 4.0
             },
             {
               "week": 33,
-              "count": 6.0,
-              "cumulative": 8.0,
-              "rolling4": 8.0
+              "count": 12.0,
+              "cumulative": 16.0,
+              "rolling4": 16.0
             },
             {
               "week": 34,
-              "count": 7.0,
-              "cumulative": 15.0,
-              "rolling4": 15.0
+              "count": 14.0,
+              "cumulative": 30.0,
+              "rolling4": 30.0
             },
             {
               "week": 35,
-              "count": 6.0,
-              "cumulative": 21.0,
-              "rolling4": 21.0
+              "count": 10.0,
+              "cumulative": 40.0,
+              "rolling4": 40.0
             },
             {
               "week": 36,
-              "count": 9.0,
-              "cumulative": 30.0,
-              "rolling4": 28.0
-            },
-            {
-              "week": 37,
-              "count": 6.0,
-              "cumulative": 36.0,
-              "rolling4": 28.0
-            },
-            {
-              "week": 38,
-              "count": 13.0,
-              "cumulative": 49.0,
-              "rolling4": 34.0
-            },
-            {
-              "week": 39,
-              "count": 19.0,
-              "cumulative": 68.0,
-              "rolling4": 47.0
-            },
-            {
-              "week": 40,
-              "count": 9.0,
-              "cumulative": 77.0,
-              "rolling4": 47.0
-            },
-            {
-              "week": 41,
-              "count": 10.0,
-              "cumulative": 87.0,
+              "count": 15.0,
+              "cumulative": 55.0,
               "rolling4": 51.0
             },
             {
+              "week": 37,
+              "count": 11.0,
+              "cumulative": 66.0,
+              "rolling4": 50.0
+            },
+            {
+              "week": 38,
+              "count": 22.0,
+              "cumulative": 88.0,
+              "rolling4": 58.0
+            },
+            {
+              "week": 39,
+              "count": 33.0,
+              "cumulative": 121.0,
+              "rolling4": 81.0
+            },
+            {
+              "week": 40,
+              "count": 16.0,
+              "cumulative": 137.0,
+              "rolling4": 82.0
+            },
+            {
+              "week": 41,
+              "count": 19.0,
+              "cumulative": 156.0,
+              "rolling4": 90.0
+            },
+            {
               "week": 42,
-              "count": 8.0,
-              "cumulative": 95.0,
-              "rolling4": 46.0
+              "count": 11.0,
+              "cumulative": 167.0,
+              "rolling4": 79.0
             },
             {
               "week": 43,
-              "count": 12.0,
-              "cumulative": 107.0,
-              "rolling4": 39.0
+              "count": 23.0,
+              "cumulative": 190.0,
+              "rolling4": 69.0
             },
             {
               "week": 44,
-              "count": 13.0,
-              "cumulative": 120.0,
-              "rolling4": 43.0
+              "count": 22.0,
+              "cumulative": 212.0,
+              "rolling4": 75.0
             },
             {
               "week": 45,
-              "count": 6.0,
-              "cumulative": 126.0,
-              "rolling4": 39.0
+              "count": 12.0,
+              "cumulative": 224.0,
+              "rolling4": 68.0
             },
             {
               "week": 46,
-              "count": 15.0,
-              "cumulative": 141.0,
-              "rolling4": 46.0
+              "count": 29.0,
+              "cumulative": 253.0,
+              "rolling4": 86.0
             },
             {
               "week": 47,
-              "count": 11.0,
-              "cumulative": 152.0,
-              "rolling4": 45.0
+              "count": 22.0,
+              "cumulative": 275.0,
+              "rolling4": 85.0
             },
             {
               "week": 48,
-              "count": 3.0,
-              "cumulative": 155.0,
-              "rolling4": 35.0
+              "count": 5.0,
+              "cumulative": 280.0,
+              "rolling4": 68.0
             },
             {
               "week": 49,
-              "count": 9.0,
-              "cumulative": 164.0,
-              "rolling4": 38.0
+              "count": 18.0,
+              "cumulative": 298.0,
+              "rolling4": 74.0
             },
             {
               "week": 50,
-              "count": 4.0,
-              "cumulative": 168.0,
-              "rolling4": 27.0
+              "count": 8.0,
+              "cumulative": 306.0,
+              "rolling4": 53.0
             },
             {
               "week": 51,
-              "count": 2.0,
-              "cumulative": 170.0,
-              "rolling4": 18.0
+              "count": 4.0,
+              "cumulative": 310.0,
+              "rolling4": 35.0
             },
             {
               "week": 52,
-              "count": 5.0,
-              "cumulative": 175.0,
-              "rolling4": 20.0
+              "count": 10.0,
+              "cumulative": 320.0,
+              "rolling4": 40.0
+            },
+            {
+              "week": 53,
+              "count": 6.0,
+              "cumulative": 326.0,
+              "rolling4": 28.0
             }
           ]
         }
@@ -18624,9 +18685,9 @@
     {
       "id": "custom",
       "title": "Custom",
-      "observations": 10424,
-      "latestYearTotal": 484,
-      "latestWeek": 52,
+      "observations": 10855,
+      "latestYearTotal": 915,
+      "latestWeek": 53,
       "years": [
         {
           "year": 2015,
@@ -20273,140 +20334,146 @@
         },
         {
           "year": 2026,
-          "total": 484,
-          "latestWeek": 52,
+          "total": 915,
+          "latestWeek": 53,
           "rows": [
             {
               "week": 31,
-              "count": 22.0,
-              "cumulative": 22.0,
-              "rolling4": 22.0
+              "count": 39.0,
+              "cumulative": 39.0,
+              "rolling4": 39.0
             },
             {
               "week": 32,
-              "count": 7.0,
-              "cumulative": 29.0,
-              "rolling4": 29.0
+              "count": 14.0,
+              "cumulative": 53.0,
+              "rolling4": 53.0
             },
             {
               "week": 33,
-              "count": 16.0,
-              "cumulative": 45.0,
-              "rolling4": 45.0
+              "count": 30.0,
+              "cumulative": 83.0,
+              "rolling4": 83.0
             },
             {
               "week": 34,
-              "count": 13.0,
-              "cumulative": 58.0,
-              "rolling4": 58.0
+              "count": 26.0,
+              "cumulative": 109.0,
+              "rolling4": 109.0
             },
             {
               "week": 35,
-              "count": 20.0,
-              "cumulative": 78.0,
-              "rolling4": 56.0
+              "count": 35.0,
+              "cumulative": 144.0,
+              "rolling4": 105.0
             },
             {
               "week": 36,
-              "count": 14.0,
-              "cumulative": 92.0,
-              "rolling4": 63.0
-            },
-            {
-              "week": 37,
               "count": 25.0,
-              "cumulative": 117.0,
-              "rolling4": 72.0
-            },
-            {
-              "week": 38,
-              "count": 29.0,
-              "cumulative": 146.0,
-              "rolling4": 88.0
-            },
-            {
-              "week": 39,
-              "count": 48.0,
-              "cumulative": 194.0,
+              "cumulative": 169.0,
               "rolling4": 116.0
             },
             {
+              "week": 37,
+              "count": 49.0,
+              "cumulative": 218.0,
+              "rolling4": 135.0
+            },
+            {
+              "week": 38,
+              "count": 52.0,
+              "cumulative": 270.0,
+              "rolling4": 161.0
+            },
+            {
+              "week": 39,
+              "count": 85.0,
+              "cumulative": 355.0,
+              "rolling4": 211.0
+            },
+            {
               "week": 40,
-              "count": 35.0,
-              "cumulative": 229.0,
-              "rolling4": 137.0
+              "count": 66.0,
+              "cumulative": 421.0,
+              "rolling4": 252.0
             },
             {
               "week": 41,
-              "count": 43.0,
-              "cumulative": 272.0,
-              "rolling4": 155.0
+              "count": 80.0,
+              "cumulative": 501.0,
+              "rolling4": 283.0
             },
             {
               "week": 42,
-              "count": 42.0,
-              "cumulative": 314.0,
-              "rolling4": 168.0
+              "count": 79.0,
+              "cumulative": 580.0,
+              "rolling4": 310.0
             },
             {
               "week": 43,
-              "count": 31.0,
-              "cumulative": 345.0,
-              "rolling4": 151.0
+              "count": 57.0,
+              "cumulative": 637.0,
+              "rolling4": 282.0
             },
             {
               "week": 44,
-              "count": 32.0,
-              "cumulative": 377.0,
-              "rolling4": 148.0
+              "count": 62.0,
+              "cumulative": 699.0,
+              "rolling4": 278.0
             },
             {
               "week": 45,
-              "count": 24.0,
-              "cumulative": 401.0,
-              "rolling4": 129.0
+              "count": 44.0,
+              "cumulative": 743.0,
+              "rolling4": 242.0
             },
             {
               "week": 46,
-              "count": 17.0,
-              "cumulative": 418.0,
-              "rolling4": 104.0
+              "count": 33.0,
+              "cumulative": 776.0,
+              "rolling4": 196.0
             },
             {
               "week": 47,
-              "count": 21.0,
-              "cumulative": 439.0,
-              "rolling4": 94.0
+              "count": 40.0,
+              "cumulative": 816.0,
+              "rolling4": 179.0
             },
             {
               "week": 48,
-              "count": 7.0,
-              "cumulative": 446.0,
-              "rolling4": 69.0
+              "count": 12.0,
+              "cumulative": 828.0,
+              "rolling4": 129.0
             },
             {
               "week": 49,
-              "count": 11.0,
-              "cumulative": 457.0,
-              "rolling4": 56.0
+              "count": 21.0,
+              "cumulative": 849.0,
+              "rolling4": 106.0
             },
             {
               "week": 50,
-              "count": 11.0,
-              "cumulative": 468.0,
-              "rolling4": 50.0
+              "count": 22.0,
+              "cumulative": 871.0,
+              "rolling4": 95.0
             },
             {
               "week": 51,
-              "count": 8.0,
-              "cumulative": 476.0,
-              "rolling4": 37.0
+              "count": 16.0,
+              "cumulative": 887.0,
+              "rolling4": 71.0
             },
             {
               "week": 52,
-              "count": 8.0,
-              "cumulative": 484.0,
-              "rolling4": 38.0
+              "count": 16.0,
+              "cumulative": 903.0,
+              "rolling4": 75.0
+            },
+            {
+              "week": 53,
+              "count": 12.0,
+              "cumulative": 915.0,
+              "rolling4": 66.0
             }
           ]
         }
